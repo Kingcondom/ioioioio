@@ -1,0 +1,1544 @@
+[
+ {
+  "lec": "3",
+  "date": "MT440 · ปี 2569",
+  "title": "HPA antigens and antibodies",
+  "subtitle": "แอนติเจนและแอนติบอดีของเกล็ดเลือด (HPA) — การเรียกชื่อ แผนที่ glycoprotein ความต่างระหว่างประชากร การตรวจ MAIPA/SPRCA/genotyping และภาวะ FNAIT, PTP, MPR, ITP พร้อม CCI และ Luminex",
+  "objectives": [
+   "เรียนจบแล้วต้องบอก 5 ภาวะที่แอนติบอดีทำลายเกล็ดเลือด และแยกแอนติเจนบนเกล็ดเลือดเป็นกลุ่ม ABO, HLA class I และ HPA ได้",
+   "เรียนจบแล้วต้องอธิบายการเรียกชื่อ HPA (a, b, w) และบอกได้ว่า HPA สำคัญแต่ละระบบอยู่บน glycoprotein ใด",
+   "เรียนจบแล้วต้องอธิบายความต่างของ HPA และแอนติบอดีที่พบระหว่างคนผิวขาวกับคนเอเชีย",
+   "เรียนจบแล้วต้องอธิบายหลักการ MAIPA, SPRCA และ MPHA แปลผล untreated กับ chloroquine-treated platelets ได้",
+   "เรียนจบแล้วต้องอธิบายการตรวจ HPA ระดับโมเลกุล ข้อควรระวัง และการจัดหา HPA-matched platelets",
+   "เรียนจบแล้วต้องอธิบาย FNAIT, PTP, ITP, MPR คำนวณและแปลผล CCI และเลือกน้ำยา Luminex ได้เหมาะสม"
+  ],
+  "nlGap": "เนื้อหาที่ระบุ **(เสริมนอกสไลด์)** ได้แก่ การจับทำลายที่ม้าม, ตำแหน่ง SNP ของ HPA-1, ความถี่ HPA-1b/1b, anti-Nak ในคนขาด CD36, ขั้น lyse ของ MAIPA, internal control ของ PCR-SSP, การดูแล FNAIT, PTP แบบคลาสสิก และการแยก immune กับ non-immune refractoriness ด้วย CCI 1 ชม. กับ 18–24 ชม. ส่วนเกณฑ์ CCI 4,500 ใช้ที่ 18–24 ชั่วโมงตามมาตรฐาน (สไลด์เขียนว่า 2 ชั่วโมง)",
+  "guidelines": [
+   "**ISBT Platelet Immunobiology Working Party** — ระบบการตั้งชื่อ HPA (Metcalfe et al., 2003; Xu et al., 2011)",
+   "**AABB Technical Manual** — platelet and granulocyte antigens and antibodies, platelet refractoriness",
+   "**ศูนย์บริการโลหิตแห่งชาติ สภากาชาดไทย** — ทะเบียนผู้บริจาคที่ตรวจ HLA class I และ HPA",
+   "งานวิจัยที่สไลด์อ้าง: Kekomaki 1998; McFarland 2008; Juji 1999; Kupatawintu 2000; Koh 2010; Wu 2008"
+  ],
+  "sections": [
+   {
+    "id": "p-01",
+    "title": "แอนติบอดีทำลายเกล็ดเลือดได้อย่างไร และแอนติเจนบนเกล็ดเลือดมีกี่กลุ่ม",
+    "summary": "แอนติบอดีทำลายเกล็ดเลือดได้ 5 ภาวะ แอนติเจนเป้าหมายแบ่งเป็นกลุ่มที่พบบนเซลล์อื่นด้วย (ABO, HLA class I) และกลุ่มจำเพาะต่อเกล็ดเลือด (HPA)",
+    "minutes": 8,
+    "source": "สไลด์ HPA หน้า 3–4",
+    "nl": [
+     "3.1"
+    ],
+    "md": "### เกล็ดเลือดกับ glycoprotein\nเกล็ดเลือด (platelets) มีบทบาทสำคัญใน **การแข็งตัวของเลือด (hemostasis)** และ **การอักเสบ (inflammation)** และเกี่ยวข้องกับโรคหลายกลุ่ม เช่น โรคหัวใจ autoimmunity และมะเร็ง\n\nเกล็ดเลือดทำงานผ่าน **ligand–receptor interactions** ซึ่งต้องอาศัย **glycoproteins (GP)** หลายชนิดบน platelet membrane\n\n### 5 ภาวะที่เกิดจากแอนติบอดีทำลายเกล็ดเลือด\n1. **Autoimmune thrombocytopenia** (AITP หรือ ITP)\n2. **Drug-induced immune thrombocytopenia**\n3. **Neonatal alloimmune thrombocytopenia** (NAIT หรือ FNAIT)\n4. **Post-transfusion purpura** (PTP)\n5. **Multi-platelet transfusion refractoriness** (MPR)\n\n[[fig:overview]]\n\n### ทำไม GP บนเกล็ดเลือดถึงเป็นแอนติเจนได้\n1. ยีนที่ควบคุม GP มี **polymorphism** ส่วนใหญ่เป็นการแทนที่คู่เบสแบบ **single nucleotide polymorphism (SNP)**\n2. SNP ทำให้กรดอะมิโนเปลี่ยน โครงสร้างของ GP จึงต่างกันระหว่างคน\n3. เมื่อร่างกายเจอ GP ที่ต่างจากของตัวเอง หลัง **การตั้งครรภ์** หรือ **การได้รับเลือดและส่วนประกอบของเลือด** ก็สร้างแอนติบอดีได้\n\nแอนติบอดีต่อ **human platelet alloantigens (HPAs)** มีความสำคัญทางคลินิกใน immune platelet disorders 3 ภาวะ คือ **FNAIT, PTP และ MPR**\n\n### แอนติเจนบนเกล็ดเลือดแบ่งเป็น 2 กลุ่ม\n| กลุ่ม | แอนติเจน | ข้อสังเกต |\n|---|---|---|\n| 1. พบบนเกล็ดเลือดและเซลล์อื่น | **ABO** | ปริมาณบนเกล็ดเลือดต่างกันในแต่ละคน |\n| | **HLA** | บนเกล็ดเลือดมีเฉพาะ **class I** (A, B, C) |\n| 2. พบเฉพาะบนเกล็ดเลือด | **Platelet-specific antigens (HPA)** | ปัจจุบันพบ 35 ชนิด บน GP หลายกลุ่ม (สไลด์แสดงเป็นตาราง 1–5) |\n\n[[fig:groups]]\n\n> จำให้แม่น: เกล็ดเลือดมี HLA **class I เท่านั้น** ไม่มี class II และ anti-HLA class I คือสาเหตุหลักของ immune MPR",
+    "pearls": [
+     "แอนติบอดีทำลายเกล็ดเลือดได้ 5 ภาวะ: ITP, drug-induced, FNAIT, PTP, MPR",
+     "HPA เกิดจาก SNP ใน GP → กรดอะมิโนเปลี่ยน → เป็นแอนติเจน",
+     "ถูกกระตุ้นให้สร้างแอนติบอดีได้จากการตั้งครรภ์หรือการรับเลือด",
+     "anti-HPA สำคัญทางคลินิกใน 3 ภาวะ: FNAIT, PTP, MPR",
+     "บนเกล็ดเลือดมี ABO และ HLA class I เท่านั้น (ไม่มี class II)"
+    ],
+    "mnem": [
+     {
+      "name": "5 ภาวะ — \"I-D-N-P-M\"",
+      "what": "ภาวะที่แอนติบอดีทำลายเกล็ดเลือด",
+      "lines": [
+       [
+        "I",
+        "**I**TP (autoimmune)"
+       ],
+       [
+        "D",
+        "**D**rug-induced immune thrombocytopenia"
+       ],
+       [
+        "N",
+        "**N**AIT / FNAIT"
+       ],
+       [
+        "P",
+        "**P**ost-transfusion purpura"
+       ],
+       [
+        "M",
+        "**M**ulti-platelet transfusion refractoriness"
+       ]
+      ],
+      "note": "I กับ D เป็น auto/drug ส่วน N, P, M เป็น alloantibody ที่เกิดจากตั้งครรภ์หรือรับเลือด"
+     }
+    ],
+    "figs": {
+     "overview": {
+      "title": "5 ภาวะที่แอนติบอดีทำลายเกล็ดเลือด แยกตามแหล่งของแอนติบอดี",
+      "cap": "แอนติบอดีที่ทำลายเกล็ดเลือดมาได้ 3 ทาง: **autoantibody** (ITP), **drug-dependent antibody** (drug-induced immune thrombocytopenia) และ **alloantibody** ที่เกิดหลังตั้งครรภ์หรือรับเลือด (FNAIT, PTP, MPR) ทุกแบบจบที่เกล็ดเลือดถูกเคลือบด้วยแอนติบอดีแล้วถูกกำจัดออกจากกระแสเลือด (ส่วนการถูกจับกินที่ม้ามเป็นความรู้เสริมนอกสไลด์)",
+      "svg": "<svg viewBox=\"0 0 420 234\" role=\"img\" aria-label=\"ภาพรวม 5 ภาวะที่แอนติบอดีทำลายเกล็ดเลือด\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">แอนติบอดี 3 แหล่ง ทำให้เกล็ดเลือดถูกทำลาย</text><rect x=\"10\" y=\"26\" width=\"128\" height=\"38\" rx=\"6\" class=\"ac\"/><text x=\"74\" y=\"41\" class=\"mid b\" style=\"font-size:10.5px\"><tspan x=\"74\" dy=\"0\">Autoantibody</tspan><tspan x=\"74\" dy=\"1.25em\">ต่อ GP ของตัวเอง</tspan></text><line x1=\"74\" y1=\"64\" x2=\"74\" y2=\"74\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"10\" y=\"76\" width=\"128\" height=\"52\" rx=\"6\" class=\"bx\"/><text x=\"74\" y=\"94\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"74\" dy=\"0\">ITP / AITP</tspan><tspan x=\"74\" dy=\"1.25em\">เด็กมักเฉียบพลัน</tspan></text><rect x=\"146\" y=\"26\" width=\"128\" height=\"38\" rx=\"6\" class=\"ms\"/><text x=\"210\" y=\"41\" class=\"mid b\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">Drug-dependent</tspan><tspan x=\"210\" dy=\"1.25em\">จับ GP เมื่อมียา</tspan></text><line x1=\"210\" y1=\"64\" x2=\"210\" y2=\"74\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"146\" y=\"76\" width=\"128\" height=\"52\" rx=\"6\" class=\"bx\"/><text x=\"210\" y=\"94\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">Drug-induced</tspan><tspan x=\"210\" dy=\"1.25em\">immune TP</tspan></text><rect x=\"282\" y=\"26\" width=\"128\" height=\"38\" rx=\"6\" class=\"bad\"/><text x=\"346\" y=\"41\" class=\"mid b\" style=\"font-size:10.5px\"><tspan x=\"346\" dy=\"0\">Alloantibody</tspan><tspan x=\"346\" dy=\"1.25em\">ต่อแอนติเจนของคนอื่น</tspan></text><line x1=\"346\" y1=\"64\" x2=\"346\" y2=\"74\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"282\" y=\"76\" width=\"128\" height=\"52\" rx=\"6\" class=\"bx\"/><text x=\"346\" y=\"89\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"346\" dy=\"0\">FNAIT</tspan><tspan x=\"346\" dy=\"1.25em\">PTP</tspan><tspan x=\"346\" dy=\"1.25em\">MPR</tspan></text><rect x=\"282\" y=\"136\" width=\"128\" height=\"34\" rx=\"6\" class=\"sk\"/><text x=\"346\" y=\"150\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"346\" dy=\"0\">กระตุ้นจาก</tspan><tspan x=\"346\" dy=\"1.25em\">ตั้งครรภ์ / รับเลือด</tspan></text><line x1=\"74\" y1=\"128\" x2=\"150\" y2=\"184\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"210\" y1=\"128\" x2=\"210\" y2=\"184\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"346\" y1=\"170\" x2=\"272\" y2=\"184\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"50\" y=\"186\" width=\"320\" height=\"40\" rx=\"6\" class=\"bad\"/><text x=\"210\" y=\"202\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">IgG เคลือบเกล็ดเลือด → ถูกจับทำลายที่ม้าม</tspan><tspan x=\"210\" dy=\"1.25em\">→ thrombocytopenia และเลือดออก</tspan></text></svg>"
+     },
+     "groups": {
+      "title": "แอนติเจน 2 กลุ่มบนผิวเกล็ดเลือด",
+      "cap": "กลุ่มแรกพบได้ทั้งบนเกล็ดเลือดและเซลล์อื่น คือ **ABO** และ **HLA class I** (เกล็ดเลือดไม่มี HLA class II) กลุ่มที่สองคือ **HPA** ซึ่งเป็น polymorphism ของ glycoprotein บนเกล็ดเลือด ปัจจุบันพบ 35 ชนิดบน GP 6 ชนิด แอนติบอดีต่อทั้งสองกลุ่มทำให้เกิดโรคได้",
+      "svg": "<svg viewBox=\"0 0 420 234\" role=\"img\" aria-label=\"แอนติเจนบนเกล็ดเลือด 2 กลุ่ม\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">แอนติเจนบนเกล็ดเลือดแบ่งเป็น 2 กลุ่ม</text><rect x=\"10\" y=\"26\" width=\"196\" height=\"150\" rx=\"6\" class=\"wa\"/><text x=\"108\" y=\"44\" class=\"mid b\" style=\"font-size:10.5px\"><tspan x=\"108\" dy=\"0\">1) พบบนเกล็ดเลือด</tspan><tspan x=\"108\" dy=\"1.25em\">และบนเซลล์ชนิดอื่นด้วย</tspan></text><text x=\"20\" y=\"88\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">• ABO (A, B, H) ปริมาณต่างกัน</tspan><tspan x=\"20\" dy=\"1.3em\">  ในแต่ละคน</tspan><tspan x=\"20\" dy=\"1.3em\">• HLA class I (A, B, C) เท่านั้น</tspan><tspan x=\"20\" dy=\"1.3em\">• ไม่มี HLA class II</tspan><tspan x=\"20\" dy=\"1.3em\">• Le, I, P มีน้อย ไม่ก่อโรค</tspan></text><rect x=\"214\" y=\"26\" width=\"196\" height=\"150\" rx=\"6\" class=\"ac\"/><text x=\"312\" y=\"44\" class=\"mid b\" style=\"font-size:10.5px\"><tspan x=\"312\" dy=\"0\">2) จำเพาะต่อเกล็ดเลือด</tspan><tspan x=\"312\" dy=\"1.25em\">(platelet-specific = HPA)</tspan></text><text x=\"224\" y=\"88\" style=\"font-size:10.5px\"><tspan x=\"224\" dy=\"0\">• 35 ชนิด บน GP 6 ชนิด</tspan><tspan x=\"224\" dy=\"1.3em\">• GPIIb, GPIIIa, GPIbα,</tspan><tspan x=\"224\" dy=\"1.3em\">  GPIbβ, GPIa, CD109</tspan><tspan x=\"224\" dy=\"1.3em\">• เกิดจาก SNP ตำแหน่งเดียว</tspan><tspan x=\"224\" dy=\"1.3em\">• บางชนิดพบบน WBC และ</tspan><tspan x=\"224\" dy=\"1.3em\">  endothelial cells</tspan></text><rect x=\"10\" y=\"186\" width=\"400\" height=\"40\" rx=\"6\" class=\"bad\"/><text x=\"210\" y=\"202\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">anti-HLA class I = สาเหตุหลักของ immune MPR</tspan><tspan x=\"210\" dy=\"1.25em\">anti-HPA-1a = สาเหตุหลักของ FNAIT ในคนผิวขาว</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "P01-1",
+      "kind": "mcq",
+      "stem": "ข้อใด **ไม่ใช่** ภาวะที่เกิดจากแอนติบอดีทำลายเกล็ดเลือดตามที่สไลด์ระบุ",
+      "choices": [
+       "Neonatal alloimmune thrombocytopenia",
+       "Post-transfusion purpura",
+       "Multi-platelet transfusion refractoriness",
+       "Thrombotic thrombocytopenic purpura (TTP)",
+       "Drug-induced immune thrombocytopenia"
+      ],
+      "answer": 3,
+      "explain": "สไลด์ระบุ 5 ภาวะ: autoimmune thrombocytopenia, drug-induced immune thrombocytopenia, NAIT, PTP และ multi-platelet transfusion refractoriness\n- **TTP** เกิดจากการขาดหรือมีแอนติบอดีต่อเอนไซม์ ADAMTS13 ทำให้ vWF multimer ขนาดใหญ่ค้าง เกล็ดเลือดถูกใช้ไปในลิ่มเลือดเล็ก ๆ ไม่ใช่แอนติบอดีจับแอนติเจนบนเกล็ดเลือดโดยตรง (ความรู้เสริม)\n- ตัวเลือกที่เหลือทั้งหมดอยู่ในรายการของสไลด์",
+      "pearl": "5 ภาวะ: ITP, drug, NAIT, PTP, MPR",
+      "topic": "Immune platelet disorders",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1"
+      ]
+     },
+     {
+      "id": "P01-2",
+      "kind": "mcq",
+      "stem": "เกล็ดเลือดแสดงแอนติเจน HLA ชนิดใด",
+      "choices": [
+       "HLA class II (DR, DQ) เท่านั้น",
+       "HLA class I (A, B, C) เท่านั้น",
+       "HLA ทั้ง class I และ class II",
+       "ไม่มีแอนติเจน HLA เลย",
+       "HLA class I เฉพาะ locus C"
+      ],
+      "answer": 1,
+      "explain": "แอนติเจน HLA บนผิวเกล็ดเลือดเป็น **HLA class I คือ A, B และ C เท่านั้น** การแสดงออกต่างกันในแต่ละคน\n- เกล็ดเลือดไม่มี HLA class II จึงตัดตัวเลือก class II และ class I + II ออก\n- มี HLA จริง และไม่ได้มีเฉพาะ locus C\n- anti-HLA class I จึงเป็นสาเหตุหลักของ immune MPR",
+      "pearl": "เกล็ดเลือด = HLA class I เท่านั้น",
+      "topic": "Antigens on platelets",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1"
+      ]
+     },
+     {
+      "id": "P01-3",
+      "kind": "mcq",
+      "stem": "polymorphism ของ glycoprotein บนเกล็ดเลือดที่ทำให้เกิดแอนติเจน HPA ส่วนใหญ่เกิดจากกลไกใด",
+      "choices": [
+       "การลบยีนทั้งยีน (gene deletion)",
+       "การเพิ่มจำนวนชุดโครโมโซม",
+       "การแทนที่คู่เบส 1 ตำแหน่ง (SNP)",
+       "การเติมน้ำตาลต่างชนิดบน GP",
+       "การ splice mRNA ผิดตำแหน่ง"
+      ],
+      "answer": 2,
+      "explain": "สไลด์ระบุว่า polymorphism ของ platelet membrane GP ส่วนใหญ่เกิดจาก **base-pair substitution แบบ SNP** ทำให้กรดอะมิโนเปลี่ยน 1 ตัวและโครงสร้าง GP เปลี่ยนไปจนเป็นแอนติเจน\n- การเติมน้ำตาลเป็นกลไกของแอนติเจน ABO ไม่ใช่ HPA\n- gene deletion ทำให้ขาด GP ทั้งตัว (เช่น CD36 deficiency) ไม่ใช่กลไกหลักของ HPA\n- การเพิ่มชุดโครโมโซมและ splice ผิดไม่ใช่กลไกที่สไลด์กล่าวถึง",
+      "pearl": "HPA = SNP 1 ตำแหน่ง → กรดอะมิโน 1 ตัวเปลี่ยน",
+      "topic": "HPA polymorphism",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1"
+      ]
+     },
+     {
+      "id": "P01-4",
+      "kind": "mcq",
+      "stem": "แอนติบอดีต่อ HPA มีความสำคัญทางคลินิกใน 3 ภาวะใด",
+      "choices": [
+       "ITP, TTP, HIT",
+       "FNAIT, ITP, DIC",
+       "HDFN, FNAIT, TRALI",
+       "PTP, TACO, FNHTR",
+       "FNAIT, PTP, MPR"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ระบุว่า anti-HPA เกี่ยวกับ immune platelet disorders 3 ภาวะ ได้แก่ **fetal and neonatal alloimmune thrombocytopenia (FNAIT), post-transfusion purpura (PTP) และ multi-transfusion platelet refractoriness (MPR)** ทั้งสามเป็น alloimmune\n- ITP เป็น autoimmune, TTP/DIC/TACO ไม่ได้เกิดจาก anti-HPA\n- HDFN เกิดจากแอนติบอดีต่อเม็ดเลือดแดง, TRALI เกี่ยวกับ anti-HLA/HNA",
+      "pearl": "anti-HPA → FNAIT, PTP, MPR",
+      "topic": "Clinical relevance of HPA",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1",
+       "3.4"
+      ]
+     },
+     {
+      "id": "P01-5",
+      "kind": "mcq",
+      "stem": "หญิงอายุ 30 ปี ไม่เคยได้รับเลือดเลย ตรวจพบ anti-HPA-1a ในซีรัม สาเหตุที่น่าจะกระตุ้นให้เกิดแอนติบอดีนี้มากที่สุดคือข้อใด",
+      "choices": [
+       "เคยตั้งครรภ์กับสามีที่มีแอนติเจน HPA-1a",
+       "ติดเชื้อไวรัสเรื้อรัง",
+       "กินยาแอสไพรินเป็นประจำ",
+       "มีภาวะขาด IgA",
+       "เป็นโรคไตเรื้อรัง"
+      ],
+      "answer": 0,
+      "explain": "alloantibody ต่อ HPA เกิดได้หลัง **การตั้งครรภ์** หรือ **การได้รับเลือดและส่วนประกอบของเลือด** เมื่อไม่เคยรับเลือด สาเหตุที่เหลือคือการตั้งครรภ์ ซึ่งเกล็ดเลือดทารกที่ได้ HPA-1a จากพ่อกระตุ้นแม่ที่ไม่มี 1a\n- การติดเชื้อ ยาแอสไพริน ภาวะขาด IgA และโรคไต ไม่ได้ทำให้เกิด alloantibody ต่อ HPA",
+      "pearl": "Alloimmunization: ตั้งครรภ์ หรือ รับเลือด",
+      "topic": "Sensitization",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p-02",
+    "title": "การเรียกชื่อ HPA: ตัวเลข ตัวอักษร a/b และ w",
+    "summary": "HPA 35 ชนิดอยู่บน GP 6 ชนิด กลุ่ม biallelic มี 6 ระบบ ตัวที่พบบ่อยเรียก a ตัวที่พบน้อยเรียก b และ w คือแอนติเจนที่ยังศึกษาไม่ครบ",
+    "minutes": 8,
+    "source": "สไลด์ HPA หน้า 10, 13",
+    "nl": [
+     "3.1"
+    ],
+    "md": "### HPA อยู่ที่ไหนบ้าง\nปัจจุบันพบแอนติเจน HPA **35 ชนิด** อยู่บนไกลโคโปรตีนที่ต่างกัน **6 ชนิด**\n1. GPIIb\n2. GPIIIa\n3. GPIbα\n4. GPIbβ\n5. GPIa\n6. CD109\n\nส่วนใหญ่เป็น **platelet specific** แต่บางชนิดพบบนเซลล์อื่นได้ เช่น leukocytes และ endothelial cells\n\n### ระบบ biallelic 6 กลุ่ม\nแอนติเจนที่จัดเป็นคู่ (biallelic groups) มี 6 ระบบ คือ **HPA-1, HPA-2, HPA-3, HPA-4, HPA-5 และ HPA-15**\n\n### กติกาการตั้งชื่อ\n| ส่วนของชื่อ | ความหมาย | ตัวอย่าง |\n|---|---|---|\n| ตัวเลข | ระบบ (ISBT Platelet Working Party ใช้ตัวเลขและตัวอักษร) | HPA-1, HPA-5 |\n| **a** | แอนติเจน **high frequency** (คนส่วนใหญ่มี) | HPA-1a |\n| **b** | แอนติเจน **low frequency** (มีน้อยคน) | HPA-1b |\n| **w** | **workshop** — พบแอนติบอดีต่อแอนติเจนเพียง 1 หรือ 2 ชนิด ต้องศึกษาข้อมูลต่อ | HPA-8w (ชื่อเต็ม HPA-8bw) |\n\n[[fig:nomen]]\n\n### ทำไม anti-HPA-1a พบบ่อยกว่า anti-HPA-1b\n1. คนที่สร้าง anti-HPA-1a ได้คือคนที่ **ไม่มี 1a** คือเป็น **HPA-1b/1b**\n2. แอนติเจน 1a เป็น high frequency ผู้บริจาคและสามีส่วนใหญ่มี 1a\n3. คนที่เป็น 1b/1b จึงมีโอกาสสัมผัส 1a สูงมาก และสร้าง anti-1a ได้บ่อย\n4. กลับกัน คนที่จะสร้าง anti-1b ต้องเป็น 1a/1a แล้วเจอคนที่มี 1b ซึ่งพบน้อย\n\n> หลักคิด: คนสร้างแอนติบอดีต่อแอนติเจนที่ **ตัวเองไม่มี** — ชื่อแอนติบอดีบอกว่าผู้ป่วย \"ขาด\" อะไร\n\n### ความสำคัญของความต่างระหว่างเชื้อชาติ\nความถี่ของแอนติเจน HPA ต่างกันในแต่ละเชื้อชาติ ผู้ป่วยที่สร้าง anti-HPA ในแต่ละประเทศจึงมีปัญหาในการ **จัดหาเกล็ดเลือดที่เหมาะสม** ต่างกัน ปัจจุบัน ISBT แบ่ง HPA ได้มากกว่า 33 ระบบ และระบบที่สำคัญทางคลินิกคือ **HPA-1 ถึง HPA-6 และ HPA-15**",
+    "pearls": [
+     "HPA 35 ชนิดบน GP 6 ชนิด: GPIIb, GPIIIa, GPIbα, GPIbβ, GPIa, CD109",
+     "biallelic 6 ระบบ: HPA-1, 2, 3, 4, 5, 15",
+     "a = high frequency, b = low frequency, w = workshop",
+     "anti-HPA-1a สร้างโดยคน HPA-1b/1b และพบบ่อยกว่า anti-1b",
+     "ระบบสำคัญทางคลินิก: HPA-1 ถึง 6 และ HPA-15"
+    ],
+    "mnem": [
+     {
+      "name": "a / b / w",
+      "what": "ตัวอักษรท้ายชื่อ HPA",
+      "lines": [
+       [
+        "a",
+        "**a**lmost everyone — high frequency"
+       ],
+       [
+        "b",
+        "**b**are few — low frequency"
+       ],
+       [
+        "w",
+        "**w**orkshop — ยังศึกษาไม่ครบ"
+       ]
+      ],
+      "note": "ชื่อแอนติบอดีบอกว่าผู้ป่วย \"ขาด\" แอนติเจนไหน — anti-1a มาจากคน 1b/1b"
+     }
+    ],
+    "figs": {
+     "nomen": {
+      "title": "การตั้งชื่อ HPA: ตัวเลข ตัวอักษร a/b และ w",
+      "cap": "แต่ละระบบ HPA เกิดจาก **SNP** ที่เปลี่ยนกรดอะมิโน 1 ตัวบน glycoprotein ตัวอย่าง HPA-1 อยู่บน GPIIIa (ยีน ITGB3; ตำแหน่ง c.176T>C, Leu33Pro เป็นความรู้เสริมนอกสไลด์) ตัวที่พบบ่อยเรียก **a** ตัวที่พบน้อยเรียก **b** คนที่ขาดตัวพบบ่อย (เช่น 1b/1b) มีโอกาสเจอแอนติเจนนั้นสูง จึงสร้าง anti-a ได้บ่อยกว่า ส่วน **w** คือแอนติเจนที่ยังพบแอนติบอดีแค่ด้านเดียว",
+      "svg": "<svg viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"การตั้งชื่อ HPA ตัวอย่าง HPA-1\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">จาก SNP สู่ชื่อแอนติเจน (ตัวอย่าง HPA-1)</text><rect x=\"10\" y=\"26\" width=\"94\" height=\"44\" rx=\"6\" class=\"sk\"/><text x=\"57\" y=\"44\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"57\" dy=\"0\">ยีน ITGB3</tspan><tspan x=\"57\" dy=\"1.25em\">SNP c.176T&gt;C</tspan></text><line x1=\"104\" y1=\"48\" x2=\"112\" y2=\"48\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"112\" y=\"26\" width=\"94\" height=\"44\" rx=\"6\" class=\"sk\"/><text x=\"159\" y=\"44\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"159\" dy=\"0\">กรดอะมิโน</tspan><tspan x=\"159\" dy=\"1.25em\">Leu33Pro</tspan></text><line x1=\"206\" y1=\"48\" x2=\"214\" y2=\"48\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"214\" y=\"26\" width=\"94\" height=\"44\" rx=\"6\" class=\"wa\"/><text x=\"261\" y=\"44\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"261\" dy=\"0\">GPIIIa</tspan><tspan x=\"261\" dy=\"1.25em\">รูปร่างเปลี่ยน</tspan></text><line x1=\"308\" y1=\"48\" x2=\"316\" y2=\"48\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"316\" y=\"26\" width=\"94\" height=\"44\" rx=\"6\" class=\"ac\"/><text x=\"363\" y=\"44\" class=\"mid b\" style=\"font-size:10.5px\"><tspan x=\"363\" dy=\"0\">ชื่อแอนติเจน</tspan><tspan x=\"363\" dy=\"1.25em\">HPA-1a / 1b</tspan></text><rect x=\"10\" y=\"82\" width=\"196\" height=\"64\" rx=\"6\" class=\"ok\"/><text x=\"108\" y=\"100\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"108\" dy=\"0\">HPA-1a (Leu33)</tspan><tspan x=\"108\" dy=\"1.3em\">a = high frequency</tspan><tspan x=\"108\" dy=\"1.3em\">คนส่วนใหญ่มี</tspan></text><rect x=\"214\" y=\"82\" width=\"196\" height=\"64\" rx=\"6\" class=\"ms\"/><text x=\"312\" y=\"100\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"312\" dy=\"0\">HPA-1b (Pro33)</tspan><tspan x=\"312\" dy=\"1.3em\">b = low frequency</tspan><tspan x=\"312\" dy=\"1.3em\">มีเพียงส่วนน้อย</tspan></text><rect x=\"10\" y=\"156\" width=\"400\" height=\"46\" rx=\"6\" class=\"bad\"/><text x=\"20\" y=\"174\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">คนที่เป็น HPA-1b/1b ไม่มี 1a แต่ 1a พบบ่อยในผู้บริจาคและสามี</tspan><tspan x=\"20\" dy=\"1.25em\">→ สร้าง anti-HPA-1a ได้ง่าย จึงพบ anti-1a บ่อยกว่า anti-1b</tspan></text><rect x=\"10\" y=\"210\" width=\"400\" height=\"32\" rx=\"6\" class=\"sk\"/><text x=\"20\" y=\"230\" style=\"font-size:10.5px\">w = workshop: พบแอนติบอดีต่อแอนติเจนเพียงตัวเดียว ต้องศึกษาต่อ เช่น HPA-8w</text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "P02-1",
+      "kind": "mcq",
+      "stem": "ในระบบการตั้งชื่อ HPA ตัวอักษร **a** หมายถึงข้อใด",
+      "choices": [
+       "แอนติเจนที่พบครั้งแรก",
+       "แอนติเจนบน GPIIb",
+       "แอนติเจนที่ก่อโรครุนแรงกว่า",
+       "แอนติเจนที่มีความถี่สูง (high frequency)",
+       "แอนติเจนที่ยังอยู่ระหว่างศึกษา"
+      ],
+      "answer": 3,
+      "explain": "การเรียกชื่อ HPA เป็นไปตาม **ความชุกของการตรวจพบ** ถ้า high frequency เรียก **a** ถ้า low frequency เรียก **b**\n- \"ระหว่างศึกษา\" คือความหมายของ **w** (workshop)\n- ตัวอักษรไม่ได้บอกตำแหน่ง GP ลำดับการค้นพบ หรือความรุนแรง",
+      "pearl": "a = พบบ่อย, b = พบน้อย",
+      "topic": "HPA nomenclature",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1"
+      ]
+     },
+     {
+      "id": "P02-2",
+      "kind": "mcq",
+      "stem": "ผู้ป่วยมี phenotype HPA-1b/1b ได้รับเกล็ดเลือดหลายครั้ง แอนติบอดีที่มีโอกาสเกิดมากที่สุดคือข้อใด",
+      "choices": [
+       "anti-HPA-1b",
+       "anti-HPA-5a",
+       "anti-HPA-1a",
+       "anti-HPA-2b",
+       "anti-HPA-15b"
+      ],
+      "answer": 2,
+      "explain": "คนสร้างแอนติบอดีต่อแอนติเจนที่ **ตัวเองไม่มี** ผู้ป่วย 1b/1b ไม่มี **HPA-1a** และ 1a เป็น high frequency ในผู้บริจาค จึงสัมผัส 1a แทบทุกถุง → สร้าง **anti-HPA-1a**\n- anti-HPA-1b เป็นไปไม่ได้เพราะผู้ป่วยมี 1b เอง\n- 5a, 2b, 15b เป็นระบบอื่นที่ไม่มีข้อมูลว่าผู้ป่วยขาด",
+      "pearl": "ชื่อแอนติบอดี = แอนติเจนที่ผู้ป่วยขาด",
+      "topic": "Alloimmunization logic",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1"
+      ]
+     },
+     {
+      "id": "P02-3",
+      "kind": "mcq",
+      "stem": "ตัวอักษร **w** ในชื่อ เช่น HPA-8w หมายถึงอะไร",
+      "choices": [
+       "workshop — พบแอนติบอดีต่อแอนติเจนเพียง 1–2 ชนิด ยังต้องศึกษาข้อมูลต่อ",
+       "weak — แอนติเจนแสดงออกอ่อน",
+       "white — พบเฉพาะคนผิวขาว",
+       "wild type — allele ดั้งเดิม",
+       "whole — อยู่บนทั้ง GPIIb และ GPIIIa"
+      ],
+      "answer": 0,
+      "explain": "สไลด์ระบุว่า HPA ที่พบการสร้างแอนติบอดีต่อแอนติเจนเพียง 1 หรือ 2 ชนิดจะเขียน **w = workshop** ซึ่งต้องศึกษาข้อมูลต่อไป เช่น HPA-8w\n- w ไม่ได้แปลว่า weak, white, wild type หรือ whole",
+      "pearl": "w = workshop",
+      "topic": "HPA nomenclature",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1"
+      ]
+     },
+     {
+      "id": "P02-4",
+      "kind": "mcq",
+      "stem": "ข้อใดคือกลุ่มระบบ HPA ที่เป็น biallelic ทั้ง 6 ระบบตามสไลด์",
+      "choices": [
+       "HPA-1, 2, 3, 4, 5, 6",
+       "HPA-1, 3, 5, 7, 9, 11",
+       "HPA-2, 4, 6, 8, 10, 12",
+       "HPA-1, 2, 3, 5, 12, 15",
+       "HPA-1, 2, 3, 4, 5, 15"
+      ],
+      "answer": 4,
+      "explain": "แอนติเจนที่จัดเป็น biallelic groups 6 กลุ่ม ได้แก่ **HPA-1, HPA-2, HPA-3, HPA-4, HPA-5 และ HPA-15**\n- HPA-6 เป็น HPA-6bw ที่พบน้อย ไม่อยู่ในกลุ่ม biallelic หลัก\n- ตัวเลือกอื่นปน HPA ที่เป็น low frequency/workshop เช่น 7, 8, 12",
+      "pearl": "biallelic: 1-2-3-4-5 + 15",
+      "topic": "Biallelic HPA systems",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1"
+      ]
+     },
+     {
+      "id": "P02-5",
+      "kind": "mcq",
+      "stem": "glycoprotein ใด **ไม่อยู่** ในรายการ 6 ชนิดที่เป็นที่อยู่ของ HPA ตามสไลด์",
+      "choices": [
+       "GPIIIa",
+       "CD36 (GPIV)",
+       "GPIbβ",
+       "CD109",
+       "GPIa"
+      ],
+      "answer": 1,
+      "explain": "สไลด์ระบุว่า HPA 35 ชนิดอยู่บน **GPIIb, GPIIIa, GPIbα, GPIbβ, GPIa และ CD109**\n- **CD36 (GPIV)** เป็นที่อยู่ของแอนติเจน **Nak** ซึ่งสไลด์กล่าวถึงใน MAIPA (MoAb FA6.152) แต่ไม่ได้อยู่ในรายการ GP ของ HPA — คนที่ขาด CD36 สร้าง anti-Nak ได้ (ความรู้เสริม)\n- ตัวเลือกอื่นอยู่ในรายการทั้งหมด",
+      "pearl": "6 GP: IIb, IIIa, Ibα, Ibβ, Ia, CD109",
+      "topic": "Glycoproteins carrying HPA",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1",
+       "3.2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p-03",
+    "title": "แผนที่ glycoprotein: HPA แต่ละระบบอยู่บน GP ไหน",
+    "summary": "GPIIb/IIIa มี HPA มากที่สุดและ immunogenic สูง GPIb/V/IX มี HPA-2 และ 12bw GPIa/IIa มี HPA-5 ส่วน CD109 มี HPA-15",
+    "minutes": 10,
+    "source": "สไลด์ HPA หน้า 10–12",
+    "nl": [
+     "3.2"
+    ],
+    "md": "### GPIIb/IIIa (integrin αIIbβ3)\n1. **GPIIb** = integrin αIIb, **CD41** ควบคุมโดยยีน **ITGA2B**\n2. **GPIIIa** = integrin β3, **CD61** ควบคุมโดยยีน **ITGB3**\n3. ทั้งสองยีนอยู่บน **โครโมโซม 17**\n4. GPIIb กับ GPIIIa จับกันแบบ **non-covalent, calcium dependent** เป็น receptor ของ **fibrinogen, vitronectin, fibronectin และ von Willebrand factor (vWF)**\n5. เมื่อเกล็ดเลือดถูกกระตุ้น GPIIb/IIIa เปลี่ยน conformation → จับ fibrinogen → **platelet aggregation**\n\nแอนติเจน HPA **20 ชนิด** อยู่บน GPIIb/IIIa และเพราะเป็น GP complex ที่ **มีมากที่สุด** บนผิวเกล็ดเลือด จึง **highly immunogenic**\n\n| แอนติเจน | อยู่บน | ประเด็นสำคัญ |\n|---|---|---|\n| **HPA-1a/1b** | GPIIIa | anti-HPA-1a (จากคน 1b/1b) > 80% ของ anti-HPA ทั้งหมดในคนผิวขาว พบใน FNAIT, PTP และ MPR ส่วน anti-HPA-1b ส่วนใหญ่พบใน PTP |\n| **HPA-4a/4b** | GPIIIa | ปัญหาคล้าย HPA-1a คนส่วนใหญ่มี 4a ยกเว้นคนญี่ปุ่นและจีนที่ความถี่ 4b สูงกว่า |\n| **HPA-3a/3b** | GPIIb | คนส่วนใหญ่เป็น heterozygous 3a/3b แอนติบอดีจึงพบน้อย และอาจต้องใช้หลายวิธีจึงแยกชนิดได้ |\n| อีก 17 ชนิด | GPIIb หรือ GPIIIa | ส่วนใหญ่ low frequency มีรายงาน FNAIT จากแม่สร้างแอนติบอดีต่อ GPIIb/IIIa ของพ่อเท่านั้น ยกเว้น HPA-6bw (1%) และ HPA-21bw (2%) ที่ความถี่สูงในคนญี่ปุ่น |\n\n[[fig:membrane]]\n\n### GPIb/V/IX\n1. **HPA-2a/2b** และ **HPA-12bw** อยู่บน **GPIbα** และ **GPIbβ**\n2. มีรายงานการสร้างแอนติบอดีที่ทำให้เกิด **FNAIT**\n3. GPIb/V/IX เป็นตัวรับ vWF ที่ใช้ยึดเกาะผนังหลอดเลือด (เสริมนอกสไลด์)\n\n### GPIa/IIa (integrin α2β1, CD49b/CD29)\n1. เป็น **major collagen receptor** บนเกล็ดเลือด\n2. **HPA-5a/5b** อยู่บน **GPIa** แสดงออกน้อยกว่า HPA-1a → ผู้ป่วยที่มี anti-HPA-5 มีอาการ **รุนแรงน้อยกว่า**\n3. **HPA-13bw, HPA-18bw, HPA-25bw** เป็น low frequency บน GPIa มีรายงาน FNAIT\n\n### CD109\n1. เป็น **glycosylphosphatidylinositol (GPI) linked protein** ในกลุ่ม α2-macroglobulin/complement superfamily\n2. มีแอนติเจน **HPA-15**\n3. CD109 แสดงออกบนเกล็ดเลือดน้อย ความสำคัญทางคลินิกของ anti-HPA-15 จึง **ยังไม่ชัดเจน**\n4. แต่มีรายงานต่างประเทศพบ anti-HPA-15 ในซีรัมมารดา **0.22–4%** ที่น่าจะเป็นสาเหตุของ FNAIT และพบในซีรัมผู้ป่วย MPR\n\n> หลักคิด: **จำนวน GP บนผิวยิ่งมาก ยิ่ง immunogenic และยิ่งทำให้โรครุนแรง** — GPIIb/IIIa (HPA-1) รุนแรงกว่า GPIa (HPA-5) และ CD109 (HPA-15)",
+    "pearls": [
+     "GPIIb = CD41 (ITGA2B), GPIIIa = CD61 (ITGB3) ยีนอยู่บนโครโมโซม 17",
+     "GPIIb/IIIa มี HPA 20 ชนิด และมีมากที่สุดจึง immunogenic สูง",
+     "HPA-1 และ HPA-4 อยู่บน GPIIIa ส่วน HPA-3 อยู่บน GPIIb",
+     "HPA-2 และ 12bw อยู่บน GPIb, HPA-5 อยู่บน GPIa (อาการเบากว่า), HPA-15 อยู่บน CD109",
+     "HPA-4b ความถี่สูงในคนญี่ปุ่นและจีน, HPA-3 ส่วนใหญ่ heterozygous"
+    ],
+    "mnem": [
+     {
+      "name": "บ้านของ HPA",
+      "what": "HPA สำคัญอยู่บน GP ไหน",
+      "lines": [
+       [
+        "1, 4",
+        "GP**IIIa** (β3)"
+       ],
+       [
+        "3",
+        "GP**IIb** (αIIb)"
+       ],
+       [
+        "2, 12bw",
+        "GP**Ib** α/β"
+       ],
+       [
+        "5",
+        "GP**Ia** (collagen receptor)"
+       ],
+       [
+        "15",
+        "**CD109** (GPI-linked)"
+       ]
+      ],
+      "note": "\"สาม-สอง-ห้า\": HPA-3 อยู่ IIb, HPA-2 อยู่ Ib, HPA-5 อยู่ Ia — ที่เหลือ 1 กับ 4 อยู่ IIIa"
+     }
+    ],
+    "figs": {
+     "membrane": {
+      "title": "แผนที่ glycoprotein บน platelet membrane และ HPA ของแต่ละตัว",
+      "cap": "**GPIIb/IIIa** (αIIbβ3) เป็นตัวรับ fibrinogen มีจำนวนมากที่สุดและมี HPA อยู่ 20 ชนิด (HPA-3 บน IIb; HPA-1, 4 บน IIIa และอีก 17 ชนิดที่พบน้อย) **GPIb/V/IX** มี HPA-2 บน Ibα และ HPA-12bw บน Ibβ **GPIa/IIa** เป็นตัวรับ collagen มี HPA-5 ส่วน **CD109** ยึดกับ membrane ด้วย GPI anchor และมี HPA-15 (การที่ GPIb/V/IX เป็นตัวรับ vWF เป็นความรู้เสริมนอกสไลด์)",
+      "svg": "<svg viewBox=\"0 0 420 280\" role=\"img\" aria-label=\"แผนที่ไกลโคโปรตีนบนเกล็ดเลือดและระบบ HPA\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">ไกลโคโปรตีนบนผิวเกล็ดเลือดและระบบ HPA ที่อยู่บนนั้น</text><text x=\"58\" y=\"34\" class=\"sm mu mid\">fibrinogen, vWF</text><line x1=\"58\" y1=\"40\" x2=\"58\" y2=\"56\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><text x=\"160\" y=\"34\" class=\"sm mu mid\">vWF</text><line x1=\"160\" y1=\"40\" x2=\"160\" y2=\"56\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><text x=\"262\" y=\"34\" class=\"sm mu mid\">collagen</text><line x1=\"262\" y1=\"40\" x2=\"262\" y2=\"56\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><text x=\"364\" y=\"34\" class=\"sm mu mid\">ยังไม่ชัดเจน</text><line x1=\"364\" y1=\"40\" x2=\"364\" y2=\"56\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><rect x=\"10\" y=\"132\" width=\"400\" height=\"12\" rx=\"3\" class=\"sk\"/><rect x=\"32\" y=\"60\" width=\"24\" height=\"72\" rx=\"4\" class=\"ac\"/><text x=\"44\" y=\"100\" class=\"mid\" style=\"font-size:10px\">IIb</text><rect x=\"60\" y=\"60\" width=\"24\" height=\"72\" rx=\"4\" class=\"wa\"/><text x=\"72\" y=\"100\" class=\"mid\" style=\"font-size:10px\">IIIa</text><rect x=\"122\" y=\"60\" width=\"26\" height=\"72\" rx=\"4\" class=\"ac\"/><text x=\"135\" y=\"100\" class=\"mid\" style=\"font-size:10px\">Ibα</text><rect x=\"150\" y=\"92\" width=\"20\" height=\"40\" rx=\"4\" class=\"wa\"/><text x=\"160\" y=\"116\" class=\"mid\" style=\"font-size:10px\">Ibβ</text><rect x=\"172\" y=\"96\" width=\"26\" height=\"36\" rx=\"4\" class=\"sk\"/><text x=\"185\" y=\"118\" class=\"mid\" style=\"font-size:10px\">IX,V</text><rect x=\"236\" y=\"60\" width=\"24\" height=\"72\" rx=\"4\" class=\"ac\"/><text x=\"248\" y=\"100\" class=\"mid\" style=\"font-size:10px\">Ia</text><rect x=\"264\" y=\"60\" width=\"24\" height=\"72\" rx=\"4\" class=\"sk\"/><text x=\"276\" y=\"100\" class=\"mid\" style=\"font-size:10px\">IIa</text><ellipse cx=\"364\" cy=\"92\" rx=\"24\" ry=\"18\" class=\"ac\"/><text x=\"364\" y=\"96\" class=\"mid\" style=\"font-size:10px\">CD109</text><line x1=\"364\" y1=\"110\" x2=\"364\" y2=\"132\" class=\"lmu da\"/><text x=\"392\" y=\"124\" class=\"sm mu\">GPI</text><rect x=\"10\" y=\"152\" width=\"96\" height=\"74\" rx=\"6\" class=\"ac\"/><text x=\"58\" y=\"170\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"58\" dy=\"0\">GPIIb/IIIa</tspan><tspan x=\"58\" dy=\"1.3em\">CD41/CD61</tspan><tspan x=\"58\" dy=\"1.3em\">HPA-1, 3, 4</tspan><tspan x=\"58\" dy=\"1.3em\">+17 ชนิดพบน้อย</tspan></text><rect x=\"112\" y=\"152\" width=\"96\" height=\"74\" rx=\"6\" class=\"wa\"/><text x=\"160\" y=\"170\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"160\" dy=\"0\">GPIb/V/IX</tspan><tspan x=\"160\" dy=\"1.3em\">ตัวรับ vWF</tspan><tspan x=\"160\" dy=\"1.3em\">HPA-2 (Ibα)</tspan><tspan x=\"160\" dy=\"1.3em\">HPA-12bw (Ibβ)</tspan></text><rect x=\"214\" y=\"152\" width=\"96\" height=\"74\" rx=\"6\" class=\"sk\"/><text x=\"262\" y=\"170\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"262\" dy=\"0\">GPIa/IIa</tspan><tspan x=\"262\" dy=\"1.3em\">CD49b/CD29</tspan><tspan x=\"262\" dy=\"1.3em\">HPA-5</tspan><tspan x=\"262\" dy=\"1.3em\">13bw 18bw 25bw</tspan></text><rect x=\"316\" y=\"152\" width=\"96\" height=\"74\" rx=\"6\" class=\"ms\"/><text x=\"364\" y=\"170\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"364\" dy=\"0\">CD109</tspan><tspan x=\"364\" dy=\"1.3em\">GPI-linked</tspan><tspan x=\"364\" dy=\"1.3em\">HPA-15</tspan><tspan x=\"364\" dy=\"1.3em\">แสดงออกน้อย</tspan></text><rect x=\"10\" y=\"234\" width=\"400\" height=\"38\" rx=\"6\" class=\"sk\"/><text x=\"20\" y=\"250\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">GPIIb/IIIa มีจำนวนมากที่สุด → immunogenic สูง (anti-HPA-1a)</tspan><tspan x=\"20\" dy=\"1.25em\">GPIa/IIa มีจำนวนน้อยกว่า → anti-HPA-5 ทำให้อาการเบากว่า</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "P03-1",
+      "kind": "mcq",
+      "stem": "ยีนที่ควบคุมการสร้าง GPIIb และ GPIIIa คือข้อใด และอยู่บนโครโมโซมใด",
+      "choices": [
+       "FCGR3B และ ITGAM บนโครโมโซม 1",
+       "ITGA2B และ ITGB3 บนโครโมโซม 17",
+       "ITGA2 และ ITGB1 บนโครโมโซม 5",
+       "GP1BA และ GP9 บนโครโมโซม 3",
+       "CD109 และ CD36 บนโครโมโซม 7"
+      ],
+      "answer": 1,
+      "explain": "สไลด์ระบุว่า GPIIb (integrin αIIb, CD41) และ GPIIIa (integrin β3, CD61) ควบคุมโดยยีน **ITGA2B และ ITGB3 ซึ่งอยู่บนโครโมโซม 17**\n- FCGR3B, ITGAM เป็นยีนของ HNA-1 และ HNA-4 บนเม็ดเลือดขาว\n- ITGA2/ITGB1 เป็นยีนของ GPIa/IIa, GP1BA/GP9 เป็นของ GPIb/IX ไม่ใช่ GPIIb/IIIa\n- CD109/CD36 เป็น GP อื่น",
+      "pearl": "IIb/IIIa = ITGA2B/ITGB3 บน chr 17",
+      "topic": "GPIIb/IIIa",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.2"
+      ]
+     },
+     {
+      "id": "P03-2",
+      "kind": "mcq",
+      "stem": "แอนติเจน HPA ระบบใดอยู่บน GPIa ซึ่งเป็น major collagen receptor",
+      "choices": [
+       "HPA-1",
+       "HPA-2",
+       "HPA-3",
+       "HPA-5",
+       "HPA-15"
+      ],
+      "answer": 3,
+      "explain": "GPIa/IIa (integrin α2β1, CD49b/CD29) เป็น major collagen receptor และ **HPA-5a/5b อยู่บน GPIa**\n- HPA-1 อยู่บน GPIIIa\n- HPA-2 อยู่บน GPIbα\n- HPA-3 อยู่บน GPIIb\n- HPA-15 อยู่บน CD109",
+      "pearl": "HPA-5 = GPIa = collagen receptor",
+      "topic": "GPIa/IIa",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.2"
+      ]
+     },
+     {
+      "id": "P03-3",
+      "kind": "mcq",
+      "stem": "ข้อใดอธิบาย CD109 ซึ่งเป็นที่อยู่ของ HPA-15 ได้ถูกต้อง",
+      "choices": [
+       "เป็น GPI-linked protein ในกลุ่ม α2-macroglobulin/complement superfamily และแสดงออกบนเกล็ดเลือดน้อย",
+       "เป็น integrin ที่เป็นตัวรับ fibrinogen",
+       "เป็น GP ที่มีจำนวนมากที่สุดบนเกล็ดเลือด",
+       "เป็นตัวรับ vWF ร่วมกับ GPIX",
+       "เป็น GP ที่พบเฉพาะบนเม็ดเลือดแดง"
+      ],
+      "answer": 0,
+      "explain": "CD109 เป็น **glycosylphosphatidylinositol (GPI) linked protein** ในกลุ่ม α2-macroglobulin/complement superfamily แสดงออกบนเกล็ดเลือด **น้อย** ความสำคัญทางคลินิกของ anti-HPA-15 จึงยังไม่ชัดเจน\n- ตัวรับ fibrinogen และ GP ที่มีมากที่สุดคือ GPIIb/IIIa\n- ตัวรับ vWF คือ GPIb/V/IX\n- CD109 ไม่ได้อยู่เฉพาะบนเม็ดเลือดแดง",
+      "pearl": "HPA-15 บน CD109 (GPI-linked, น้อย)",
+      "topic": "CD109",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.2"
+      ]
+     },
+     {
+      "id": "P03-4",
+      "kind": "mcq",
+      "stem": "ทำไมผู้ป่วยที่มี anti-HPA-5 มักมีอาการ immune platelet disorder รุนแรงน้อยกว่าผู้ที่มี anti-HPA-1a",
+      "choices": [
+       "anti-HPA-5 เป็น IgM ผ่านรกไม่ได้",
+       "HPA-5 พบเฉพาะในคนเอเชีย",
+       "anti-HPA-5 จับ complement ไม่ได้",
+       "HPA-5 อยู่บน GPIIIa ซึ่งถูกซ่อนในเยื่อหุ้ม",
+       "แอนติเจน HPA-5 บน GPIa แสดงออกน้อยกว่า HPA-1a"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ระบุว่า HPA-5a/5b บน **GPIa มีการแสดงออกของแอนติเจนน้อยกว่า HPA-1a** แอนติบอดีจึงจับเกล็ดเลือดได้น้อยกว่า อาการจึงรุนแรงน้อยกว่า\n- anti-HPA-5 เป็น IgG ที่ผ่านรกได้\n- HPA-5 ไม่ได้อยู่บน GPIIIa และไม่ได้พบเฉพาะคนเอเชีย (anti-HPA-5b พบบ่อยในคนผิวขาว)\n- เรื่องการจับ complement ไม่ใช่เหตุผลที่สไลด์ให้",
+      "pearl": "จำนวนแอนติเจนน้อย → อาการเบา",
+      "topic": "HPA-5 on GPIa",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.2"
+      ]
+     },
+     {
+      "id": "P03-5",
+      "kind": "mcq",
+      "stem": "เหตุใดแอนติบอดีต่อ HPA-3a และ HPA-3b จึงตรวจพบได้น้อย",
+      "choices": [
+       "HPA-3 อยู่บน CD109 ที่แสดงออกน้อย",
+       "คนส่วนใหญ่เป็น heterozygous HPA-3a/3b จึงไม่ขาดแอนติเจนตัวใด",
+       "HPA-3 ไม่ได้เกิดจาก SNP",
+       "anti-HPA-3 ถูก chloroquine ทำลาย",
+       "HPA-3 พบเฉพาะบนเม็ดเลือดขาว"
+      ],
+      "answer": 1,
+      "explain": "HPA-3a/3b อยู่บน **GPIIb** และ **คนส่วนใหญ่เป็น heterozygous 3a/3b** จึงมีแอนติเจนครบทั้งคู่ ไม่สร้างแอนติบอดีต่อตัวใด การสร้าง anti-HPA-3a/3b จึงพบน้อย และการแยกชนิดแอนติบอดีอาจต้องใช้หลายวิธีร่วมกัน\n- HPA-3 ไม่ได้อยู่บน CD109 (นั่นคือ HPA-15)\n- HPA-3 เกิดจาก SNP เช่นเดียวกับ HPA อื่น\n- chloroquine ลอก HLA ไม่ได้ทำลาย anti-HPA\n- HPA-3 อยู่บนเกล็ดเลือด",
+      "pearl": "heterozygous ส่วนใหญ่ → แอนติบอดีน้อย",
+      "topic": "HPA-3 on GPIIb",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p-04",
+    "title": "ABO และ HLA บนเกล็ดเลือด และความต่างของ HPA ระหว่างประชากร",
+    "summary": "ABO บน GPIIb และ PECAM-1 ทำให้การให้เกล็ดเลือดต่างหมู่มีผล HLA class I เป็นสาเหตุหลักของ MPR และแอนติบอดีต่อ HPA ที่พบบ่อยต่างกันระหว่างคนผิวขาวกับคนเอเชีย",
+    "minutes": 9,
+    "source": "สไลด์ HPA หน้า 12–13",
+    "nl": [
+     "3.1",
+     "3.2"
+    ],
+    "md": "### Blood group antigens บนเกล็ดเลือด\n1. เกล็ดเลือดแสดงแอนติเจนหมู่เลือดของเม็ดเลือดแดงได้หลายชนิดแต่ระดับต่ำ เช่น **Le(a), Le(b), I, i, P, Pk** ซึ่ง **ไม่ทำให้เกิด** immune platelet disorders\n2. ยกเว้น **ABO** — แอนติเจน **A, B และ H** มี immunodominant sugars ติดอยู่กับ platelet GP ส่วนใหญ่บน **GPIIb** และ **PECAM-1 (CD31)**\n3. การให้เกล็ดเลือดที่ ABO ไม่ตรงกับผู้ป่วย ต้องคำนึงถึง **anti-A และ anti-B ในพลาสมาของผู้บริจาค** ที่อาจทำปฏิกิริยากับแอนติเจน A/B ของผู้ป่วย → **platelet transfusion refractoriness**\n4. มีรายงาน **FNAIT และ MPR ที่เกิดจาก ABO antibodies** ด้วย\n\n[[fig:abo]]\n\n### HLA บนเกล็ดเลือด\n1. พบเฉพาะ **HLA class I (A, B, C)**\n2. การแสดงออกต่างกันในแต่ละบุคคล\n3. **anti-HLA class I เป็นสาเหตุหลักของ immune MPR**\n4. ใน FNAIT มีรายงานว่าอาจเกิดจาก anti-HLA class I ในซีรัมมารดา ซึ่งพบได้บ่อยในมารดาที่ตั้งครรภ์หลายครั้ง สูงถึง **ร้อยละ 30** แต่ทารกส่วนใหญ่ **ไม่มี thrombocytopenia** จึงยังสรุป pathogenesis ไม่ได้ชัดเจน\n\n### การเลือกเกล็ดเลือดตามปกติ และเมื่อไม่ตอบสนอง\n1. ปกติให้เกล็ดเลือดที่ **ตรงหมู่ ABO**\n2. ผู้ป่วยที่ได้รับเกล็ดเลือดบ่อย หรือให้แล้วไม่ตอบสนอง อาจสร้าง anti-HLA และ/หรือ anti-HPA → ควรได้ **HLA-matched** และ/หรือ **HPA-matched platelets**\n3. ผู้ป่วยที่ไม่ตอบสนองส่วนใหญ่พบ **anti-HLA class I มากกว่า anti-HPA**\n\n### HPA ต่างกันตามประชากร\n| ประเด็น | คนผิวขาว (Caucasians) | คนเอเชีย |\n|---|---|---|\n| แอนติบอดีที่พบในผู้ป่วยไม่ตอบสนองต่อเกล็ดเลือด | **anti-HPA-5b และ anti-HPA-1b** พบบ่อยกว่า | **anti-HPA-2b และ anti-HPA-3a** พบบ่อย |\n| HPA-1 | anti-HPA-1a > 80% ของ anti-HPA | — |\n| HPA-4 | คนส่วนใหญ่มี 4a | ความถี่ **HPA-4b** สูงในคนญี่ปุ่นและจีน |\n| แอนติเจนพบน้อยอื่น ๆ | — | ญี่ปุ่น: HPA-6bw 1%, HPA-21bw 2%, **new HPA-7 mutation (Hita) 0.15%** ของผู้บริจาค เกี่ยวกับ FNAIT |\n\n[[fig:population]]\n\n#### เพิ่มเติม (เสริมนอกสไลด์)\n1. คนผิวขาวราว 2% เป็น HPA-1b/1b จึงเสี่ยงสร้าง anti-HPA-1a แต่ในคนเอเชียแทบไม่พบ phenotype นี้ FNAIT จาก anti-HPA-1a จึงพบน้อยในเอเชีย\n2. ในคนเอเชีย แอนติบอดีที่ต้องนึกถึงใน FNAIT ได้แก่ anti-HPA-4b, anti-HPA-5b, anti-HPA-15 และ **anti-Nak** ในคนที่ขาด CD36 (GPIV)",
+    "pearls": [
+     "ABO บนเกล็ดเลือดอยู่บน GPIIb และ PECAM-1 (CD31)",
+     "anti-A/anti-B ในพลาสมาผู้ให้ทำให้เกิด refractoriness ได้ ต้องคิดเมื่อให้ต่างหมู่",
+     "Le, I, P บนเกล็ดเลือดมีน้อย ไม่ก่อ immune platelet disorder",
+     "anti-HLA class I เป็นสาเหตุหลักของ immune MPR",
+     "MPR: คนผิวขาวพบ anti-HPA-5b, -1b ส่วนคนเอเชียพบ anti-HPA-2b, -3a"
+    ],
+    "figs": {
+     "abo": {
+      "title": "ABO mismatch กับการให้เกล็ดเลือด",
+      "cap": "เกล็ดเลือดมีแอนติเจน **A, B, H** เกาะอยู่บน GPIIb และ PECAM-1 การให้เกล็ดเลือดต่างหมู่จึงต้องคิดสองทาง: แอนติเจนของผู้ให้ถูก anti-A/anti-B ของผู้รับทำลาย และ **anti-A/anti-B ในพลาสมาของผู้ให้** ไปจับแอนติเจนของผู้รับ ทั้งสองทางทำให้เกิด platelet transfusion refractoriness ได้ และมีรายงาน FNAIT กับ MPR จากแอนติบอดี ABO ด้วย",
+      "svg": "<svg viewBox=\"0 0 420 236\" role=\"img\" aria-label=\"ABO mismatch แบบ major และ minor ในการให้เกล็ดเลือด\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">ABO บนเกล็ดเลือด: 2 ทางที่ทำให้ให้เกล็ดเลือดไม่ได้ผล</text><rect x=\"10\" y=\"26\" width=\"196\" height=\"152\" rx=\"6\" class=\"sk\"/><text x=\"108\" y=\"44\" class=\"mid b\" style=\"font-size:11px\">Major mismatch</text><ellipse cx=\"60\" cy=\"92\" rx=\"28\" ry=\"12\" class=\"bx\"/><text x=\"60\" y=\"96\" class=\"mid b\" style=\"font-size:11px\">A</text><path d=\"M50 61.0 L50 70 M50 70 L45.0 77.0 M50 70 L55.0 77.0\" class=\"lbad w2\"/><path d=\"M70 61.0 L70 70 M70 70 L65.0 77.0 M70 70 L75.0 77.0\" class=\"lbad w2\"/><text x=\"106\" y=\"82\" style=\"font-size:10.5px\"><tspan x=\"106\" dy=\"0\">anti-A ใน</tspan><tspan x=\"106\" dy=\"1.25em\">พลาสมาผู้รับ O</tspan></text><line x1=\"108\" y1=\"112\" x2=\"108\" y2=\"126\" class=\"ln\" marker-end=\"url(#ah)\"/><text x=\"108\" y=\"140\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"108\" dy=\"0\">เกล็ดเลือดผู้ให้</tspan><tspan x=\"108\" dy=\"1.25em\">ถูกทำลายเร็ว</tspan></text><text x=\"108\" y=\"170\" class=\"mid b tac\" style=\"font-size:10.5px\">ผู้ให้ A → ผู้รับ O</text><rect x=\"214\" y=\"26\" width=\"196\" height=\"152\" rx=\"6\" class=\"sk\"/><text x=\"312\" y=\"44\" class=\"mid b\" style=\"font-size:11px\">Minor mismatch</text><ellipse cx=\"264\" cy=\"92\" rx=\"28\" ry=\"12\" class=\"bx\"/><text x=\"264\" y=\"96\" class=\"mid b\" style=\"font-size:11px\">A</text><path d=\"M254 61.0 L254 70 M254 70 L249.0 77.0 M254 70 L259.0 77.0\" class=\"lbad w2\"/><path d=\"M274 61.0 L274 70 M274 70 L269.0 77.0 M274 70 L279.0 77.0\" class=\"lbad w2\"/><text x=\"310\" y=\"82\" style=\"font-size:10.5px\"><tspan x=\"310\" dy=\"0\">anti-A ใน</tspan><tspan x=\"310\" dy=\"1.25em\">พลาสมาผู้ให้ O</tspan></text><line x1=\"312\" y1=\"112\" x2=\"312\" y2=\"126\" class=\"ln\" marker-end=\"url(#ah)\"/><text x=\"312\" y=\"140\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"312\" dy=\"0\">จับแอนติเจน A</tspan><tspan x=\"312\" dy=\"1.25em\">ของผู้รับ</tspan></text><text x=\"312\" y=\"170\" class=\"mid b tac\" style=\"font-size:10.5px\">ผู้ให้ O → ผู้รับ A</text><rect x=\"10\" y=\"188\" width=\"400\" height=\"40\" rx=\"6\" class=\"ok\"/><text x=\"20\" y=\"204\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">A, B, H เกาะบน GPIIb และ PECAM-1 (CD31) เป็นส่วนใหญ่</tspan><tspan x=\"20\" dy=\"1.25em\">Le, I, i, P, Pk มีบนเกล็ดเลือดน้อย ไม่ก่อ immune platelet disorder</tspan></text></svg>"
+     },
+     "population": {
+      "title": "HPA ในคนผิวขาวเทียบกับคนเอเชีย",
+      "cap": "ความถี่ของแอนติเจนต่างกันตามเชื้อชาติ ในคนผิวขาว **anti-HPA-1a** ครองสัดส่วนมากกว่า 80% และผู้ป่วย MPR มักพบ anti-HPA-5b, -1b ส่วนในคนเอเชียพบ **anti-HPA-2b และ -3a** บ่อยกว่า HPA-4b มีความถี่สูงในคนญี่ปุ่นและจีน และในญี่ปุ่นพบ HPA-7 mutation ใหม่ (Hita) 0.15% ของผู้บริจาค",
+      "svg": "<svg viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"เปรียบเทียบ HPA ระหว่างคนผิวขาวและคนเอเชีย\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">ความถี่ HPA ต่างกันตามเชื้อชาติ → แอนติบอดีที่พบต่างกัน</text><rect x=\"10\" y=\"26\" width=\"196\" height=\"152\" rx=\"6\" class=\"wa\"/><text x=\"108\" y=\"44\" class=\"mid b\" style=\"font-size:11px\">คนผิวขาว (Caucasian)</text><text x=\"20\" y=\"66\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">• anti-HPA-1a &gt; 80% ของ</tspan><tspan x=\"20\" dy=\"1.35em\">  แอนติบอดีต่อ HPA ทั้งหมด</tspan><tspan x=\"20\" dy=\"1.35em\">• MPR: anti-HPA-5b และ -1b</tspan><tspan x=\"20\" dy=\"1.35em\">  พบบ่อยกว่าคนเอเชีย</tspan><tspan x=\"20\" dy=\"1.35em\">• HPA-1b/1b ราว 2%</tspan><tspan x=\"20\" dy=\"1.35em\">  (เสริมนอกสไลด์)</tspan></text><rect x=\"214\" y=\"26\" width=\"196\" height=\"152\" rx=\"6\" class=\"ac\"/><text x=\"312\" y=\"44\" class=\"mid b\" style=\"font-size:11px\">คนเอเชีย</text><text x=\"224\" y=\"66\" style=\"font-size:10.5px\"><tspan x=\"224\" dy=\"0\">• MPR: anti-HPA-2b และ -3a</tspan><tspan x=\"224\" dy=\"1.35em\">  พบบ่อย</tspan><tspan x=\"224\" dy=\"1.35em\">• HPA-4b ความถี่สูงกว่า</tspan><tspan x=\"224\" dy=\"1.35em\">  ในคนญี่ปุ่นและจีน</tspan><tspan x=\"224\" dy=\"1.35em\">• ญี่ปุ่น: HPA-6bw 1%,</tspan><tspan x=\"224\" dy=\"1.35em\">  HPA-21bw 2%, HPA-7 ใหม่</tspan><tspan x=\"224\" dy=\"1.35em\">  (Hita) 0.15%</tspan></text><rect x=\"10\" y=\"188\" width=\"400\" height=\"44\" rx=\"6\" class=\"ms\"/><text x=\"20\" y=\"206\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">ผลที่ตามมา: ปัญหาในการหาเกล็ดเลือดที่เหมาะสมต่างกันในแต่ละประเทศ</tspan><tspan x=\"20\" dy=\"1.25em\">ต้องมีข้อมูล HPA ของผู้บริจาคในประชากรเดียวกัน (registry)</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "P04-1",
+      "kind": "mcq",
+      "stem": "แอนติเจน A, B และ H บนเกล็ดเลือดส่วนใหญ่เกาะอยู่กับโมเลกุลใด",
+      "choices": [
+       "GPIa และ GPIIa",
+       "CD109 และ CD36",
+       "GPIIb และ PECAM-1 (CD31)",
+       "GPIbα และ GPIX",
+       "β2-microglobulin"
+      ],
+      "answer": 2,
+      "explain": "สไลด์ระบุว่าแอนติเจน ABO มี immunodominant sugars ติดอยู่กับ platelet GP **ส่วนใหญ่บน GPIIb และ PECAM-1 (CD31)**\n- GPIa/IIa เป็นตัวรับ collagen ที่มี HPA-5\n- CD109 มี HPA-15, CD36 มี Nak\n- GPIb/IX มี HPA-2\n- β2-microglobulin เป็นส่วนของ HLA class I",
+      "pearl": "ABO บนเกล็ดเลือด: GPIIb + PECAM-1",
+      "topic": "ABO on platelets",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1"
+      ]
+     },
+     {
+      "id": "P04-2",
+      "kind": "mcq",
+      "stem": "ผู้ป่วยหมู่เลือด A ได้รับ apheresis platelets จากผู้บริจาคหมู่ O ซึ่งมี anti-A titer สูง ประเด็นที่ต้องคำนึงคือข้อใด",
+      "choices": [
+       "เกล็ดเลือดหมู่ O ของผู้ให้จะถูก anti-B ของผู้ป่วยทำลาย",
+       "ผู้ป่วยจะสร้าง anti-HPA-1a ทันที",
+       "ไม่มีผลเพราะเกล็ดเลือดไม่มีแอนติเจน ABO",
+       "ต้องฉายรังสีเพื่อทำลาย anti-A",
+       "anti-A ในพลาสมาผู้ให้อาจจับแอนติเจน A ของผู้ป่วย ทำให้เกิด refractoriness"
+      ],
+      "answer": 4,
+      "explain": "นี่คือ minor mismatch: **anti-A ในพลาสมาของผู้บริจาค** ไปทำปฏิกิริยากับ **แอนติเจน A ของผู้ป่วย** สไลด์ระบุว่าอาจทำให้เกิด platelet transfusion refractoriness\n- เกล็ดเลือดหมู่ O ไม่มีแอนติเจน A/B ให้ anti-B จับ\n- เกล็ดเลือดมีแอนติเจน ABO จริง\n- การฉายรังสีใช้ป้องกัน TA-GVHD ไม่ได้ทำลายแอนติบอดี\n- การสร้าง anti-HPA ไม่เกิดทันทีและไม่เกี่ยวกับ ABO",
+      "pearl": "ให้ต่างหมู่ ต้องคิดถึง anti-A/B ในพลาสมาผู้ให้",
+      "topic": "ABO mismatch",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1"
+      ]
+     },
+     {
+      "id": "P04-3",
+      "kind": "mcq",
+      "stem": "สาเหตุหลักของ immune multi-platelet transfusion refractoriness (MPR) คือแอนติบอดีชนิดใด",
+      "choices": [
+       "anti-HLA class I",
+       "anti-HPA-1a",
+       "anti-HPA-15",
+       "anti-A/anti-B",
+       "anti-HLA class II"
+      ],
+      "answer": 0,
+      "explain": "สไลด์ย้ำหลายครั้งว่า **anti-HLA class I เป็นสาเหตุหลักของ immune MPR** (ราว 40% เทียบกับ anti-HPA 10–15%)\n- anti-HPA ทำให้เกิด MPR ได้แต่พบน้อยกว่า\n- anti-A/B มีรายงานแต่ไม่ใช่สาเหตุหลัก\n- เกล็ดเลือดไม่มี HLA class II",
+      "pearl": "MPR: HLA class I > HPA",
+      "topic": "HLA and MPR",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.1",
+       "3.4"
+      ]
+     },
+     {
+      "id": "P04-4",
+      "kind": "mcq",
+      "stem": "ในผู้ป่วยชาวเอเชียที่ได้รับเกล็ดเลือดแล้วไม่ตอบสนอง แอนติบอดีต่อ HPA ที่มีรายงานว่าพบบ่อยคือข้อใด",
+      "choices": [
+       "anti-HPA-1a และ anti-HPA-1b",
+       "anti-HPA-5b และ anti-HPA-1b",
+       "anti-HPA-15a และ anti-HPA-15b",
+       "anti-HPA-2b และ anti-HPA-3a",
+       "anti-HPA-6bw และ anti-HPA-21bw"
+      ],
+      "answer": 3,
+      "explain": "สไลด์อ้าง Juji 1999 และ Kupatawintu 2000 ว่า **anti-HPA-2b และ anti-HPA-3a พบบ่อยในคนเอเชีย**\n- anti-HPA-5b และ anti-HPA-1b พบบ่อยใน Caucasians มากกว่าคนเอเชีย\n- anti-HPA-1a เด่นในคนผิวขาว\n- HPA-6bw, 21bw เป็นแอนติเจนที่พบในคนญี่ปุ่น ไม่ใช่แอนติบอดีที่สไลด์ระบุว่าพบบ่อยใน MPR",
+      "pearl": "เอเชีย MPR: 2b, 3a; ฝรั่ง MPR: 5b, 1b",
+      "topic": "Population differences",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.2"
+      ]
+     },
+     {
+      "id": "P04-5",
+      "kind": "mcq",
+      "stem": "รายงานของ Koh et al. (2010) เกี่ยวกับ new HPA-7 mutation (Hita) ในญี่ปุ่น ข้อใดถูกต้อง",
+      "choices": [
+       "พบในผู้บริจาคโลหิต 15% และไม่ก่อโรค",
+       "พบในผู้บริจาคโลหิต 0.15% และแอนติบอดีต่อแอนติเจนนี้เกี่ยวกับ FNAIT",
+       "อยู่บน CD109 และทำให้เกิด PTP",
+       "เป็นแอนติเจน high frequency ในคนผิวขาว",
+       "เป็นสาเหตุหลักของ ITP ในเด็ก"
+      ],
+      "answer": 1,
+      "explain": "สไลด์ระบุว่า new HPA-7 mutation (Hita) พบถึง **0.15% ของผู้บริจาคโลหิตในญี่ปุ่น** และแอนติบอดีต่อแอนติเจนนี้ **เกี่ยวข้องกับ FNAIT**\n- ตัวเลข 15% ผิด\n- ไม่ได้อยู่บน CD109 (นั่นคือ HPA-15)\n- ไม่ได้รายงานเป็น high frequency ในคนผิวขาว\n- ITP เป็น autoimmune ไม่เกี่ยวกับ alloantigen ใหม่",
+      "pearl": "Hita: 0.15% ผู้บริจาคญี่ปุ่น → FNAIT",
+      "topic": "Population differences",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p-05",
+    "title": "การตรวจแอนติบอดีต่อเกล็ดเลือด: MAIPA, SPRCA, ELISA, flow cytometry และ MPHA",
+    "summary": "MAIPA แยกแอนติบอดีตาม GP ด้วย monoclonal antibody ส่วน SPRCA/MPHA อ่านจากการกระจายของเม็ดเลือดแดง indicator และใช้เกล็ดเลือดที่ผ่าน chloroquine แยก anti-HLA ออกจาก anti-HPA",
+    "minutes": 12,
+    "source": "สไลด์ HPA หน้า 14–15, 18–24",
+    "nl": [
+     "3.3"
+    ],
+    "md": "### วิธีตรวจทาง serology มี 5 วิธี\nการตรวจ platelet antigens และ antibodies ทาง serology ใช้เทคนิคคล้ายการตรวจ neutrophil antigens และ antibodies\n1. **Monoclonal Antibody Immobilization of Platelet Antigens (MAIPA)**\n2. **Solid phase red cell adherence assay (SPRCA)**\n3. **Enzyme-linked immunoassay (ELISA)**\n4. **Flow cytometry**\n5. **Mixed-passive hemagglutination assay (MPHA)**\n\n### MAIPA — แยกแอนติบอดีตาม glycoprotein\nหลักการ: ทดสอบความจำเพาะของแอนติบอดีต่อชนิดของแอนติเจน โดยใช้ **mouse monoclonal antibody (MoAb)** ที่จำเพาะกับ GP แต่ละกลุ่ม\n\n[[anim:maipa]]\n\n| MoAb | จำเพาะกับ | ระบบแอนติเจน |\n|---|---|---|\n| **P2** | GPIIb/IIIa | HPA-1, -3, -4, -6 |\n| **Gi9** | GPIa/IIa | HPA-5 |\n| **AK2** | GPIb/IX | HPA-2 |\n| **TEA2** | CD109 | HPA-15 |\n| **FA6.152** | GPIV (CD36) | Nak |\n| **W6/32** | β2-microglobulin | HLA class I |\n\nปฏิกิริยาสุดท้ายใช้หลัก **conventional ELISA** บน microtiter **F plate** ที่เคลือบ **goat anti-mouse IgG** และอ่านสีจาก **HRP-labeled goat anti-human IgG + OPD substrate**\n\n> ข้อดีของ MAIPA: บอกได้ว่าแอนติบอดีจับ **GP ไหน** และเพราะจับเฉพาะ GP ที่ MoAb เลือก จึงแยก anti-HPA ออกจาก anti-HLA ได้ (ใช้ W6/32 ดู HLA แยกต่างหาก)\n\n### SPRCA — อ่านจากการกระจายของเม็ดเลือดแดง\n1. ใช้ microtiter **U plate** ที่เคลือบด้วย **polyclonal rabbit anti-human thrombocyte**\n2. ใช้เกล็ดเลือดมาตรฐานที่ทราบทั้ง HLA class I และ HPA เก็บแช่แข็งที่ **−70 °C**\n3. เตรียม platelet suspension 2 แบบ: **untreated** และ **chloroquine treated** (ลอก HLA ออก)\n4. ใส่ซีรัมผู้ป่วย แล้วเติม Fc-specific rabbit anti-human IgG และ indicator cells ปั่น 2,000 rpm 2 นาที\n5. อ่านผล: เม็ดเลือดแดง **กระจายตัว = ผลบวก** ส่วน **ตกเป็นเม็ดกระดุมที่ก้นหลุม = ผลลบ**\n\n[[fig:sprca]]\n\nการใช้งานเพิ่มเติมของ SPRCA\n1. ใช้ **เกล็ดเลือดของผู้ป่วยเอง (untreated)** ทำปฏิกิริยากับซีรัมผู้ป่วย เพื่อหา **platelet-associated immunoglobulin**\n2. กรณี **FNAIT** ทดสอบ **ซีรัมมารดากับเกล็ดเลือดบิดา** ทั้ง untreated และ chloroquine treated เพื่อประเมินว่ามารดาสร้างแอนติบอดีต่อแอนติเจนบนเกล็ดเลือดบิดาหรือไม่\n\n### MPHA, ELISA และ flow cytometry\n1. **MPHA** ใช้หลุมที่เคลือบด้วยแอนติเจน (สารสกัดจากเกล็ดเลือด) ใส่ซีรัม แล้วใช้ indicator cells ที่เคลือบ anti-human IgG อ่านผลแบบเดียวกับ SPRCA คือกระจาย = บวก กระดุม = ลบ (สไลด์มีรูปหลักการ MPHA)\n2. **ELISA** ใช้แอนติเจนเคลือบหลุมแล้วอ่านสี (เสริมนอกสไลด์)\n3. **Flow cytometry** ใช้ fluorescent anti-human IgG วัดแอนติบอดีบนผิวเกล็ดเลือด (เสริมนอกสไลด์)",
+    "pearls": [
+     "5 วิธี serology: MAIPA, SPRCA, ELISA, flow cytometry, MPHA",
+     "MAIPA: MoAb จำเพาะ GP → แยกแอนติบอดีตาม GP และแยกจาก HLA",
+     "P2 → GPIIb/IIIa, Gi9 → GPIa/IIa, AK2 → GPIb/IX, TEA2 → CD109, FA6.152 → GPIV, W6/32 → HLA",
+     "SPRCA/MPHA: กระจาย = บวก, เม็ดกระดุม = ลบ",
+     "chloroquine ลอก HLA: บวกเฉพาะ untreated = anti-HLA, บวกทั้งคู่ = anti-HPA"
+    ],
+    "mnem": [
+     {
+      "name": "MoAb ใน MAIPA",
+      "what": "MoAb แต่ละตัวจับ GP ไหน",
+      "lines": [
+       [
+        "P2",
+        "GPIIb/IIIa → HPA-1, 3, 4, 6"
+       ],
+       [
+        "Gi9",
+        "GPIa/IIa → HPA-5"
+       ],
+       [
+        "AK2",
+        "GPIb/IX → HPA-2"
+       ],
+       [
+        "TEA2",
+        "CD109 → HPA-15"
+       ],
+       [
+        "FA6",
+        "GPIV (CD36) → Nak"
+       ],
+       [
+        "W6/32",
+        "β2m → HLA class I"
+       ]
+      ],
+      "note": "\"P2 ใหญ่สุด\" — P2 จับ GP ที่มีมากที่สุดและครอบคลุม HPA มากที่สุด"
+     }
+    ],
+    "figs": {
+     "sprca": {
+      "title": "SPRCA: untreated เทียบ chloroquine-treated platelets",
+      "cap": "ใน SPRCA เม็ดเลือดแดง indicator ที่ **กระจายตัวเต็มก้นหลุม = ผลบวก** ส่วนที่ **ตกเป็นเม็ดกระดุม = ผลลบ** การทดสอบคู่กับเกล็ดเลือดที่ผ่าน **chloroquine** (ลอก HLA ออก) ทำให้แยกได้ว่า: บวกเฉพาะ untreated = **anti-HLA**, บวกทั้งคู่ = **anti-HPA** (อาจมี HLA ร่วม), ลบทั้งคู่ = ไม่พบแอนติบอดี",
+      "svg": "<svg viewBox=\"0 0 420 236\" role=\"img\" aria-label=\"การอ่านผล SPRCA และการแยกแอนติบอดีต่อ HLA กับ HPA\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">อ่านผล SPRCA (และ MPHA) และแยก anti-HLA กับ anti-HPA</text><text x=\"200\" y=\"42\" class=\"mid b\" style=\"font-size:11px\">ผู้ป่วย A</text><text x=\"280\" y=\"42\" class=\"mid b\" style=\"font-size:11px\">ผู้ป่วย B</text><text x=\"360\" y=\"42\" class=\"mid b\" style=\"font-size:11px\">ผู้ป่วย C</text><text x=\"10\" y=\"78\" style=\"font-size:10.5px\"><tspan x=\"10\" dy=\"0\">เกล็ดเลือดปกติ</tspan><tspan x=\"10\" dy=\"1.25em\">(untreated)</tspan></text><text x=\"10\" y=\"138\" style=\"font-size:10.5px\"><tspan x=\"10\" dy=\"0\">ผ่าน chloroquine</tspan><tspan x=\"10\" dy=\"1.25em\">(ไม่มี HLA)</tspan></text><circle cx=\"200\" cy=\"84\" r=\"18\" class=\"bx\"/><circle cx=\"190.0\" cy=\"79.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"190.0\" cy=\"84.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"190.0\" cy=\"89.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"195.0\" cy=\"74.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"195.0\" cy=\"79.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"195.0\" cy=\"84.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"195.0\" cy=\"89.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"195.0\" cy=\"94.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"200.0\" cy=\"74.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"200.0\" cy=\"79.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"200.0\" cy=\"84.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"200.0\" cy=\"89.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"200.0\" cy=\"94.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"205.0\" cy=\"74.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"205.0\" cy=\"79.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"205.0\" cy=\"84.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"205.0\" cy=\"89.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"205.0\" cy=\"94.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"210.0\" cy=\"79.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"210.0\" cy=\"84.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"210.0\" cy=\"89.0\" r=\"1.7\" class=\"inkf\"/><text x=\"226\" y=\"88\" class=\"b tok\" style=\"font-size:12px\">+</text><circle cx=\"200\" cy=\"144\" r=\"18\" class=\"bx\"/><circle cx=\"200\" cy=\"144\" r=\"5.0\" class=\"inkf\"/><text x=\"226\" y=\"148\" class=\"b tbad\" style=\"font-size:12px\">−</text><circle cx=\"280\" cy=\"84\" r=\"18\" class=\"bx\"/><circle cx=\"270.0\" cy=\"79.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"270.0\" cy=\"84.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"270.0\" cy=\"89.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"275.0\" cy=\"74.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"275.0\" cy=\"79.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"275.0\" cy=\"84.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"275.0\" cy=\"89.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"275.0\" cy=\"94.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"280.0\" cy=\"74.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"280.0\" cy=\"79.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"280.0\" cy=\"84.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"280.0\" cy=\"89.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"280.0\" cy=\"94.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"285.0\" cy=\"74.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"285.0\" cy=\"79.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"285.0\" cy=\"84.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"285.0\" cy=\"89.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"285.0\" cy=\"94.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"290.0\" cy=\"79.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"290.0\" cy=\"84.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"290.0\" cy=\"89.0\" r=\"1.7\" class=\"inkf\"/><text x=\"306\" y=\"88\" class=\"b tok\" style=\"font-size:12px\">+</text><circle cx=\"280\" cy=\"144\" r=\"18\" class=\"bx\"/><circle cx=\"270.0\" cy=\"139.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"270.0\" cy=\"144.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"270.0\" cy=\"149.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"275.0\" cy=\"134.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"275.0\" cy=\"139.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"275.0\" cy=\"144.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"275.0\" cy=\"149.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"275.0\" cy=\"154.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"280.0\" cy=\"134.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"280.0\" cy=\"139.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"280.0\" cy=\"144.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"280.0\" cy=\"149.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"280.0\" cy=\"154.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"285.0\" cy=\"134.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"285.0\" cy=\"139.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"285.0\" cy=\"144.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"285.0\" cy=\"149.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"285.0\" cy=\"154.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"290.0\" cy=\"139.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"290.0\" cy=\"144.0\" r=\"1.7\" class=\"inkf\"/><circle cx=\"290.0\" cy=\"149.0\" r=\"1.7\" class=\"inkf\"/><text x=\"306\" y=\"148\" class=\"b tok\" style=\"font-size:12px\">+</text><circle cx=\"360\" cy=\"84\" r=\"18\" class=\"bx\"/><circle cx=\"360\" cy=\"84\" r=\"5.0\" class=\"inkf\"/><text x=\"386\" y=\"88\" class=\"b tbad\" style=\"font-size:12px\">−</text><circle cx=\"360\" cy=\"144\" r=\"18\" class=\"bx\"/><circle cx=\"360\" cy=\"144\" r=\"5.0\" class=\"inkf\"/><text x=\"386\" y=\"148\" class=\"b tbad\" style=\"font-size:12px\">−</text><text x=\"200\" y=\"182\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"200\" dy=\"0\">anti-HLA</tspan><tspan x=\"200\" dy=\"1.25em\">class I</tspan></text><text x=\"280\" y=\"182\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"280\" dy=\"0\">anti-HPA</tspan><tspan x=\"280\" dy=\"1.25em\">(± HLA)</tspan></text><text x=\"360\" y=\"182\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"360\" dy=\"0\">ไม่พบ</tspan><tspan x=\"360\" dy=\"1.25em\">แอนติบอดี</tspan></text><circle cx=\"24\" cy=\"222\" r=\"9\" class=\"bx\"/><circle cx=\"19.0\" cy=\"219.5\" r=\"0.85\" class=\"inkf\"/><circle cx=\"19.0\" cy=\"222.0\" r=\"0.85\" class=\"inkf\"/><circle cx=\"19.0\" cy=\"224.5\" r=\"0.85\" class=\"inkf\"/><circle cx=\"21.5\" cy=\"217.0\" r=\"0.85\" class=\"inkf\"/><circle cx=\"21.5\" cy=\"219.5\" r=\"0.85\" class=\"inkf\"/><circle cx=\"21.5\" cy=\"222.0\" r=\"0.85\" class=\"inkf\"/><circle cx=\"21.5\" cy=\"224.5\" r=\"0.85\" class=\"inkf\"/><circle cx=\"21.5\" cy=\"227.0\" r=\"0.85\" class=\"inkf\"/><circle cx=\"24.0\" cy=\"217.0\" r=\"0.85\" class=\"inkf\"/><circle cx=\"24.0\" cy=\"219.5\" r=\"0.85\" class=\"inkf\"/><circle cx=\"24.0\" cy=\"222.0\" r=\"0.85\" class=\"inkf\"/><circle cx=\"24.0\" cy=\"224.5\" r=\"0.85\" class=\"inkf\"/><circle cx=\"24.0\" cy=\"227.0\" r=\"0.85\" class=\"inkf\"/><circle cx=\"26.5\" cy=\"217.0\" r=\"0.85\" class=\"inkf\"/><circle cx=\"26.5\" cy=\"219.5\" r=\"0.85\" class=\"inkf\"/><circle cx=\"26.5\" cy=\"222.0\" r=\"0.85\" class=\"inkf\"/><circle cx=\"26.5\" cy=\"224.5\" r=\"0.85\" class=\"inkf\"/><circle cx=\"26.5\" cy=\"227.0\" r=\"0.85\" class=\"inkf\"/><circle cx=\"29.0\" cy=\"219.5\" r=\"0.85\" class=\"inkf\"/><circle cx=\"29.0\" cy=\"222.0\" r=\"0.85\" class=\"inkf\"/><circle cx=\"29.0\" cy=\"224.5\" r=\"0.85\" class=\"inkf\"/><text x=\"40\" y=\"226\" style=\"font-size:10.5px\">กระจายเต็มก้นหลุม = บวก</text><circle cx=\"226\" cy=\"222\" r=\"9\" class=\"bx\"/><circle cx=\"226\" cy=\"222\" r=\"3.0\" class=\"inkf\"/><text x=\"242\" y=\"226\" style=\"font-size:10.5px\">ตกเป็นเม็ดกระดุม = ลบ</text></svg>"
+     }
+    },
+    "anims": {
+     "maipa": {
+      "title": "ขั้นตอน MAIPA (monoclonal antibody immobilization of platelet antigens)",
+      "svg": "<svg viewBox=\"0 0 420 290\" role=\"img\" aria-label=\"ขั้นตอน MAIPA 6 ขั้น\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">MAIPA — หาแอนติบอดีแยกตาม glycoprotein</text><g data-s=\"1\"><rect x=\"10\" y=\"26\" width=\"196\" height=\"80\" rx=\"6\" class=\"sk\"/><circle cx=\"22\" cy=\"38\" r=\"8\" class=\"acf\"/><text x=\"22\" y=\"42\" class=\"mid b tpa\" style=\"font-size:10px\">1</text><ellipse cx=\"60\" cy=\"84\" rx=\"30\" ry=\"10\" class=\"bx\"/><rect x=\"46\" y=\"64\" width=\"6\" height=\"10\" rx=\"1\" class=\"ac\"/><rect x=\"68\" y=\"64\" width=\"6\" height=\"10\" rx=\"1\" class=\"ac\"/><path d=\"M49 46.0 L49 55 M49 55 L44.0 62.0 M49 55 L54.0 62.0\" class=\"lbad w2\"/><path d=\"M71 46.0 L71 55 M71 55 L66.0 62.0 M71 55 L76.0 62.0\" class=\"lbad w2\"/><path d=\"M90 41.0 L90 50 M90 50 L85.0 57.0 M90 50 L95.0 57.0\" class=\"lbad w2\"/><text x=\"104\" y=\"56\" style=\"font-size:10px\"><tspan x=\"104\" dy=\"0\">เกล็ดเลือดที่รู้ HPA</tspan><tspan x=\"104\" dy=\"1.3em\">+ ซีรัมผู้ป่วย</tspan><tspan x=\"104\" dy=\"1.3em\">IgG จับ GP</tspan></text></g><g data-s=\"2\"><rect x=\"214\" y=\"26\" width=\"196\" height=\"80\" rx=\"6\" class=\"sk\"/><circle cx=\"226\" cy=\"38\" r=\"8\" class=\"acf\"/><text x=\"226\" y=\"42\" class=\"mid b tpa\" style=\"font-size:10px\">2</text><ellipse cx=\"264\" cy=\"84\" rx=\"30\" ry=\"10\" class=\"bx\"/><rect x=\"250\" y=\"64\" width=\"6\" height=\"10\" rx=\"1\" class=\"ac\"/><rect x=\"272\" y=\"64\" width=\"6\" height=\"10\" rx=\"1\" class=\"ac\"/><path d=\"M253 46.0 L253 55 M253 55 L248.0 62.0 M253 55 L258.0 62.0\" class=\"lbad w2\"/><path d=\"M275 46.0 L275 55 M275 55 L270.0 62.0 M275 55 L280.0 62.0\" class=\"lbad w2\"/><line x1=\"292\" y1=\"56\" x2=\"304\" y2=\"46\" class=\"lmu da\" marker-end=\"url(#ah-mu)\"/><text x=\"308\" y=\"56\" style=\"font-size:10px\"><tspan x=\"308\" dy=\"0\">ล้าง (wash)</tspan><tspan x=\"308\" dy=\"1.3em\">เอาแอนติบอดี</tspan><tspan x=\"308\" dy=\"1.3em\">ส่วนเกินออก</tspan></text></g><g data-s=\"3\"><rect x=\"10\" y=\"114\" width=\"196\" height=\"80\" rx=\"6\" class=\"sk\"/><circle cx=\"22\" cy=\"126\" r=\"8\" class=\"acf\"/><text x=\"22\" y=\"130\" class=\"mid b tpa\" style=\"font-size:10px\">3</text><ellipse cx=\"60\" cy=\"172\" rx=\"30\" ry=\"10\" class=\"bx\"/><rect x=\"46\" y=\"152\" width=\"6\" height=\"10\" rx=\"1\" class=\"ac\"/><rect x=\"68\" y=\"152\" width=\"6\" height=\"10\" rx=\"1\" class=\"ac\"/><path d=\"M49 134.0 L49 143 M49 143 L44.0 150.0 M49 143 L54.0 150.0\" class=\"lbad w2\"/><path d=\"M71 134.0 L71 143 M71 143 L66.0 150.0 M71 143 L76.0 150.0\" class=\"lbad w2\"/><path d=\"M90.0 157 L81 157 M81 157 L74.0 152.0 M81 157 L74.0 162.0\" class=\"lac w2\"/><text x=\"104\" y=\"144\" style=\"font-size:10px\"><tspan x=\"104\" dy=\"0\">เติม mouse MoAb</tspan><tspan x=\"104\" dy=\"1.3em\">จำเพาะ GP</tspan><tspan x=\"104\" dy=\"1.3em\">เช่น P2 → IIb/IIIa</tspan></text></g><g data-s=\"4\"><rect x=\"214\" y=\"114\" width=\"196\" height=\"80\" rx=\"6\" class=\"sk\"/><circle cx=\"226\" cy=\"126\" r=\"8\" class=\"acf\"/><text x=\"226\" y=\"130\" class=\"mid b tpa\" style=\"font-size:10px\">4</text><path d=\"M234 172 Q234 162 252 162\" class=\"lmu da\"/><path d=\"M276 182 Q294 182 294 172\" class=\"lmu da\"/><rect x=\"260\" y=\"150\" width=\"8\" height=\"7\" rx=\"1\" class=\"ac\"/><path d=\"M264 133.0 L264 142 M264 142 L259.0 149.0 M264 142 L269.0 149.0\" class=\"lbad w2\"/><path d=\"M264 173.0 L264 164 M264 164 L259.0 157.0 M264 164 L269.0 157.0\" class=\"lac w2\"/><text x=\"308\" y=\"144\" style=\"font-size:10px\"><tspan x=\"308\" dy=\"0\">lyse เกล็ดเลือด</tspan><tspan x=\"308\" dy=\"1.3em\">ได้ complex</tspan><tspan x=\"308\" dy=\"1.3em\">GP–IgG–MoAb</tspan></text></g><g data-s=\"5\"><rect x=\"10\" y=\"202\" width=\"196\" height=\"80\" rx=\"6\" class=\"sk\"/><circle cx=\"22\" cy=\"214\" r=\"8\" class=\"acf\"/><text x=\"22\" y=\"218\" class=\"mid b tpa\" style=\"font-size:10px\">5</text><path d=\"M30 216 L30 268 Q30 276 38 276 L82 276 Q90 276 90 268 L90 216\" class=\"ln w2\"/><path d=\"M60 275.0 L60 266 M60 266 L55.0 259.0 M60 266 L65.0 259.0\" class=\"lmu w2\"/><path d=\"M60 261.0 L60 252 M60 252 L55.0 245.0 M60 252 L65.0 245.0\" class=\"lac w2\"/><rect x=\"56\" y=\"238\" width=\"8\" height=\"7\" rx=\"1\" class=\"ac\"/><path d=\"M60 221.0 L60 230 M60 230 L55.0 237.0 M60 230 L65.0 237.0\" class=\"lbad w2\"/><text x=\"104\" y=\"232\" style=\"font-size:10px\"><tspan x=\"104\" dy=\"0\">ใส่หลุมเคลือบ</tspan><tspan x=\"104\" dy=\"1.3em\">goat anti-mouse IgG</tspan><tspan x=\"104\" dy=\"1.3em\">→ จับ MoAb ไว้</tspan></text></g><g data-s=\"6\"><rect x=\"214\" y=\"202\" width=\"196\" height=\"80\" rx=\"6\" class=\"sk\"/><circle cx=\"226\" cy=\"214\" r=\"8\" class=\"acf\"/><text x=\"226\" y=\"218\" class=\"mid b tpa\" style=\"font-size:10px\">6</text><rect x=\"236\" y=\"262\" width=\"56\" height=\"12\" rx=\"2\" class=\"ms\"/><path d=\"M234 216 L234 268 Q234 276 242 276 L286 276 Q294 276 294 268 L294 216\" class=\"ln w2\"/><path d=\"M264 275.0 L264 266 M264 266 L259.0 259.0 M264 266 L269.0 259.0\" class=\"lmu w2\"/><path d=\"M264 261.0 L264 252 M264 252 L259.0 245.0 M264 252 L269.0 245.0\" class=\"lac w2\"/><rect x=\"260\" y=\"238\" width=\"8\" height=\"7\" rx=\"1\" class=\"ac\"/><path d=\"M264 221.0 L264 230 M264 230 L259.0 237.0 M264 230 L269.0 237.0\" class=\"lbad w2\"/><circle cx=\"273\" cy=\"218\" r=\"4\" class=\"msf\"/><text x=\"308\" y=\"232\" style=\"font-size:10px\"><tspan x=\"308\" dy=\"0\">HRP anti-human IgG</tspan><tspan x=\"308\" dy=\"1.3em\">+ OPD → เกิดสี</tspan><tspan x=\"308\" dy=\"1.3em\">= มีแอนติบอดีต่อ GP</tspan></text></g></svg>",
+      "steps": [
+       {
+        "t": "ผสมเกล็ดเลือดกับซีรัม",
+        "cap": "นำ **เกล็ดเลือดที่ทราบชนิดแอนติเจน** มาทำปฏิกิริยากับ **ซีรัมผู้ป่วย** ถ้ามีแอนติบอดี (เส้นสีแดง) จะไปจับ GP ที่มีแอนติเจนตรงกัน"
+       },
+       {
+        "t": "ล้าง",
+        "cap": "ปั่นล้างเพื่อ **กำจัด excess antibody** เหลือเฉพาะแอนติบอดีที่จับอยู่บนผิวเกล็ดเลือด"
+       },
+       {
+        "t": "เติม mouse monoclonal antibody",
+        "cap": "เติม **mouse anti-human MoAb** ที่จำเพาะกับ GP แต่ละกลุ่ม เช่น **P2** → GPIIb/IIIa (HPA-1, -3, -4, -6), **Gi9** → GPIa/IIa (HPA-5), **AK2** → GPIb/IX (HPA-2), **TEA2** → CD109 (HPA-15), **FA6.152** → GPIV (Nak), **W6/32** → β2-microglobulin (HLA class I)"
+       },
+       {
+        "t": "ทำให้เกล็ดเลือดแตก",
+        "cap": "ใช้ detergent ทำให้เกล็ดเลือดแตก (lyse) ได้ **trimolecular complex** คือ GP + แอนติบอดีผู้ป่วย + MoAb ลอยอยู่ใน lysate (ขั้น lyse เป็นขั้นมาตรฐานของ MAIPA ที่สไลด์ไม่ได้เขียนแยก)"
+       },
+       {
+        "t": "จับไว้บนหลุม",
+        "cap": "นำ lysate ใส่ microtiter **F plate ที่เคลือบ goat anti-mouse IgG** ซึ่งจับส่วน MoAb ไว้ → complex ทั้งชุดติดอยู่บนก้นหลุม"
+       },
+       {
+        "t": "ตรวจจับด้วยสี",
+        "cap": "เติม **horseradish peroxidase-labeled goat anti-human IgG** แล้วเติม **OPD substrate** ถ้ามีแอนติบอดีของผู้ป่วยอยู่ใน complex จะเกิดสี → **บวกต่อ GP ตัวนั้น** ข้อดีคือแยกได้ว่าแอนติบอดีจับ GP ไหน และแยก HLA ออกจาก HPA ได้"
+       }
+      ]
+     }
+    },
+    "items": [
+     {
+      "id": "P05-1",
+      "kind": "mcq",
+      "stem": "ใน MAIPA ถ้าต้องการตรวจแอนติบอดีต่อ HPA-1, -3, -4 ควรใช้ mouse monoclonal antibody ตัวใด",
+      "choices": [
+       "Gi9",
+       "P2",
+       "AK2",
+       "TEA2",
+       "W6/32"
+      ],
+      "answer": 1,
+      "explain": "**MoAb P2** จำเพาะกับ **GPIIb/IIIa** ซึ่งเป็นที่อยู่ของ HPA-1, -3, -4 และ -6\n- Gi9 จับ GPIa/IIa (HPA-5)\n- AK2 จับ GPIb/IX (HPA-2)\n- TEA2 จับ CD109 (HPA-15)\n- W6/32 จับ β2-microglobulin (HLA class I)",
+      "pearl": "P2 = GPIIb/IIIa = HPA-1, 3, 4, 6",
+      "topic": "MAIPA monoclonal antibodies",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.3"
+      ]
+     },
+     {
+      "id": "P05-2",
+      "kind": "mcq",
+      "stem": "MoAb W6/32 ใน MAIPA ใช้ตรวจหาแอนติบอดีชนิดใด",
+      "choices": [
+       "anti-HPA-5",
+       "anti-HPA-15",
+       "anti-Nak (GPIV)",
+       "anti-HPA-2",
+       "anti-HLA class I (จับ β2-microglobulin)"
+      ],
+      "answer": 4,
+      "explain": "**W6/32** จำเพาะกับ **β2-microglobulin** ซึ่งเป็นส่วนของ **HLA class I** จึงใช้ตรวจ anti-HLA class I แยกจาก anti-HPA\n- anti-HPA-5 ใช้ Gi9\n- anti-HPA-15 ใช้ TEA2\n- anti-Nak ใช้ FA6.152\n- anti-HPA-2 ใช้ AK2",
+      "pearl": "W6/32 = HLA class I",
+      "topic": "MAIPA monoclonal antibodies",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.3"
+      ]
+     },
+     {
+      "id": "P05-3",
+      "kind": "mcq",
+      "stem": "ในขั้นสุดท้ายของ MAIPA สารใดเป็นตัว **ตรวจจับแอนติบอดีของผู้ป่วย** จนเกิดสี",
+      "choices": [
+       "goat anti-mouse IgG ที่เคลือบหลุม",
+       "mouse monoclonal antibody",
+       "HRP-labeled goat anti-human IgG ร่วมกับ OPD substrate",
+       "indicator red cells",
+       "chloroquine"
+      ],
+      "answer": 2,
+      "explain": "หลุมเคลือบด้วย **goat anti-mouse IgG** ไว้จับ MoAb (ทำหน้าที่ \"ยึด\" complex) แต่ตัวที่บอกว่ามี **แอนติบอดีของมนุษย์ (ผู้ป่วย)** อยู่ใน complex คือ **HRP-labeled goat anti-human IgG** แล้วเกิดสีเมื่อเติม **OPD substrate**\n- mouse MoAb ใช้เลือก GP ไม่ได้ตรวจจับแอนติบอดีผู้ป่วย\n- indicator red cells ใช้ใน SPRCA/MPHA ไม่ใช่ MAIPA\n- chloroquine ใช้ลอก HLA",
+      "pearl": "จับด้วย anti-mouse; ตรวจจับด้วย HRP anti-human IgG",
+      "topic": "MAIPA principle",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.3"
+      ]
+     },
+     {
+      "id": "P05-4",
+      "kind": "mcq",
+      "stem": "ผล SPRCA ของซีรัมผู้ป่วย: กับเกล็ดเลือด untreated ได้ **บวก** แต่กับเกล็ดเลือดที่ผ่าน chloroquine ได้ **ลบ** แปลผลอย่างไร",
+      "choices": [
+       "มีแอนติบอดีต่อ HLA class I",
+       "มีแอนติบอดีต่อ HPA",
+       "ไม่มีแอนติบอดีต่อเกล็ดเลือด",
+       "มีทั้ง anti-HLA และ anti-HPA",
+       "ผลผิดพลาดเพราะ chloroquine ทำลายเกล็ดเลือด"
+      ],
+      "answer": 0,
+      "explain": "chloroquine **ลอก HLA class I ออกจากผิวเกล็ดเลือด** แต่ยังคงแอนติเจน HPA ไว้\n- ถ้าบวกกับ untreated แต่ลบเมื่อ HLA หายไป แสดงว่าปฏิกิริยามาจาก **anti-HLA**\n- ถ้าเป็น anti-HPA หรือมีทั้งคู่ จะยังบวกกับเกล็ดเลือดที่ผ่าน chloroquine\n- ถ้าไม่มีแอนติบอดีจะลบทั้งสองแบบ",
+      "pearl": "หายเมื่อลอก HLA = anti-HLA",
+      "topic": "SPRCA interpretation",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.3"
+      ]
+     },
+     {
+      "id": "P05-5",
+      "kind": "mcq",
+      "stem": "การอ่านผล SPRCA หลังปั่นแผ่น U plate ข้อใดถูกต้อง",
+      "choices": [
+       "เม็ดเลือดแดงตกเป็นเม็ดกระดุม = ผลบวก",
+       "สีเหลืองเข้มขึ้น = ผลบวก",
+       "เม็ดเลือดแดงแตก (hemolysis) = ผลบวก",
+       "เม็ดเลือดแดงกระจายตัวเต็มก้นหลุม = ผลบวก",
+       "มีตะกอนขาวที่ขอบหลุม = ผลบวก"
+      ],
+      "answer": 3,
+      "explain": "สไลด์ระบุว่าการอ่านผลพิจารณาการกระจายตัวของ sensitized red cells: **กระจายตัว = ผลบวก** เพราะเม็ดเลือดแดงยึดเกาะกับแอนติบอดีที่ติดอยู่บนก้นหลุม ถ้าไม่มีแอนติบอดี เม็ดเลือดแดงไม่มีที่ยึดจึง **ตกเป็นเม็ดกระดุม = ผลลบ**\n- การวัดสีเป็นของ MAIPA/ELISA\n- SPRCA ไม่ได้อ่านจาก hemolysis หรือตะกอนขาว",
+      "pearl": "carpet = บวก, button = ลบ",
+      "topic": "SPRCA reading",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.3"
+      ]
+     },
+     {
+      "id": "P05-6",
+      "kind": "mcq",
+      "stem": "ในการทำ SPRCA วัตถุประสงค์ของการใช้เกล็ดเลือดที่ผ่าน **chloroquine** คือข้อใด",
+      "choices": [
+       "ทำให้เกล็ดเลือดไม่จับกลุ่มกันเอง",
+       "ลอกแอนติเจน HLA ออก เพื่อแยก anti-HLA ออกจาก anti-HPA",
+       "เพิ่มการแสดงออกของ HPA",
+       "ทำลาย IgM ในซีรัม",
+       "ทำให้เกล็ดเลือดเก็บได้นานที่ −70 °C"
+      ],
+      "answer": 1,
+      "explain": "สไลด์ระบุว่าเตรียม platelet suspension แบบ untreated และ **chloroquine treated (HLA antigen removed)** เพื่อหาแอนติบอดีในซีรัมผู้ป่วยและ **แยกว่าเป็น anti-HLA และ/หรือ anti-HPA**\n- การทำลาย IgM ใช้ DTT\n- chloroquine ไม่ได้เพิ่ม HPA หรือช่วยเก็บรักษา\n- ไม่ได้ใช้ป้องกันการจับกลุ่ม",
+      "pearl": "chloroquine = ลอก HLA",
+      "topic": "SPRCA chloroquine",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p-06",
+    "title": "การตรวจแอนติเจน HPA (typing) และการจัดหา HPA-matched platelets",
+    "summary": "serology ตรวจ HPA ได้ยาก จึงใช้ genotyping หา SNP แล้วแปลเป็น predicted phenotype เพื่อจัดหาเกล็ดเลือดที่ตรงกันและยืนยันสาเหตุของ FNAIT",
+    "minutes": 10,
+    "source": "สไลด์ HPA หน้า 16, 25–26",
+    "nl": [
+     "3.3",
+     "3.5"
+    ],
+    "md": "### ทำไมต้องตรวจแอนติเจน HPA\n1. แก้ปัญหาเกล็ดเลือดต่ำที่เกิดจาก anti-HPA โดยเฉพาะผู้ป่วย **MPR** → ตรวจ HPA ผู้ป่วยแล้วจัดหา **HPA-matched platelets**\n2. ตรวจ HPA ของ **บิดาและมารดาของผู้ป่วย FNAIT** เพื่อยืนยันว่าแม่สร้างแอนติบอดีต่อแอนติเจนของพ่อที่ถ่ายทอดมาที่ทารก\n\n### Serology มีข้อจำกัด\n1. ปริมาณเกล็ดเลือดของผู้ป่วยต่ำ ได้เซลล์ไม่พอทดสอบ\n2. ขาดแอนติซีรัมที่ใช้ทดสอบ\n3. ไม่มีการพัฒนา monoclonal antibody สำหรับใช้งาน\n\nจึงนำ **การตรวจระดับโมเลกุล** มาใช้แทน และเป็นที่นิยมแพร่หลายในปัจจุบัน\n\n[[fig:typing]]\n\n### เทคนิคโมเลกุลที่ใช้\n| เทคนิค | ข้อสังเกต |\n|---|---|\n| **PCR-SSP** (sequence-specific primer) | ง่าย ราคาไม่แพง ใช้กันแพร่หลาย แต่ **ไม่เหมาะกับตัวอย่างจำนวนมาก** |\n| **PCR-RFLP** (restriction fragment length polymorphism) | ตัด PCR product ด้วย restriction enzyme |\n| **PCR-SSO** (sequence-specific oligonucleotide probes) | ใช้ probe จำเพาะ |\n| **Real-time PCR** | อ่านผลระหว่างเพิ่มจำนวน |\n| **Multiplex PCR, bead arrays** | high-throughput ตรวจหลาย allele พร้อมกันในหลอดเดียว |\n\nหลักการส่วนใหญ่คือหา **ตำแหน่ง SNP** ที่ทำให้โปรตีนของแอนติเจนเปลี่ยน\n\n[[fig:sspgel]]\n\n### ข้อควรระวังของการตรวจระดับโมเลกุล\n1. **ผลบวกปลอม (false positive)** จากการปนเปื้อนของตัวอย่าง DNA และคุณภาพของ DNA\n2. **ผลลบปลอม (false negative)** จาก DNA ไม่บริสุทธิ์ หรือสภาวะการทดสอบไม่เหมาะสม\n3. ผลที่ได้คือ **antigen genotype** ต้องแปลเป็น **predicted phenotype** และ mutation ในจุดที่ยังไม่มีรายงานอาจทำให้ผลผิด หรือยับยั้งการแสดงออกของแอนติเจนได้\n4. บางกรณีจึงควร **ตรวจคู่กับ serology** เพื่อสรุปผลให้ถูกต้องขึ้น\n\n### HPA-matched platelets\n1. ผู้ป่วย MPR ส่วนใหญ่เกิดจาก **anti-HLA class I** ซึ่งพบได้ทั้งบนเม็ดเลือดขาวและเกล็ดเลือด\n2. โอกาสสร้าง anti-HLA class I สูงถึง **ร้อยละ 39** ในผู้ที่ได้รับเม็ดเลือดแดงและเกล็ดเลือดเป็นประจำ\n3. ลดลงเหลือ **ร้อยละ 15** เมื่อได้รับส่วนประกอบที่มีเม็ดเลือดขาวต่ำ (**leukocyte depleted components**)\n4. แต่การลดเม็ดเลือดขาว **ป้องกันการสร้าง anti-HPA ไม่ได้** → การใช้ **HPA-matched platelets** จะช่วยลดโอกาสสร้างแอนติบอดี\n5. การจัดหาต้องตรวจ HPA ในผู้บริจาคจำนวนมากแล้ว **ขึ้นทะเบียน** — **ศูนย์บริการโลหิตแห่งชาติ สภากาชาดไทย** ตรวจ HPA ในผู้บริจาคโลหิตและผู้บริจาคเกล็ดเลือดที่ผ่านการตรวจ HLA class I และขึ้นทะเบียนไว้แล้ว",
+    "pearls": [
+     "serology typing ติดขัด: เกล็ดเลือดต่ำ ขาดแอนติซีรัม ไม่มี MoAb",
+     "Genotyping หา SNP: PCR-SSP, RFLP, SSO, real-time, multiplex, bead arrays",
+     "PCR-SSP ง่าย ถูก แต่ไม่เหมาะกับตัวอย่างจำนวนมาก → multiplex PCR",
+     "False + จากการปนเปื้อน DNA, false − จาก DNA ไม่บริสุทธิ์/สภาวะไม่เหมาะ",
+     "Leukodepletion ลด anti-HLA 39% → 15% แต่ไม่ป้องกัน anti-HPA"
+    ],
+    "figs": {
+     "typing": {
+      "title": "ทำไมต้องเปลี่ยนจาก serology มาเป็น genotyping",
+      "cap": "การตรวจ phenotype ด้วย serology ติดปัญหาเกล็ดเลือดผู้ป่วยต่ำ ขาดแอนติซีรัม และไม่มี MoAb จึงใช้เทคนิคโมเลกุลที่หา **SNP** แทน แล้วแปลผล genotype เป็น **predicted phenotype** ต้องระวังผลบวกปลอมจากการปนเปื้อน DNA และผลลบปลอมจาก DNA ไม่บริสุทธิ์หรือสภาวะไม่เหมาะ รวมถึง mutation ที่ยังไม่มีรายงาน บางกรณีจึงต้องตรวจคู่กับ serology",
+      "svg": "<svg viewBox=\"0 0 420 260\" role=\"img\" aria-label=\"ขั้นตอนจาก serology สู่ genotyping ของ HPA\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">จาก serology สู่ HPA genotyping</text><rect x=\"10\" y=\"26\" width=\"196\" height=\"88\" rx=\"6\" class=\"bad\"/><text x=\"20\" y=\"44\" class=\"b\" style=\"font-size:11px\">ข้อจำกัดของ serology</text><text x=\"20\" y=\"64\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">• เกล็ดเลือดผู้ป่วยต่ำ ได้เซลล์ไม่พอ</tspan><tspan x=\"20\" dy=\"1.35em\">• ขาดแอนติซีรัมที่ใช้ทดสอบ</tspan><tspan x=\"20\" dy=\"1.35em\">• ไม่มี monoclonal antibody</tspan></text><line x1=\"206\" y1=\"70\" x2=\"212\" y2=\"70\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"214\" y=\"26\" width=\"196\" height=\"88\" rx=\"6\" class=\"ok\"/><text x=\"224\" y=\"44\" class=\"b\" style=\"font-size:11px\">Genotyping: หาตำแหน่ง SNP</text><text x=\"224\" y=\"64\" style=\"font-size:10.5px\"><tspan x=\"224\" dy=\"0\">• PCR-SSP, PCR-RFLP, PCR-SSO</tspan><tspan x=\"224\" dy=\"1.35em\">• Real-time PCR</tspan><tspan x=\"224\" dy=\"1.35em\">• Multiplex PCR, bead arrays</tspan></text><line x1=\"312\" y1=\"114\" x2=\"280\" y2=\"126\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"110\" y=\"128\" width=\"200\" height=\"44\" rx=\"6\" class=\"wa\"/><text x=\"210\" y=\"146\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">genotype → predicted phenotype</tspan><tspan x=\"210\" dy=\"1.25em\">(ทายแอนติเจนที่แสดงบนผิวเซลล์)</tspan></text><line x1=\"160\" y1=\"172\" x2=\"108\" y2=\"184\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"260\" y1=\"172\" x2=\"312\" y2=\"184\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"10\" y=\"186\" width=\"196\" height=\"66\" rx=\"6\" class=\"ac\"/><text x=\"20\" y=\"204\" class=\"b\" style=\"font-size:11px\">ใช้ทำอะไร</text><text x=\"20\" y=\"222\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">• HPA-matched platelets (MPR)</tspan><tspan x=\"20\" dy=\"1.35em\">• typing พ่อ แม่ ทารก (FNAIT)</tspan></text><rect x=\"214\" y=\"186\" width=\"196\" height=\"66\" rx=\"6\" class=\"ms\"/><text x=\"224\" y=\"204\" class=\"b\" style=\"font-size:11px\">ข้อควรระวัง</text><text x=\"224\" y=\"220\" style=\"font-size:10px\"><tspan x=\"224\" dy=\"0\">• False +: DNA ปนเปื้อน, คุณภาพ DNA</tspan><tspan x=\"224\" dy=\"1.3em\">• False −: DNA ไม่บริสุทธิ์, สภาวะไม่เหมาะ</tspan><tspan x=\"224\" dy=\"1.3em\">• mutation ใหม่ → ทายผิด</tspan></text></svg>"
+     },
+     "sspgel": {
+      "title": "การอ่าน gel ของ HPA-1 typing ด้วย PCR-SSP",
+      "cap": "แต่ละตัวอย่างทำ PCR สองหลอด หลอดหนึ่งใช้ primer ที่จับเฉพาะ allele **1a** อีกหลอดจับเฉพาะ **1b** มีแถบ allele ในหลอดใด แปลว่ามี allele นั้น มีทั้งสองหลอด = **heterozygous 1a/1b** แถบ internal control ต้องขึ้นทุกหลอดเพื่อยืนยันว่า PCR ทำงาน (internal control เป็นหลักการทั่วไปของ PCR-SSP ที่เสริมนอกสไลด์) ภาพนี้เป็นแผนภาพหลักการ ไม่ใช่ขนาด bp จริง",
+      "svg": "<svg viewBox=\"0 0 420 222\" role=\"img\" aria-label=\"การอ่านผล PCR-SSP ของ HPA-1\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">PCR-SSP: primer จำเพาะ allele แยกคนละหลอด</text><rect x=\"150\" y=\"28\" width=\"260\" height=\"150\" rx=\"4\" class=\"sk\"/><rect x=\"164\" y=\"34\" width=\"22\" height=\"6\" rx=\"1\" class=\"ruf\"/><rect x=\"164\" y=\"72\" width=\"22\" height=\"5\" rx=\"1\" class=\"inkf\"/><rect x=\"164\" y=\"126\" width=\"22\" height=\"5\" rx=\"1\" class=\"acf\"/><text x=\"175\" y=\"194\" class=\"mid\" style=\"font-size:10.5px\">a</text><rect x=\"199\" y=\"34\" width=\"22\" height=\"6\" rx=\"1\" class=\"ruf\"/><rect x=\"199\" y=\"72\" width=\"22\" height=\"5\" rx=\"1\" class=\"inkf\"/><text x=\"210\" y=\"194\" class=\"mid\" style=\"font-size:10.5px\">b</text><rect x=\"249\" y=\"34\" width=\"22\" height=\"6\" rx=\"1\" class=\"ruf\"/><rect x=\"249\" y=\"72\" width=\"22\" height=\"5\" rx=\"1\" class=\"inkf\"/><rect x=\"249\" y=\"126\" width=\"22\" height=\"5\" rx=\"1\" class=\"acf\"/><text x=\"260\" y=\"194\" class=\"mid\" style=\"font-size:10.5px\">a</text><rect x=\"284\" y=\"34\" width=\"22\" height=\"6\" rx=\"1\" class=\"ruf\"/><rect x=\"284\" y=\"72\" width=\"22\" height=\"5\" rx=\"1\" class=\"inkf\"/><rect x=\"284\" y=\"126\" width=\"22\" height=\"5\" rx=\"1\" class=\"acf\"/><text x=\"295\" y=\"194\" class=\"mid\" style=\"font-size:10.5px\">b</text><rect x=\"334\" y=\"34\" width=\"22\" height=\"6\" rx=\"1\" class=\"ruf\"/><rect x=\"334\" y=\"72\" width=\"22\" height=\"5\" rx=\"1\" class=\"inkf\"/><text x=\"345\" y=\"194\" class=\"mid\" style=\"font-size:10.5px\">a</text><rect x=\"369\" y=\"34\" width=\"22\" height=\"6\" rx=\"1\" class=\"ruf\"/><rect x=\"369\" y=\"72\" width=\"22\" height=\"5\" rx=\"1\" class=\"inkf\"/><rect x=\"369\" y=\"126\" width=\"22\" height=\"5\" rx=\"1\" class=\"acf\"/><text x=\"380\" y=\"194\" class=\"mid\" style=\"font-size:10.5px\">b</text><text x=\"192\" y=\"212\" class=\"mid b\" style=\"font-size:10.5px\">1a/1a</text><text x=\"277\" y=\"212\" class=\"mid b\" style=\"font-size:10.5px\">1a/1b</text><text x=\"362\" y=\"212\" class=\"mid b\" style=\"font-size:10.5px\">1b/1b</text><line x1=\"140\" y1=\"75\" x2=\"158\" y2=\"75\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><line x1=\"140\" y1=\"128\" x2=\"158\" y2=\"128\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><text x=\"10\" y=\"64\" style=\"font-size:10px\"><tspan x=\"10\" dy=\"0\">แถบบน =</tspan><tspan x=\"10\" dy=\"1.3em\">internal control</tspan><tspan x=\"10\" dy=\"1.3em\">(PCR ทำงานจริง)</tspan></text><text x=\"10\" y=\"118\" style=\"font-size:10px\"><tspan x=\"10\" dy=\"0\">แถบล่าง =</tspan><tspan x=\"10\" dy=\"1.3em\">ผลผลิตจาก</tspan><tspan x=\"10\" dy=\"1.3em\">primer จำเพาะ allele</tspan></text><text x=\"10\" y=\"166\" style=\"font-size:10px\"><tspan x=\"10\" dy=\"0\">หลอด a = primer 1a</tspan><tspan x=\"10\" dy=\"1.3em\">หลอด b = primer 1b</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "P06-1",
+      "kind": "mcq",
+      "stem": "ข้อใดเป็นข้อจำกัดของการตรวจแอนติเจน HPA ด้วยวิธี serology ตามสไลด์",
+      "choices": [
+       "ตรวจ SNP ได้เพียงตำแหน่งเดียว",
+       "ต้องใช้ DNA คุณภาพสูง",
+       "เกิดผลบวกปลอมจากการปนเปื้อน DNA",
+       "ผู้ป่วยมีเกล็ดเลือดต่ำ ได้เซลล์ไม่พอทดสอบ",
+       "ใช้ได้เฉพาะตัวอย่างจำนวนมาก"
+      ],
+      "answer": 3,
+      "explain": "ข้อจำกัดของ serology คือ **ปริมาณเกล็ดเลือดในผู้ป่วยต่ำ** จนไม่พอทดสอบ **ขาดแอนติซีรัม** และ **ไม่มี monoclonal antibody** ให้ใช้\n- การตรวจ SNP, คุณภาพ DNA และผลบวกปลอมจากการปนเปื้อน DNA เป็นประเด็นของการตรวจระดับโมเลกุล\n- serology ไม่ได้จำกัดเฉพาะตัวอย่างจำนวนมาก",
+      "pearl": "serology: เซลล์น้อย ซีรัมขาด ไม่มี MoAb",
+      "topic": "Serologic typing limitations",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.3"
+      ]
+     },
+     {
+      "id": "P06-2",
+      "kind": "mcq",
+      "stem": "ผล HPA genotyping เป็นบวกต่อ allele ที่ผู้ป่วยไม่น่าจะมี ทั้งที่ serology ให้ผลลบ สาเหตุที่เป็นไปได้มากที่สุดของ **ผลบวกปลอม** คือข้อใด",
+      "choices": [
+       "การปนเปื้อนของตัวอย่าง DNA",
+       "DNA ไม่บริสุทธิ์",
+       "สภาวะการทดสอบไม่เหมาะสม",
+       "ผู้ป่วยมีเกล็ดเลือดต่ำ",
+       "ใช้ chloroquine มากเกินไป"
+      ],
+      "answer": 0,
+      "explain": "สไลด์ระบุว่าผลบวกปลอมเกิดจาก **การปนเปื้อนของตัวอย่าง DNA** และคุณภาพของ DNA ที่ใช้ทดสอบ\n- DNA ไม่บริสุทธิ์และสภาวะไม่เหมาะสมทำให้เกิด **ผลลบปลอม**\n- เกล็ดเลือดต่ำเป็นปัญหาของ serology ไม่ใช่ PCR\n- chloroquine ไม่เกี่ยวกับการตรวจ DNA",
+      "pearl": "False + = ปนเปื้อน, False − = DNA ไม่บริสุทธิ์",
+      "topic": "Molecular typing pitfalls",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.3"
+      ]
+     },
+     {
+      "id": "P06-3",
+      "kind": "mcq",
+      "stem": "ข้อเสียของ PCR-SSP ที่ทำให้มีการพัฒนาเป็น multiplex PCR คือข้อใด",
+      "choices": [
+       "ราคาแพงมาก",
+       "ต้องใช้เกล็ดเลือดสด",
+       "ไม่เหมาะกับการตรวจตัวอย่างจำนวนมาก",
+       "แยก heterozygous ไม่ได้",
+       "ต้องใช้แอนติซีรัมมาตรฐาน"
+      ],
+      "answer": 2,
+      "explain": "PCR-SSP ใช้แพร่หลายเพราะ **ง่ายและราคาไม่แพง** แต่ข้อเสียคือ **ไม่เหมาะกับตัวอย่างจำนวนมาก** (Wu et al., 2008) จึงพัฒนาเป็น **multiplex PCR** ที่ตรวจหลาย allele พร้อมกันในหลอดเดียว\n- PCR-SSP ไม่แพง ใช้ DNA ไม่ต้องใช้เกล็ดเลือดสดหรือแอนติซีรัม\n- แยก heterozygous ได้โดยดูว่าหลอด a และ b ขึ้นทั้งคู่",
+      "pearl": "SSP: ง่าย ถูก แต่ช้าเมื่อตัวอย่างเยอะ",
+      "topic": "PCR-SSP",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.3"
+      ]
+     },
+     {
+      "id": "P06-4",
+      "kind": "mcq",
+      "stem": "ผู้ป่วยมะเร็งเม็ดเลือดได้รับเม็ดเลือดแดงและเกล็ดเลือดเป็นประจำ แพทย์สั่งให้ใช้ leukocyte depleted components ผลที่คาดได้ตามสไลด์คือข้อใด",
+      "choices": [
+       "ป้องกันได้ทั้ง anti-HLA และ anti-HPA",
+       "ไม่มีผลต่อการสร้าง anti-HLA",
+       "เพิ่มโอกาสสร้าง anti-HPA",
+       "ลดโอกาสสร้าง anti-HLA เหลือ 0%",
+       "ลดโอกาสสร้าง anti-HLA class I จาก 39% เหลือ 15% แต่ไม่ป้องกัน anti-HPA"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ระบุว่าโอกาสสร้าง anti-HLA class I สูงถึง **39%** ในผู้ที่ได้รับเลือดประจำ และลดเหลือ **15%** เมื่อใช้ leukocyte depleted components เพราะเม็ดเลือดขาวเป็นตัวกระตุ้น HLA หลัก แต่ **ไม่ป้องกันการสร้าง anti-HPA** เพราะ HPA อยู่บนเกล็ดเลือดเอง\n- ไม่ได้ลดเป็น 0% และไม่ได้ป้องกัน anti-HPA\n- ไม่ได้เพิ่มโอกาสสร้าง anti-HPA",
+      "pearl": "Leukodepletion: HLA ↓ (39→15%), HPA ไม่ช่วย",
+      "topic": "HPA-matched platelets",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.5"
+      ]
+     },
+     {
+      "id": "P06-5",
+      "kind": "mcq",
+      "stem": "ผล PCR-SSP ของตัวอย่างหนึ่ง: แถบ internal control ขึ้นทั้งสองหลอด และแถบ allele ขึ้นทั้งหลอดที่ใช้ primer 1a และหลอดที่ใช้ primer 1b แปลผลอย่างไร",
+      "choices": [
+       "HPA-1a/1a",
+       "HPA-1a/1b",
+       "HPA-1b/1b",
+       "ผลใช้ไม่ได้เพราะ PCR ล้มเหลว",
+       "ปนเปื้อนแน่นอน ต้องทำซ้ำ"
+      ],
+      "answer": 1,
+      "explain": "PCR-SSP ใช้ primer ที่จับเฉพาะ allele แต่ละหลอด มีแถบ allele ในหลอดใดแปลว่ามี allele นั้น ขึ้นทั้งหลอด 1a และ 1b = **heterozygous HPA-1a/1b**\n- 1a/1a จะขึ้นเฉพาะหลอด a, 1b/1b ขึ้นเฉพาะหลอด b\n- internal control ขึ้นทั้งสองหลอดแปลว่า PCR ทำงาน ผลจึงใช้ได้\n- heterozygous พบได้ปกติ ไม่ได้แปลว่าปนเปื้อนเสมอ (ถ้าสงสัยจึงตรวจซ้ำหรือยืนยันด้วยวิธีอื่น)",
+      "pearl": "ขึ้นทั้ง a และ b = heterozygous",
+      "topic": "PCR-SSP reading",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p-07",
+    "title": "FNAIT, PTP และ ITP",
+    "summary": "FNAIT เกิดจาก IgG ของแม่ต่อแอนติเจนเกล็ดเลือดของทารกที่ได้จากพ่อ เกิดได้ตั้งแต่ครรภ์แรก PTP เกิด 7–10 วันหลังรับเลือดในคนที่เคยถูกกระตุ้น และ ITP เป็น autoimmune",
+    "minutes": 12,
+    "source": "สไลด์ HPA หน้า 17, 20, 29–30",
+    "nl": [
+     "3.4"
+    ],
+    "md": "### Fetomaternal and neonatal alloimmune thrombocytopenia (FMAIT/NAIT/FNAIT)\n1. แม่ตั้งครรภ์แล้วสร้าง **IgG** ต่อเกล็ดเลือดของลูก\n2. ลูกมีโอกาสเกิด **thrombocytopenia อย่างรุนแรง** และ **intracranial hemorrhage (ICH)**\n3. พบได้ **ตั้งแต่การตั้งครรภ์ครั้งแรก** เพราะ platelet antigen พบได้ตั้งแต่ระยะ fetus และแอนติบอดีสร้างและ **ผ่านรกได้ในไตรมาสที่ 2**\n4. อาการสำคัญคือ **เลือดออกที่ผิวหนังและเยื่อบุ**\n5. ส่วนใหญ่เกิดจาก **anti-HPA-1a**\n\n[[anim:fnait]]\n\n### การวินิจฉัย FNAIT ทางห้องปฏิบัติการ\nเน้นหา **ความแตกต่างของแอนติเจนบนเกล็ดเลือดของบิดาและมารดา** ที่ทำให้มารดาสร้างแอนติบอดีต่อเกล็ดเลือดของทารก\n1. ตรวจ HPA ให้ **ครอบคลุมทุกระบบที่สำคัญทางคลินิก**\n2. ตัวอย่าง: บิดา **heterozygous HPA-1a/1b** มารดา **homozygous HPA-1a/1a** → แอนติเจนของทารกอาจกระตุ้นให้มารดาสร้าง **anti-HPA-1b**\n3. ต้องตรวจ HPA ของทารกเพื่อยืนยัน โดยใช้ **เลือดทารกแรกเกิด** หรือ **DNA ของทารกที่ปนอยู่ในพลาสมามารดา**\n4. ทดสอบ **ซีรัมมารดากับเกล็ดเลือดบิดา** ทั้ง untreated และ chloroquine treated (SPRCA) เพื่อดูว่ามีแอนติบอดีต่อแอนติเจนบนเกล็ดเลือดบิดาหรือไม่\n\n[[fig:family]]\n\n#### การดูแลเบื้องต้น (เสริมนอกสไลด์)\n1. ทารกที่เลือดออกหรือเกล็ดเลือดต่ำมาก ให้เกล็ดเลือดที่ **ไม่มีแอนติเจนเป้าหมาย** (antigen-negative) หรือเกล็ดเลือดของมารดาที่ล้างพลาสมาออก ร่วมกับ IVIG\n2. ครรภ์ถัดไปมีความเสี่ยงซ้ำ ถ้าบิดาเป็น homozygous ทุกครรภ์เสี่ยง ถ้าเป็น heterozygous เสี่ยง 50%\n\n### Post-transfusion purpura (PTP)\n1. พบได้น้อย ส่วนใหญ่เกิดขึ้น **ภายใน 7–10 วัน หลังการให้เลือด**\n2. ผู้ป่วยส่วนใหญ่มีประวัติ **เคยถูกกระตุ้นด้วย platelet antigen มาก่อน** เช่น การตั้งครรภ์ หรือการรับเกล็ดเลือดที่ไม่ตรงกับของตนเอง\n3. สไลด์ระบุว่ามีรายงาน **anti-HPA-1b, 3a, 5a** เกี่ยวข้อง และ anti-HPA-1b ส่วนใหญ่พบในผู้ป่วย PTP\n4. (เสริมนอกสไลด์) ในตำราตะวันตก PTP แบบคลาสสิกคือหญิงที่ตั้งครรภ์หลายครั้งซึ่งเป็น HPA-1a negative แล้วสร้าง anti-HPA-1a จุดเด่นคือ **เกล็ดเลือดของผู้ป่วยเองถูกทำลายด้วย** ทั้งที่ไม่มีแอนติเจนนั้น รักษาด้วย IVIG\n\n### Idiopathic (immune) thrombocytopenic purpura (ITP)\n1. เป็น **autoimmune disorder**\n2. platelet antibody **IgG เพิ่มขึ้น** ทั้งใน acute และ chronic ITP\n3. **เด็ก** ส่วนใหญ่เป็นแบบ **acute** และ platelet antibody **IgM สูงกว่า** อย่างมีนัยสำคัญ\n4. **ผู้ใหญ่** ส่วนใหญ่เป็น **chronic** อยู่นานเกิน **6 เดือน**\n5. ผู้ป่วย ITP ที่ไม่เคยถูก alloimmunize ก็มี recovery และ survival ของเกล็ดเลือดที่ให้ลดลง แสดงว่าในพลาสมามี platelet-specific antibodies และ/หรือ HLA autoantibodies เกือบทุกราย และมักพบแอนติบอดีที่จับ platelet glycoproteins\n\n### เปรียบเทียบ 4 ภาวะ\n| ภาวะ | แอนติบอดี | ผู้ป่วย/ผู้ถูกทำลาย | เวลา/ลักษณะ |\n|---|---|---|---|\n| **FNAIT** | allo IgG ของแม่ (ส่วนใหญ่ anti-HPA-1a) | ทารก | ครรภ์แรกได้, ICH |\n| **PTP** | allo (anti-HPA-1b, 3a, 5a ตามสไลด์) | ผู้รับเลือดที่เคยถูกกระตุ้น | 7–10 วันหลังรับเลือด |\n| **MPR** | anti-HLA class I (~40%) > anti-HPA (10–15%) | ผู้ที่รับเกล็ดเลือดบ่อย | ให้แล้วไม่ขึ้น ดูจาก CCI |\n| **ITP** | auto (IgG; เด็กมี IgM สูง) | ตัวเอง | เด็ก acute, ผู้ใหญ่ chronic > 6 เดือน |",
+    "pearls": [
+     "FNAIT: IgG แม่ต่อแอนติเจนเกล็ดเลือดทารกที่ได้จากพ่อ ผ่านรกไตรมาส 2",
+     "FNAIT เกิดได้ตั้งแต่ครรภ์แรก เสี่ยง ICH ส่วนใหญ่จาก anti-HPA-1a",
+     "พ่อ 1a/1b × แม่ 1a/1a → anti-HPA-1b, ทารกเสี่ยง 50%",
+     "ยืนยัน HPA ทารกจากเลือดทารกหรือ DNA ทารกในพลาสมาแม่",
+     "PTP 7–10 วันหลังรับเลือด, ITP เด็ก acute (IgM ↑), ผู้ใหญ่ chronic > 6 เดือน"
+    ],
+    "mnem": [
+     {
+      "name": "FNAIT 4 คำ",
+      "what": "ลำดับกลไก FNAIT",
+      "lines": [
+       [
+        "พ่อให้",
+        "ทารกได้แอนติเจนที่แม่ไม่มีจากพ่อ"
+       ],
+       [
+        "แม่สร้าง",
+        "แม่สร้าง IgG anti-HPA"
+       ],
+       [
+        "รกส่ง",
+        "IgG ผ่านรกได้ตั้งแต่ไตรมาส 2"
+       ],
+       [
+        "ลูกเลือดออก",
+        "thrombocytopenia รุนแรง, ICH"
+       ]
+      ],
+      "note": "ต่างจาก HDFN ตรงที่เป็นได้ตั้งแต่ครรภ์แรก"
+     }
+    ],
+    "figs": {
+     "family": {
+      "title": "Punnett square ของ HPA-1 ในครอบครัว FNAIT",
+      "cap": "แม่ 1a/1a × พ่อ 1a/1b ทารกครึ่งหนึ่งได้ 1b จึงมีโอกาสถูก **anti-HPA-1b** ของแม่ทำลาย การวินิจฉัยต้องตรวจ HPA ของทั้งพ่อและแม่ให้ครอบคลุมทุกระบบที่สำคัญ แล้วยืนยันชนิดแอนติเจนของทารกจากเลือดทารกหรือ **DNA ทารกที่ปนอยู่ในพลาสมาแม่** และทดสอบซีรัมแม่กับเกล็ดเลือดพ่อทั้งแบบ untreated และ chloroquine treated",
+      "svg": "<svg viewBox=\"0 0 420 214\" role=\"img\" aria-label=\"Punnett square ของ HPA-1 ในครอบครัว FNAIT\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">FNAIT: ตรวจ HPA ของพ่อ แม่ และทารก</text><rect x=\"20\" y=\"40\" width=\"60\" height=\"30\" rx=\"4\" class=\"bx\"/><text x=\"50\" y=\"59\" class=\"mid\" style=\"font-size:10px\">แม่ \\ พ่อ</text><rect x=\"80\" y=\"40\" width=\"60\" height=\"30\" rx=\"4\" class=\"ok\"/><text x=\"110\" y=\"59\" class=\"mid b\" style=\"font-size:11px\">1a</text><rect x=\"140\" y=\"40\" width=\"60\" height=\"30\" rx=\"4\" class=\"ms\"/><text x=\"170\" y=\"59\" class=\"mid b\" style=\"font-size:11px\">1b</text><rect x=\"20\" y=\"70\" width=\"60\" height=\"40\" rx=\"4\" class=\"ok\"/><text x=\"50\" y=\"94\" class=\"mid b\" style=\"font-size:11px\">1a</text><rect x=\"80\" y=\"70\" width=\"60\" height=\"40\" rx=\"4\" class=\"bx\"/><text x=\"110\" y=\"88\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"110\" dy=\"0\">1a/1a</tspan><tspan x=\"110\" dy=\"1.25em\">ปลอดภัย</tspan></text><rect x=\"140\" y=\"70\" width=\"60\" height=\"40\" rx=\"4\" class=\"bad\"/><text x=\"170\" y=\"88\" class=\"mid b\" style=\"font-size:10px\"><tspan x=\"170\" dy=\"0\">1a/1b</tspan><tspan x=\"170\" dy=\"1.25em\">เสี่ยง</tspan></text><rect x=\"20\" y=\"110\" width=\"60\" height=\"40\" rx=\"4\" class=\"ok\"/><text x=\"50\" y=\"134\" class=\"mid b\" style=\"font-size:11px\">1a</text><rect x=\"80\" y=\"110\" width=\"60\" height=\"40\" rx=\"4\" class=\"bx\"/><text x=\"110\" y=\"128\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"110\" dy=\"0\">1a/1a</tspan><tspan x=\"110\" dy=\"1.25em\">ปลอดภัย</tspan></text><rect x=\"140\" y=\"110\" width=\"60\" height=\"40\" rx=\"4\" class=\"bad\"/><text x=\"170\" y=\"128\" class=\"mid b\" style=\"font-size:10px\"><tspan x=\"170\" dy=\"0\">1a/1b</tspan><tspan x=\"170\" dy=\"1.25em\">เสี่ยง</tspan></text><text x=\"20\" y=\"170\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">ทารกมีโอกาสได้ 1b = 50%</tspan><tspan x=\"20\" dy=\"1.35em\">ถ้าพ่อเป็น 1b/1b ทุกครรภ์เสี่ยง</tspan><tspan x=\"20\" dy=\"1.35em\">(เสริมนอกสไลด์)</tspan></text><rect x=\"214\" y=\"40\" width=\"196\" height=\"62\" rx=\"6\" class=\"ac\"/><text x=\"224\" y=\"58\" style=\"font-size:10.5px\"><tspan x=\"224\" dy=\"0\">ยืนยันชนิดแอนติเจนของทารก</tspan><tspan x=\"224\" dy=\"1.35em\">• เลือดทารกแรกเกิด</tspan><tspan x=\"224\" dy=\"1.35em\">• DNA ทารกในพลาสมาแม่</tspan></text><rect x=\"214\" y=\"112\" width=\"196\" height=\"62\" rx=\"6\" class=\"wa\"/><text x=\"224\" y=\"130\" style=\"font-size:10.5px\"><tspan x=\"224\" dy=\"0\">ซีรัมแม่ × เกล็ดเลือดพ่อ</tspan><tspan x=\"224\" dy=\"1.35em\">untreated + chloroquine</tspan><tspan x=\"224\" dy=\"1.35em\">→ แยก anti-HLA / anti-HPA</tspan></text></svg>"
+     }
+    },
+    "anims": {
+     "fnait": {
+      "title": "กลไก FNAIT ทีละขั้น (ตัวอย่าง anti-HPA-1b ตามสไลด์)",
+      "svg": "<svg viewBox=\"0 0 420 268\" role=\"img\" aria-label=\"กลไกการเกิด FNAIT\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">FNAIT — พ่อให้ แม่สร้าง รกส่ง ลูกเลือดออก</text><rect x=\"10\" y=\"66\" width=\"170\" height=\"140\" rx=\"6\" class=\"sk\"/><rect x=\"186\" y=\"66\" width=\"28\" height=\"140\" rx=\"4\" class=\"ms\"/><text x=\"200\" y=\"140\" class=\"mid b\" style=\"font-size:11px\">รก</text><rect x=\"220\" y=\"66\" width=\"190\" height=\"140\" rx=\"6\" class=\"sk\"/><text x=\"95\" y=\"198\" class=\"mid mu\" style=\"font-size:10.5px\">กระแสเลือดแม่</text><text x=\"315\" y=\"198\" class=\"mid mu\" style=\"font-size:10.5px\">ทารกในครรภ์ (1a/1b)</text><g data-s=\"1\"><rect x=\"10\" y=\"26\" width=\"170\" height=\"30\" rx=\"6\" class=\"ac\"/><text x=\"95\" y=\"45\" class=\"mid b\" style=\"font-size:11px\">แม่ HPA-1a/1a</text><rect x=\"240\" y=\"26\" width=\"170\" height=\"30\" rx=\"6\" class=\"wa\"/><text x=\"325\" y=\"45\" class=\"mid b\" style=\"font-size:11px\">พ่อ HPA-1a/1b</text></g><g data-s=\"2\"><line x1=\"380\" y1=\"56\" x2=\"380\" y2=\"98\" class=\"lwa\" marker-end=\"url(#ah-wa)\"/><text x=\"380\" y=\"114\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"380\" dy=\"0\">ได้ 1b</tspan><tspan x=\"380\" dy=\"1.25em\">จากพ่อ</tspan></text><ellipse cx=\"256\" cy=\"112\" rx=\"18\" ry=\"7\" class=\"bx\"/><text x=\"256\" y=\"116\" class=\"mid b tms\" style=\"font-size:10px\">1b</text><ellipse cx=\"312\" cy=\"112\" rx=\"18\" ry=\"7\" class=\"bx\"/><text x=\"312\" y=\"116\" class=\"mid b tms\" style=\"font-size:10px\">1b</text><ellipse cx=\"284\" cy=\"152\" rx=\"18\" ry=\"7\" class=\"bx\"/><text x=\"284\" y=\"156\" class=\"mid b tms\" style=\"font-size:10px\">1b</text></g><g data-s=\"3\"><line x1=\"228\" y1=\"96\" x2=\"150\" y2=\"96\" class=\"lms\" marker-end=\"url(#ah-ms)\"/><text x=\"104\" y=\"84\" class=\"mid\" style=\"font-size:10px\">เกล็ดเลือดทารกรั่วเข้าแม่</text><circle cx=\"46\" cy=\"124\" r=\"14\" class=\"wa\"/><text x=\"46\" y=\"128\" class=\"mid b\" style=\"font-size:11px\">B</text><line x1=\"62\" y1=\"124\" x2=\"78\" y2=\"124\" class=\"ln\" marker-end=\"url(#ah)\"/><path d=\"M92 133.0 L92 124 M92 124 L87.0 117.0 M92 124 L97.0 117.0\" class=\"lbad w2\"/><path d=\"M110 139.0 L110 130 M110 130 L105.0 123.0 M110 130 L115.0 123.0\" class=\"lbad w2\"/><path d=\"M128 133.0 L128 124 M128 124 L123.0 117.0 M128 124 L133.0 117.0\" class=\"lbad w2\"/><text x=\"110\" y=\"160\" class=\"mid b tbad\" style=\"font-size:10.5px\"><tspan x=\"110\" dy=\"0\">สร้าง IgG</tspan><tspan x=\"110\" dy=\"1.25em\">anti-HPA-1b</tspan></text></g><g data-s=\"4\"><line x1=\"150\" y1=\"184\" x2=\"232\" y2=\"184\" class=\"lbad\" marker-end=\"url(#ah-bad)\"/><text x=\"340\" y=\"184\" class=\"mid\" style=\"font-size:10px\">IgG ผ่านรก (ไตรมาส 2)</text><path d=\"M256 87.0 L256 96 M256 96 L251.0 103.0 M256 96 L261.0 103.0\" class=\"lbad w2\"/><path d=\"M312 87.0 L312 96 M312 96 L307.0 103.0 M312 96 L317.0 103.0\" class=\"lbad w2\"/><path d=\"M284 127.0 L284 136 M284 136 L279.0 143.0 M284 136 L289.0 143.0\" class=\"lbad w2\"/></g><g data-s=\"5\"><line x1=\"244\" y1=\"104\" x2=\"268\" y2=\"120\" class=\"lbad w2\"/><line x1=\"244\" y1=\"120\" x2=\"268\" y2=\"104\" class=\"lbad w2\"/><line x1=\"300\" y1=\"104\" x2=\"324\" y2=\"120\" class=\"lbad w2\"/><line x1=\"300\" y1=\"120\" x2=\"324\" y2=\"104\" class=\"lbad w2\"/><line x1=\"272\" y1=\"144\" x2=\"296\" y2=\"160\" class=\"lbad w2\"/><line x1=\"272\" y1=\"160\" x2=\"296\" y2=\"144\" class=\"lbad w2\"/><rect x=\"10\" y=\"214\" width=\"400\" height=\"46\" rx=\"6\" class=\"bad\"/><text x=\"20\" y=\"232\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">เกล็ดเลือดทารกถูกทำลาย → ต่ำมาก → จ้ำเลือดที่ผิวหนังและเยื่อบุ</tspan><tspan x=\"20\" dy=\"1.25em\">และเลือดออกในสมอง (ICH) — เกิดได้ตั้งแต่ครรภ์แรก</tspan></text></g></svg>",
+      "steps": [
+       {
+        "t": "พ่อแม่มี HPA ต่างกัน",
+        "cap": "ตัวอย่างในสไลด์: **พ่อ heterozygous HPA-1a/1b** และ **แม่ homozygous HPA-1a/1a** แม่จึงไม่มีแอนติเจน 1b"
+       },
+       {
+        "t": "ทารกได้ 1b จากพ่อ",
+        "cap": "ทารกที่รับ allele **1b** จากพ่อจะมีแอนติเจน HPA-1b บนเกล็ดเลือด ซึ่งเป็นของแปลกปลอมสำหรับแม่ แอนติเจนเกล็ดเลือดพบได้ตั้งแต่ระยะ fetus"
+       },
+       {
+        "t": "แม่สร้าง IgG",
+        "cap": "เกล็ดเลือดทารกเข้าสู่กระแสเลือดแม่ กระตุ้นให้แม่สร้าง **IgG anti-HPA-1b**"
+       },
+       {
+        "t": "IgG ผ่านรก",
+        "cap": "IgG ผ่านรกได้ตั้งแต่ **ไตรมาสที่ 2** ไปเคลือบเกล็ดเลือดของทารก จึง **เกิดได้ตั้งแต่ครรภ์แรก** ต่างจาก HDFN จาก anti-D ที่มักเริ่มเป็นในครรภ์ถัดไป (การเทียบกับ HDFN เป็นความรู้เสริม)"
+       },
+       {
+        "t": "เกล็ดเลือดทารกถูกทำลาย",
+        "cap": "ทารกเกิด **thrombocytopenia รุนแรง** มีเลือดออกที่ผิวหนังและเยื่อบุ และเสี่ยง **intracranial hemorrhage** ในคนผิวขาวสาเหตุส่วนใหญ่คือ **anti-HPA-1a**"
+       }
+      ]
+     }
+    },
+    "items": [
+     {
+      "id": "P07-1",
+      "kind": "mcq",
+      "stem": "เหตุใด FNAIT จึงเกิดได้ตั้งแต่การตั้งครรภ์ครั้งแรก",
+      "choices": [
+       "เพราะแม่มีแอนติบอดีต่อ HPA ตั้งแต่กำเนิด",
+       "เพราะแอนติบอดีเป็น IgM ที่ผ่านรกง่าย",
+       "เพราะ platelet antigen พบได้ตั้งแต่ระยะ fetus และ IgG ที่สร้างผ่านรกได้ในไตรมาสที่ 2",
+       "เพราะทารกสร้างแอนติบอดีทำลายเกล็ดเลือดตัวเอง",
+       "เพราะรกไม่มีแอนติเจน HPA"
+      ],
+      "answer": 2,
+      "explain": "สไลด์ระบุว่า FNAIT พบได้ตั้งแต่ครรภ์แรก เพราะ **platelet antigen พบได้ตั้งแต่ระยะ fetus** และ **แอนติบอดีสามารถสร้างและผ่านรกได้ในไตรมาสที่ 2**\n- แม่ไม่ได้มี alloantibody ตั้งแต่กำเนิด ต้องถูกกระตุ้นก่อน\n- แอนติบอดีที่ผ่านรกคือ IgG ไม่ใช่ IgM\n- ทารกไม่ได้สร้าง autoantibody\n- เรื่องรกไม่มีแอนติเจนไม่ใช่เหตุผล",
+      "pearl": "แอนติเจนมีตั้งแต่ fetus + IgG ผ่านรกไตรมาส 2",
+      "topic": "FNAIT pathogenesis",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.4"
+      ]
+     },
+     {
+      "id": "P07-2",
+      "kind": "mcq",
+      "stem": "บิดาเป็น HPA-1a/1b มารดาเป็น HPA-1a/1a ทารกมีโอกาสได้รับแอนติเจนที่กระตุ้นให้มารดาสร้างแอนติบอดีเท่าไร และแอนติบอดีที่คาดว่าจะพบคืออะไร",
+      "choices": [
+       "25% และ anti-HPA-1a",
+       "100% และ anti-HPA-1b",
+       "0% เพราะมารดามี 1a อยู่แล้ว",
+       "50% และ anti-HPA-1a",
+       "50% และ anti-HPA-1b"
+      ],
+      "answer": 4,
+      "explain": "บิดาส่ง allele 1a หรือ 1b อย่างละครึ่ง มารดาส่ง 1a เสมอ ทารกจึงเป็น 1a/1a 50% และ **1a/1b 50%** ทารกที่ได้ **1b** มีแอนติเจนที่มารดาไม่มี → มารดาสร้าง **anti-HPA-1b** ตามตัวอย่างในสไลด์\n- มารดามี 1a จึงสร้าง anti-1a ไม่ได้\n- 100% จะเกิดเมื่อบิดาเป็น 1b/1b",
+      "pearl": "พ่อ het × แม่ hom → 50% เสี่ยง",
+      "topic": "FNAIT family typing",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.4"
+      ]
+     },
+     {
+      "id": "P07-3",
+      "kind": "mcq",
+      "stem": "ตามสไลด์ FNAIT ส่วนใหญ่เกิดจากแอนติบอดีชนิดใด",
+      "choices": [
+       "anti-HPA-1a",
+       "anti-HPA-15b",
+       "anti-HLA class II",
+       "anti-A",
+       "anti-HPA-3b"
+      ],
+      "answer": 0,
+      "explain": "สไลด์ระบุว่า FNAIT **ส่วนใหญ่เกิดขึ้นจาก anti-HPA-1a** (ข้อมูลหลักมาจากคนผิวขาว ซึ่ง anti-HPA-1a > 80% ของ anti-HPA)\n- anti-HPA-15 มีรายงานแต่พบน้อย\n- เกล็ดเลือดไม่มี HLA class II\n- anti-A มีรายงานแต่ไม่ใช่สาเหตุหลัก\n- anti-HPA-3 พบน้อยเพราะคนส่วนใหญ่เป็น heterozygous",
+      "pearl": "FNAIT ส่วนใหญ่ = anti-HPA-1a",
+      "topic": "FNAIT antibodies",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.4"
+      ]
+     },
+     {
+      "id": "P07-4",
+      "kind": "mcq",
+      "stem": "หญิงอายุ 60 ปี มีประวัติคลอดบุตร 4 ครั้ง ได้รับเลือดระหว่างผ่าตัด ต่อมาอีก 8 วันมีจ้ำเลือดทั่วตัว เกล็ดเลือด 5,000/µL ภาวะที่นึกถึงมากที่สุดคือข้อใด",
+      "choices": [
+       "FNAIT",
+       "Acute hemolytic transfusion reaction",
+       "Febrile non-hemolytic transfusion reaction",
+       "Post-transfusion purpura (PTP)",
+       "Childhood ITP"
+      ],
+      "answer": 3,
+      "explain": "**PTP** เกิด **ภายใน 7–10 วันหลังให้เลือด** ในผู้ที่ **เคยถูกกระตุ้นด้วย platelet antigen มาก่อน** เช่น การตั้งครรภ์ ผู้ป่วยรายนี้ตรงทั้งประวัติตั้งครรภ์หลายครั้งและเวลาที่เกิด\n- FNAIT เกิดกับทารก\n- AHTR เกิดภายในนาทีถึงชั่วโมงและเป็นเม็ดเลือดแดงแตก\n- FNHTR เป็นไข้ระหว่างหรือหลังให้เลือดไม่นาน\n- childhood ITP ไม่ตรงอายุและไม่สัมพันธ์กับการรับเลือด",
+      "pearl": "PTP: 7–10 วัน + เคยถูกกระตุ้น",
+      "topic": "PTP",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.4"
+      ]
+     },
+     {
+      "id": "P07-5",
+      "kind": "mcq",
+      "stem": "ข้อใดอธิบาย ITP ในเด็กได้ถูกต้องตามสไลด์",
+      "choices": [
+       "มักเป็นแบบ chronic นานกว่า 6 เดือน",
+       "มักเป็นแบบ acute และ platelet antibody IgM สูงกว่าอย่างมีนัยสำคัญ",
+       "เกิดจาก alloantibody ของแม่",
+       "เกิดจาก anti-HLA class I เป็นหลัก",
+       "ไม่มี platelet antibody IgG เพิ่มขึ้น"
+      ],
+      "answer": 1,
+      "explain": "สไลด์ระบุว่า ITP เป็น autoimmune disorder ที่ platelet antibody IgG เพิ่มขึ้นทั้ง acute และ chronic **ในเด็กส่วนใหญ่เป็น acute และ IgM สูงกว่าอย่างมีนัยสำคัญใน acute ITP** ส่วนผู้ใหญ่มักเป็น chronic นานเกิน 6 เดือน\n- chronic > 6 เดือนเป็นลักษณะของผู้ใหญ่\n- alloantibody ของแม่คือ FNAIT\n- anti-HLA class I เป็นสาเหตุหลักของ MPR\n- IgG เพิ่มขึ้นจริง",
+      "pearl": "ITP เด็ก = acute + IgM ↑; ผู้ใหญ่ = chronic > 6 เดือน",
+      "topic": "ITP",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.4"
+      ]
+     },
+     {
+      "id": "P07-6",
+      "kind": "mcq",
+      "stem": "ต้องการยืนยันชนิดแอนติเจน HPA ของทารกในครรภ์โดยไม่เจาะเลือดทารก ควรใช้ตัวอย่างใด",
+      "choices": [
+       "เลือดของบิดา",
+       "ซีรัมมารดาทำ SPRCA",
+       "น้ำลายของมารดา",
+       "DNA ของทารกที่ปนอยู่ในพลาสมามารดา",
+       "เกล็ดเลือดของมารดาที่ผ่าน chloroquine"
+      ],
+      "answer": 3,
+      "explain": "สไลด์ระบุว่าการตรวจ HPA ในทารกเพื่อยืนยันใช้ **ตัวอย่างเลือดทารกแรกเกิด** หรือ **DNA ของทารกที่ปนอยู่ในพลาสมาของมารดา** (cell-free fetal DNA) ซึ่งไม่ต้องเจาะเลือดทารก\n- เลือดบิดาบอก genotype ของพ่อ ไม่ใช่ของทารก\n- SPRCA ด้วยซีรัมมารดาใช้หาแอนติบอดี ไม่ได้บอกแอนติเจนของทารก\n- น้ำลายและเกล็ดเลือดของมารดาเป็นของแม่",
+      "pearl": "HPA ทารก: เลือดแรกเกิด หรือ fetal DNA ในพลาสมาแม่",
+      "topic": "FNAIT diagnosis",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.4"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p-08",
+    "title": "Platelet refractoriness, CCI และการตรวจ anti-HLA ด้วย Luminex",
+    "summary": "MPR ส่วนใหญ่เกิดจาก anti-HLA ประเมินด้วย CCI แล้วหาแอนติบอดีด้วย Luminex (Mixed, PRA, single antigen bead) หรือวิธี serology ต่อเกล็ดเลือด เพื่อเลือก HLA- หรือ HPA-matched platelets",
+    "minutes": 14,
+    "source": "สไลด์ HPA หน้า 29, 31–36",
+    "nl": [
+     "3.4",
+     "3.5"
+    ],
+    "md": "### Multi-platelet transfusion refractoriness (MPR)\n1. พบในผู้ป่วยที่ **ได้รับเลือดบ่อยครั้ง**\n2. เกิดจาก **anti-HLA เป็นหลัก (40%)** และจาก **anti-HPA ที่ผู้ป่วยสร้างต่อเกล็ดเลือดของผู้ให้ (10–15%)**\n3. ภาวะไม่ตอบสนองดูได้จากค่า **CCI (corrected count increment)**\n\n### สูตร CCI\n**CCI = (platelet count หลังให้ − ก่อนให้, ต่อ µL) × body surface area (m²) ÷ จำนวนเกล็ดเลือดที่ให้ (×10¹¹)**\n\n| เวลาที่เจาะหลังให้ | CCI | แปลผล |\n|---|---|---|\n| 1 ชั่วโมง | 7,500–10,000 | อยู่ในเกณฑ์ดี |\n| 18–24 ชั่วโมง | ≥ 4,500 | ยอมรับได้ |\n\n> (หมายเหตุ) สไลด์เขียนว่า \"2 ชั่วโมงหลังการให้ CCI 4,500 อยู่ในเกณฑ์ที่ยอมรับได้\" แต่เกณฑ์ที่ใช้ทั่วไปคือ **CCI ≥ 4,500 ที่ 18–24 ชั่วโมง** จึงยึดเกณฑ์มาตรฐานในบทเรียนนี้\n\n[[fig:cci]]\n\n#### ตัวอย่างคำนวณ\n1. ก่อนให้ 10,000/µL หลังให้ 1 ชม. 30,000/µL BSA 1.8 m² ให้ 4 ×10¹¹ → (30,000 − 10,000) × 1.8 ÷ 4 = **9,000** → ดี\n2. ก่อนให้ 8,000/µL หลังให้ 1 ชม. 12,000/µL BSA 1.6 m² ให้ 3.2 ×10¹¹ → 4,000 × 1.6 ÷ 3.2 = **2,000** → ต่ำมาก นึกถึง immune refractoriness\n\n### แนวทางเมื่อให้เกล็ดเลือดแล้วไม่ขึ้น\n[[anim:refract]]\n\n### การตรวจ anti-HLA ด้วย Luminex™ fluoroanalyzer\nเป็น **solid-phase immunoassay** ที่นิยมใช้ตรวจ anti-HLA ชนิด IgG\n1. bead แต่ละเม็ดฝังสีเรืองแสง 2 ชนิด (เป็นรหัสประจำเม็ด) และเคลือบ HLA จาก cell lines, เกล็ดเลือด หรือ recombinant HLA\n2. ถ้าซีรัมมีแอนติบอดีต่อ HLA บน bead นั้น จะจับ bead แล้วตรวจด้วย **PE-conjugated anti-human IgG**\n3. อ่านค่าเป็น **mean fluorescence intensity (MFI)** เทียบกับ negative control และ background ของแต่ละ bead ด้วยคอมพิวเตอร์\n\n[[fig:luminex]]\n\n| ระดับน้ำยา | bead เคลือบอะไร | ได้ผลอะไร |\n|---|---|---|\n| 1. **LABScreen Mixed** | HLA class I หรือ II จากเซลล์ **3 ราย** ต่อ bead | คัดกรอง รายงาน **บวก/ลบ** เท่านั้น คำนวณ PRA ไม่ได้ |\n| 2. **LABScreen PRA** | HLA จากเซลล์ **1 ราย** ต่อ bead | คำนวณ **%PRA** ได้ ใช้คิดสิทธิ์รับไตจากศูนย์รับบริจาคอวัยวะ สภากาชาดไทย (PRA > 80% ได้คะแนนมากกว่า) |\n| 3. **Single antigen bead (SAB)** | HLA **1 ชนิด** ต่อ bead | รายงาน PRA และ **ความจำเพาะต่อแอนติเจนแต่ละชนิด** มีประโยชน์ในผู้ป่วย PRA สูงที่หาความจำเพาะด้วย CDC ไม่ได้ |\n\n### ข้อควรรู้ของ Luminex\n1. ตรวจพบทั้งแอนติบอดีที่ **ต้องอาศัย complement** และ **ไม่ต้องอาศัย complement** จึงอาจไม่สอดคล้องกับผลทางคลินิก แต่ละห้องปฏิบัติการต้องพิจารณาผล crossmatch ระหว่างผู้ให้และผู้รับร่วมด้วย (CDC-XM, FCXM)\n2. ผู้ป่วยที่มี **IgM สูง** หรือ **immune complex** มีผลรบกวน ต้องเตรียมตัวอย่างด้วยการ **เจือจาง** หรือเติม **dithiothreitol (DTT)** ก่อนทดสอบ",
+    "pearls": [
+     "MPR: anti-HLA ~40%, anti-HPA 10–15%",
+     "CCI = increment (/µL) × BSA (m²) ÷ dose (×10¹¹)",
+     "CCI 1 ชม. 7,500–10,000 = ดี; ≥ 4,500 ที่ 18–24 ชม. = ยอมรับได้",
+     "Luminex 3 ระดับ: Mixed (บวก/ลบ), PRA (%PRA), single antigen bead (specificity)",
+     "IgM สูงหรือ immune complex รบกวน Luminex → เจือจางหรือเติม DTT"
+    ],
+    "mnem": [
+     {
+      "name": "CCI = \"เพิ่ม × ตัว ÷ ถุง\"",
+      "what": "จำสูตร CCI",
+      "lines": [
+       [
+        "เพิ่ม",
+        "platelet increment (หลัง − ก่อน) ต่อ µL"
+       ],
+       [
+        "× ตัว",
+        "× BSA (m²)"
+       ],
+       [
+        "÷ ถุง",
+        "÷ จำนวนเกล็ดเลือดที่ให้ (×10¹¹)"
+       ]
+      ],
+      "note": "1 ชม. ≥ 7,500 ดี — 18–24 ชม. ≥ 4,500 พอรับได้"
+     }
+    ],
+    "figs": {
+     "cci": {
+      "title": "สูตร CCI และการแปลผล",
+      "cap": "**CCI** ปรับค่าการเพิ่มขึ้นของเกล็ดเลือดด้วยขนาดตัว (BSA) และจำนวนเกล็ดเลือดที่ให้ ทำให้เทียบกันได้ทุกถุง สไลด์ให้ CCI ที่ **1 ชั่วโมง 7,500–10,000 = ดี** ส่วนค่า **4,500** เป็นเกณฑ์ยอมรับได้ที่ **18–24 ชั่วโมง** (สไลด์เขียนว่า 2 ชั่วโมง ซึ่งไม่ตรงกับเกณฑ์ที่ใช้ทั่วไป) ค่าต่ำตั้งแต่ 1 ชั่วโมงชี้ไปทาง immune refractoriness",
+      "svg": "<svg viewBox=\"0 0 420 262\" role=\"img\" aria-label=\"สูตร CCI ตัวอย่างการคำนวณและแถบแปลผล\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">CCI — เกล็ดเลือดที่ให้ขึ้นจริงแค่ไหน</text><rect x=\"10\" y=\"26\" width=\"400\" height=\"46\" rx=\"6\" class=\"ac\"/><text x=\"210\" y=\"44\" class=\"mid b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">CCI = (เกล็ดเลือดหลังให้ − ก่อนให้, /µL) × BSA (m²)</tspan><tspan x=\"210\" dy=\"1.25em\">÷ จำนวนเกล็ดเลือดที่ให้ (×10¹¹)</tspan></text><rect x=\"10\" y=\"80\" width=\"400\" height=\"48\" rx=\"6\" class=\"sk\"/><text x=\"20\" y=\"98\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">ตัวอย่าง: ก่อน 10,000 หลัง 1 ชม. 30,000 /µL, BSA 1.8 m², ให้ 4 ×10¹¹</tspan><tspan x=\"20\" dy=\"1.25em\">CCI = 20,000 × 1.8 ÷ 4 = 9,000 → ดี (≥ 7,500)</tspan></text><rect x=\"30\" y=\"170\" width=\"135.0\" height=\"16\" rx=\"2\" class=\"bad\"/><rect x=\"165.0\" y=\"170\" width=\"90.0\" height=\"16\" rx=\"2\" class=\"ms\"/><rect x=\"255.0\" y=\"170\" width=\"135.0\" height=\"16\" rx=\"2\" class=\"ok\"/><path d=\"M294.0 154 L306.0 154 L300.0 166 Z\" class=\"acf\"/><text x=\"300.0\" y=\"148\" class=\"mid b\" style=\"font-size:11px\">9,000</text><text x=\"97.5\" y=\"200\" class=\"mid\" style=\"font-size:10.5px\">ต่ำ</text><text x=\"210.0\" y=\"200\" class=\"mid\" style=\"font-size:10.5px\">พอรับได้*</text><text x=\"322.5\" y=\"200\" class=\"mid\" style=\"font-size:10.5px\">ดี (1 ชม.)</text><line x1=\"30.0\" y1=\"186\" x2=\"30.0\" y2=\"192\" class=\"lmu\"/><text x=\"30.0\" y=\"216\" class=\"sm mid\">0</text><line x1=\"165.0\" y1=\"186\" x2=\"165.0\" y2=\"192\" class=\"lmu\"/><text x=\"165.0\" y=\"216\" class=\"sm mid\">4,500</text><line x1=\"255.0\" y1=\"186\" x2=\"255.0\" y2=\"192\" class=\"lmu\"/><text x=\"255.0\" y=\"216\" class=\"sm mid\">7,500</text><line x1=\"390.0\" y1=\"186\" x2=\"390.0\" y2=\"192\" class=\"lmu\"/><text x=\"390.0\" y=\"216\" class=\"sm end\">12,000</text><text x=\"10\" y=\"236\" class=\"xs mu\" style=\"font-size:10.5px\"><tspan x=\"10\" dy=\"0\">*4,500 ใช้กับเลือดที่เจาะ 18–24 ชม. หลังให้ (เกณฑ์มาตรฐาน)</tspan><tspan x=\"10\" dy=\"1.25em\">1 ชม. ต่ำ → immune; 1 ชม. ดีแต่ 24 ชม. ต่ำ → non-immune</tspan></text></svg>"
+     },
+     "luminex": {
+      "title": "หลักการ Luminex และน้ำยา 3 ระดับ",
+      "cap": "bead แต่ละเม็ดมีสีย้อม 2 ชนิดเป็นรหัสประจำเม็ดและเคลือบด้วยแอนติเจน HLA ถ้าซีรัมมีแอนติบอดีจะจับ bead แล้วตรวจด้วย **PE-conjugated anti-human IgG** อ่านเป็น **MFI** เทียบ negative control และ background น้ำยามี 3 ระดับ: **Mixed** (คัดกรอง), **PRA** (คำนวณ %PRA) และ **single antigen bead** (บอก specificity) ถ้าซีรัมมี IgM สูงหรือ immune complex ให้เจือจางหรือเติม **DTT** ก่อนทดสอบ",
+      "svg": "<svg viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"หลักการ Luminex และน้ำยา 3 ระดับ\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">Luminex: ตรวจ anti-HLA ด้วย bead</text><circle cx=\"70\" cy=\"112\" r=\"32\" class=\"wa\"/><circle cx=\"60\" cy=\"106\" r=\"4\" class=\"acf\"/><circle cx=\"80\" cy=\"120\" r=\"4\" class=\"okf\"/><rect x=\"53\" y=\"74\" width=\"6\" height=\"6\" rx=\"1\" class=\"ac\"/><rect x=\"67\" y=\"72\" width=\"6\" height=\"6\" rx=\"1\" class=\"ac\"/><rect x=\"81\" y=\"74\" width=\"6\" height=\"6\" rx=\"1\" class=\"ac\"/><path d=\"M70 55.0 L70 64 M70 64 L65.0 71.0 M70 64 L75.0 71.0\" class=\"lbad w2\"/><path d=\"M70 37.9 L70 46 M70 46 L65.5 52.3 M70 46 L74.5 52.3\" class=\"lok w2\"/><circle cx=\"84\" cy=\"40\" r=\"4\" class=\"msf\"/><text x=\"92\" y=\"43\" style=\"font-size:10px\">PE</text><text x=\"10\" y=\"166\" style=\"font-size:10px\"><tspan x=\"10\" dy=\"0\">bead มีสีย้อม 2 ชนิด</tspan><tspan x=\"10\" dy=\"1.3em\">เคลือบแอนติเจน HLA</tspan><tspan x=\"10\" dy=\"1.3em\">IgG ผู้ป่วยจับ HLA</tspan><tspan x=\"10\" dy=\"1.3em\">anti-IgG-PE ให้สัญญาณ</tspan><tspan x=\"10\" dy=\"1.3em\">อ่านเป็น MFI เทียบ</tspan><tspan x=\"10\" dy=\"1.3em\">negative control</tspan></text><rect x=\"154\" y=\"26\" width=\"256\" height=\"62\" rx=\"6\" class=\"sk\"/><text x=\"164\" y=\"44\" class=\"b\" style=\"font-size:11px\">① LABScreen Mixed</text><text x=\"164\" y=\"62\" style=\"font-size:10px\"><tspan x=\"164\" dy=\"0\">bead หนึ่งเม็ด = HLA จากเซลล์ 3 ราย</tspan><tspan x=\"164\" dy=\"1.3em\">บอกได้แค่บวก/ลบ คำนวณ PRA ไม่ได้</tspan></text><rect x=\"154\" y=\"96\" width=\"256\" height=\"62\" rx=\"6\" class=\"wa\"/><text x=\"164\" y=\"114\" class=\"b\" style=\"font-size:11px\">② LABScreen PRA</text><text x=\"164\" y=\"132\" style=\"font-size:10px\"><tspan x=\"164\" dy=\"0\">bead หนึ่งเม็ด = HLA จากเซลล์ 1 ราย</tspan><tspan x=\"164\" dy=\"1.3em\">คำนวณ %PRA ได้ (&gt;80% ได้คะแนนไตมากขึ้น)</tspan></text><rect x=\"154\" y=\"166\" width=\"256\" height=\"62\" rx=\"6\" class=\"ac\"/><text x=\"164\" y=\"184\" class=\"b\" style=\"font-size:11px\">③ Single antigen bead (SAB)</text><text x=\"164\" y=\"202\" style=\"font-size:10px\"><tspan x=\"164\" dy=\"0\">bead หนึ่งเม็ด = HLA 1 ชนิด</tspan><tspan x=\"164\" dy=\"1.3em\">บอก specificity ของแอนติบอดีได้</tspan></text></svg>"
+     }
+    },
+    "anims": {
+     "refract": {
+      "title": "Work-up ของ multi-platelet transfusion refractoriness",
+      "svg": "<svg viewBox=\"0 0 420 300\" role=\"img\" aria-label=\"แผนผังการหาสาเหตุ platelet refractoriness\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\">แนวทางเมื่อให้เกล็ดเลือดแล้วไม่ขึ้น</text><g data-s=\"1\"><rect x=\"110\" y=\"26\" width=\"200\" height=\"40\" rx=\"6\" class=\"sk\"/><text x=\"210\" y=\"42\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">ให้เกล็ดเลือดซ้ำแล้วไม่ขึ้น</tspan><tspan x=\"210\" dy=\"1.25em\">วัด CCI ที่ 1 ชม. และ 18–24 ชม.</tspan></text></g><g data-s=\"2\"><line x1=\"170\" y1=\"66\" x2=\"110\" y2=\"90\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"10\" y=\"92\" width=\"190\" height=\"66\" rx=\"6\" class=\"ms\"/><text x=\"20\" y=\"108\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">1 ชม. ดี แต่ 24 ชม. ต่ำ</tspan><tspan x=\"20\" dy=\"1.3em\">→ non-immune</tspan><tspan x=\"20\" dy=\"1.3em\">ไข้ sepsis DIC ม้ามโต ยา</tspan><tspan x=\"20\" dy=\"1.3em\">→ แก้ที่สาเหตุ</tspan></text></g><g data-s=\"3\"><line x1=\"250\" y1=\"66\" x2=\"310\" y2=\"90\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"220\" y=\"92\" width=\"190\" height=\"66\" rx=\"6\" class=\"bad\"/><text x=\"230\" y=\"108\" style=\"font-size:10.5px\"><tspan x=\"230\" dy=\"0\">1 ชม. ต่ำ ซ้ำ ≥ 2 ครั้ง</tspan><tspan x=\"230\" dy=\"1.3em\">→ immune refractoriness</tspan><tspan x=\"230\" dy=\"1.3em\">ตรวจ anti-HLA (Luminex)</tspan><tspan x=\"230\" dy=\"1.3em\">และ anti-HPA (MAIPA, SPRCA)</tspan></text></g><g data-s=\"4\"><line x1=\"290\" y1=\"158\" x2=\"222\" y2=\"182\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"150\" y=\"184\" width=\"126\" height=\"58\" rx=\"6\" class=\"wa\"/><text x=\"213\" y=\"202\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"213\" dy=\"0\">anti-HLA (+)</tspan><tspan x=\"213\" dy=\"1.3em\">HLA-matched หรือ</tspan><tspan x=\"213\" dy=\"1.3em\">crossmatched plt</tspan></text></g><g data-s=\"5\"><line x1=\"330\" y1=\"158\" x2=\"348\" y2=\"182\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"284\" y=\"184\" width=\"126\" height=\"58\" rx=\"6\" class=\"ok\"/><text x=\"347\" y=\"202\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"347\" dy=\"0\">anti-HPA (+)</tspan><tspan x=\"347\" dy=\"1.3em\">HPA-matched plt</tspan><tspan x=\"347\" dy=\"1.3em\">จาก registry</tspan></text></g><g data-s=\"6\"><rect x=\"10\" y=\"252\" width=\"400\" height=\"42\" rx=\"6\" class=\"ac\"/><text x=\"20\" y=\"268\" style=\"font-size:10.5px\"><tspan x=\"20\" dy=\"0\">ป้องกัน: ใช้ leukocyte-depleted components ลด HLA alloimmunization</tspan><tspan x=\"20\" dy=\"1.25em\">จาก 39% เหลือ 15% แต่ป้องกันการสร้าง anti-HPA ไม่ได้</tspan></text></g></svg>",
+      "steps": [
+       {
+        "t": "เริ่มจาก CCI",
+        "cap": "ผู้ป่วยที่รับเกล็ดเลือดบ่อยแล้วเกล็ดเลือดไม่ขึ้น ให้คำนวณ **CCI** จากเลือดที่เจาะหลังให้ 1 ชั่วโมงและ 18–24 ชั่วโมง (การแยกสองช่วงเวลาเป็นแนวทางเสริมนอกสไลด์)"
+       },
+       {
+        "t": "Non-immune",
+        "cap": "ถ้าค่าที่ 1 ชั่วโมงดีแต่หายเร็ว มักเป็นสาเหตุ **non-immune** ที่ใช้เกล็ดเลือดเพิ่ม เช่น ไข้ sepsis DIC ม้ามโต หรือยา (เสริมนอกสไลด์)"
+       },
+       {
+        "t": "Immune",
+        "cap": "ถ้าค่าที่ 1 ชั่วโมงต่ำซ้ำ ๆ นึกถึง **immune refractoriness** ตรวจหา **anti-HLA** (ส่วนใหญ่ ~40%) และ **anti-HPA** (10–15%)"
+       },
+       {
+        "t": "ถ้าเป็น anti-HLA",
+        "cap": "ให้ **HLA-matched platelets** หรือเกล็ดเลือดที่ crossmatch เข้ากันได้ (การเลือกแบบ crossmatch และการเลี่ยงแอนติเจนที่ตรงกับแอนติบอดีเป็นความรู้เสริม)"
+       },
+       {
+        "t": "ถ้าเป็น anti-HPA",
+        "cap": "ตรวจ HPA ของผู้ป่วยแล้วเลือก **HPA-matched platelets** จากทะเบียนผู้บริจาคที่ตรวจ HPA ไว้แล้ว เช่น ศูนย์บริการโลหิตแห่งชาติ สภากาชาดไทย"
+       },
+       {
+        "t": "ป้องกัน",
+        "cap": "การใช้ส่วนประกอบเลือดที่ **ลดเม็ดเลือดขาว** ลดโอกาสสร้าง anti-HLA class I จาก **39% เหลือ 15%** แต่ **ไม่ป้องกัน anti-HPA** จึงต้องใช้ HPA-matched platelets ร่วมด้วยในกลุ่มที่จำเป็น"
+       }
+      ]
+     }
+    },
+    "items": [
+     {
+      "id": "P08-1",
+      "kind": "mcq",
+      "stem": "ผู้ป่วย BSA 1.5 m² เกล็ดเลือดก่อนให้ 5,000/µL ได้รับเกล็ดเลือด 3 ×10¹¹ เจาะ 1 ชั่วโมงหลังให้ได้ 25,000/µL ค่า CCI คือเท่าใด และแปลผลอย่างไร",
+      "choices": [
+       "2,500 — ไม่ตอบสนอง",
+       "6,667 — ก้ำกึ่ง",
+       "20,000 — ดีมาก",
+       "10,000 — อยู่ในเกณฑ์ดี",
+       "15,000 — ดีมาก"
+      ],
+      "answer": 3,
+      "explain": "CCI = (25,000 − 5,000) × 1.5 ÷ 3 = 20,000 × 1.5 ÷ 3 = **10,000**\nค่า CCI ที่ 1 ชั่วโมง **7,500–10,000 อยู่ในเกณฑ์ดี**\n- 20,000 คือ increment ที่ยังไม่ได้คูณ BSA และหารจำนวนเกล็ดเลือด\n- 2,500, 6,667, 15,000 เกิดจากใส่ตัวเลขผิดตำแหน่งในสูตร",
+      "pearl": "CCI = increment × BSA ÷ dose",
+      "topic": "CCI calculation",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.4"
+      ]
+     },
+     {
+      "id": "P08-2",
+      "kind": "mcq",
+      "stem": "ผู้ป่วย AML ได้รับเกล็ดเลือดหลายครั้ง ครั้งล่าสุด BSA 1.6 m² ก่อนให้ 8,000/µL ได้รับ 3.2 ×10¹¹ หลังให้ 1 ชั่วโมงได้ 12,000/µL ไม่มีไข้หรือติดเชื้อ ค่า CCI และสิ่งที่ควรทำต่อคือข้อใด",
+      "choices": [
+       "CCI 2,000 — นึกถึง immune refractoriness ตรวจ anti-HLA และ anti-HPA",
+       "CCI 6,000 — ปกติ ให้ต่อแบบเดิม",
+       "CCI 2,000 — ปกติสำหรับผู้ป่วย AML",
+       "CCI 20,000 — ดีมาก ไม่ต้องทำอะไร",
+       "CCI 4,000 — non-immune ให้ยาปฏิชีวนะ"
+      ],
+      "answer": 0,
+      "explain": "CCI = (12,000 − 8,000) × 1.6 ÷ 3.2 = 4,000 × 1.6 ÷ 3.2 = **2,000** ต่ำมากตั้งแต่ 1 ชั่วโมงในผู้ที่ไม่มีไข้หรือติดเชื้อ → นึกถึง **immune refractoriness** ควรตรวจ **anti-HLA** (สาเหตุหลัก) และ **anti-HPA**\n- 4,000 คือ increment ยังไม่ปรับ\n- ค่า 2,000 ไม่ใช่ค่าปกติ\n- non-immune ไม่ตรงเพราะไม่มีปัจจัยและค่าต่ำตั้งแต่ 1 ชั่วโมง",
+      "pearl": "1 ชม. ต่ำ → immune",
+      "topic": "CCI and refractoriness",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.4",
+       "3.5"
+      ]
+     },
+     {
+      "id": "P08-3",
+      "kind": "mcq",
+      "stem": "ผู้ป่วยติดเชื้อในกระแสเลือดมีไข้สูง CCI ที่ 1 ชั่วโมงหลังให้เกล็ดเลือด = 9,000 แต่ที่ 20 ชั่วโมง = 1,500 แปลผลอย่างไร",
+      "choices": [
+       "immune refractoriness จาก anti-HLA ต้องให้ HLA-matched platelets ทันที",
+       "ไม่มีปัญหา เพราะค่าที่ 1 ชั่วโมงดี",
+       "น่าจะเป็น non-immune refractoriness จากการใช้เกล็ดเลือดเพิ่ม ควรแก้ที่สาเหตุ",
+       "เป็น PTP",
+       "เป็น FNAIT"
+      ],
+      "answer": 2,
+      "explain": "เกล็ดเลือดขึ้นดีตอน 1 ชั่วโมง (9,000 ≥ 7,500) แปลว่าไม่ได้ถูกแอนติบอดีทำลายทันที แต่หายเร็วจนที่ 20 ชั่วโมงต่ำกว่า 4,500 → ลักษณะของ **non-immune** เช่น ไข้ sepsis DIC ม้ามโต (การแยกแบบนี้เป็นแนวทางเสริมนอกสไลด์)\n- immune refractoriness มักทำให้ค่าที่ 1 ชั่วโมงต่ำ\n- ไม่ใช่ \"ไม่มีปัญหา\" เพราะค่าที่ 20 ชั่วโมงต่ำ\n- PTP และ FNAIT เป็นภาวะอื่น",
+      "pearl": "1 ชม. ดี 24 ชม. ต่ำ = non-immune",
+      "topic": "CCI interpretation",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.4"
+      ]
+     },
+     {
+      "id": "P08-4",
+      "kind": "mcq",
+      "stem": "ผู้ป่วยรอปลูกถ่ายไตมี PRA สูงและหาความจำเพาะของแอนติบอดีด้วยวิธี CDC ไม่ได้ ควรใช้น้ำยา Luminex ระดับใด",
+      "choices": [
+       "LABScreen Mixed",
+       "LABScreen PRA",
+       "Flow crossmatch อย่างเดียว",
+       "Single antigen bead (SAB)",
+       "MAIPA"
+      ],
+      "answer": 3,
+      "explain": "**Single antigen bead** เคลือบแอนติเจน HLA **1 ชนิดต่อ bead** จึงรายงานได้ทั้ง PRA และ **ความจำเพาะต่อแอนติเจนแต่ละชนิด** สไลด์ระบุว่ามีประโยชน์มากในผู้ป่วยที่ PRA สูงและหาความจำเพาะด้วย CDC ไม่ได้\n- Mixed บอกได้แค่บวก/ลบ\n- PRA bead คำนวณ %PRA แต่ bead หนึ่งมีหลายแอนติเจนจากคนเดียว จึงบอก specificity ได้จำกัด\n- flow crossmatch ทดสอบกับผู้ให้รายเดียว ไม่ได้บอก specificity\n- MAIPA ใช้กับแอนติบอดีต่อเกล็ดเลือด",
+      "pearl": "Mixed คัดกรอง; PRA คำนวณ %; SAB บอก specificity",
+      "topic": "Luminex tiers",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.5"
+      ]
+     },
+     {
+      "id": "P08-5",
+      "kind": "mcq",
+      "stem": "ตามสไลด์ ค่า PRA ที่ได้จากน้ำยา LABScreen PRA ใช้ประโยชน์อย่างไรในประเทศไทย",
+      "choices": [
+       "ใช้คำนวณสิทธิ์ในการได้รับไตบริจาค ผู้ที่ PRA > 80% ได้คะแนนมากกว่า",
+       "ใช้เลือก HPA-matched platelets",
+       "ใช้วินิจฉัย FNAIT",
+       "ใช้กำหนดขนาดยา IVIG",
+       "ใช้คัดกรองผู้บริจาคโลหิตทุกราย"
+      ],
+      "answer": 0,
+      "explain": "สไลด์ระบุว่าการใช้น้ำยา PRA สามารถคำนวณค่า PRA ได้ และนำไปคำนวณสิทธิ์ในการได้รับไตบริจาคจาก **ศูนย์รับบริจาคอวัยวะ สภากาชาดไทย** โดย **ผู้ที่มี PRA มากกว่าร้อยละ 80 จะมีคะแนนมากกว่า** ผู้ที่ PRA ต่ำ (เพราะหาไตที่เข้ากันได้ยาก)\n- HPA-matched platelets ใช้ HPA typing\n- FNAIT วินิจฉัยด้วย HPA typing และแอนติบอดีต่อเกล็ดเลือด\n- PRA ไม่ได้ใช้กำหนด IVIG หรือคัดกรองผู้บริจาคทุกราย",
+      "pearl": "PRA > 80% → คะแนนรับไตมากขึ้น",
+      "topic": "PRA",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.5"
+      ]
+     },
+     {
+      "id": "P08-6",
+      "kind": "mcq",
+      "stem": "ซีรัมผู้ป่วยมี IgM สูงและมี immune complex ทำให้ผล Luminex อ่านยาก ควรเตรียมตัวอย่างอย่างไรก่อนทดสอบ",
+      "choices": [
+       "ปั่นซีรัมที่ 2,000 rpm",
+       "เติม chloroquine",
+       "ให้ความร้อน 56 °C เป็นเวลา 2 ชั่วโมง",
+       "เติม EDTA ปริมาณมาก",
+       "เจือจางซีรัมหรือเติม dithiothreitol (DTT)"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ระบุว่าผู้ป่วยที่มี **IgM สูง หรือมี immune complex** มีผลต่อการทดสอบ จึงต้องเตรียมตัวอย่างด้วย **การเจือจางหรือเติม dithiothreitol (DTT)** ก่อนนำซีรัมไปทดสอบ\n- chloroquine ใช้ลอก HLA ออกจากเกล็ดเลือด ไม่ใช่เตรียมซีรัม\n- การปั่นธรรมดา ความร้อน และ EDTA ไม่ใช่วิธีที่สไลด์ระบุ",
+      "pearl": "IgM / immune complex → เจือจาง หรือ DTT",
+      "topic": "Luminex interference",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.5"
+      ]
+     },
+     {
+      "id": "P08-7",
+      "kind": "mcq",
+      "stem": "ข้อใดเป็นสัดส่วนสาเหตุของ MPR ตามสไลด์",
+      "choices": [
+       "anti-HPA 40%, anti-HLA 10–15%",
+       "anti-HLA 40%, anti-HPA 10–15%",
+       "anti-ABO 40%, anti-HLA 10–15%",
+       "anti-HLA 90%, anti-HPA 10%",
+       "anti-HPA และ anti-HLA เท่ากัน 50%"
+      ],
+      "answer": 1,
+      "explain": "สไลด์ระบุว่า MPR เกิดจาก **แอนติบอดีต่อ HLA เป็นหลัก (40%)** และจากแอนติบอดีที่ผู้ป่วยสร้างต่อ platelet antigen ของผู้ให้ **(10–15%)**\n- ตัวเลือกอื่นสลับตัวเลขหรือใส่ตัวเลขที่ไม่มีในสไลด์\n- anti-ABO มีรายงานแต่ไม่ใช่สาเหตุหลัก",
+      "pearl": "MPR: HLA 40%, HPA 10–15%",
+      "topic": "MPR causes",
+      "src": "สไลด์ MT440 HPA",
+      "ref": [],
+      "nl": [
+       "3.4"
+      ]
+     }
+    ]
+   }
+  ],
+  "meq": [
+   {
+    "id": "P-MEQ-01",
+    "part": "MEQ",
+    "lec": "3",
+    "lecture": "HPA",
+    "topic": "ทารกแรกเกิดจ้ำเลือดทั่วตัวจากครรภ์แรก",
+    "vignette": "ทารกเพศชายคลอดครบกำหนด เป็นบุตรคนแรก แข็งแรงดีแต่มี petechiae และจ้ำเลือดทั่วตัวตั้งแต่แรกเกิด เกล็ดเลือด 12,000/µL มารดาแข็งแรง เกล็ดเลือดปกติ ไม่เคยได้รับเลือด ไม่มีประวัติใช้ยา ผลตรวจ HPA: มารดา HPA-1a/1a, 2a/2a, 3a/3b, 4a/4a, 5a/5a, 15a/15b ส่วนบิดา HPA-1a/1b, 2a/2a, 3a/3b, 4a/4a, 5a/5a, 15a/15b",
+    "questions": [
+     {
+      "q": "1. ภาวะที่นึกถึงมากที่สุดคืออะไร อธิบายกลไกการเกิด และทำไมจึงเกิดได้ในครรภ์แรก",
+      "a": "**FNAIT (fetal and neonatal alloimmune thrombocytopenia)**\n\n1. ทารกได้แอนติเจนบนเกล็ดเลือดที่มารดาไม่มีมาจากบิดา\n2. เกล็ดเลือดทารกกระตุ้นให้มารดาสร้าง **IgG** ต่อแอนติเจนนั้น\n3. IgG ผ่านรกไปเคลือบเกล็ดเลือดทารก → ถูกทำลาย → thrombocytopenia รุนแรง เสี่ยง ICH\n4. เกิดได้ตั้งแต่ครรภ์แรกเพราะ platelet antigen พบได้ตั้งแต่ระยะ fetus และ IgG ผ่านรกได้ในไตรมาสที่ 2"
+     },
+     {
+      "q": "2. จากผล HPA ของบิดามารดา ระบบใดน่าจะเป็นสาเหตุ แอนติบอดีที่คาดว่าจะพบคืออะไร และทารกมีโอกาสได้แอนติเจนนี้เท่าไร",
+      "a": "1. ระบบที่บิดามารดาต่างกันคือ **HPA-1** เท่านั้น (บิดา 1a/1b, มารดา 1a/1a) ระบบอื่นเหมือนกันหรือมารดาเป็น heterozygous อยู่แล้ว\n2. แอนติบอดีที่คาด: **anti-HPA-1b**\n3. บิดาเป็น heterozygous → ทารกมีโอกาสได้ 1b **50%**"
+     },
+     {
+      "q": "3. จงวางแผนการตรวจทางห้องปฏิบัติการเพื่อยืนยันการวินิจฉัย",
+      "a": "1. ตรวจ **ซีรัมมารดากับเกล็ดเลือดบิดา** ทั้ง **untreated และ chloroquine treated** (SPRCA) — บวกทั้งคู่บ่งชี้แอนติบอดีต่อ HPA ถ้าบวกเฉพาะ untreated เป็น anti-HLA\n2. ระบุความจำเพาะด้วย **MAIPA** ใช้ MoAb **P2** (GPIIb/IIIa ซึ่งมี HPA-1) และ W6/32 แยก HLA\n3. ยืนยัน HPA ของทารกว่าเป็น **1a/1b** จากเลือดทารกหรือ **DNA ทารกในพลาสมามารดา** ด้วย genotyping เช่น PCR-SSP"
+     },
+     {
+      "q": "4. ครรภ์ถัดไปมีความเสี่ยงเท่าไร และถ้าทารกรายนี้ต้องได้รับเกล็ดเลือด ควรเลือกเกล็ดเลือดแบบใด",
+      "a": "1. บิดาเป็น HPA-1a/1b → ครรภ์ถัดไปมีโอกาสที่ทารกได้ 1b **50%** (ถ้าบิดาเป็น 1b/1b จะเสี่ยงทุกครรภ์) — การตรวจ fetal DNA ในพลาสมามารดาช่วยบอกได้ตั้งแต่ระหว่างตั้งครรภ์\n2. ให้เกล็ดเลือดที่ **ไม่มีแอนติเจน HPA-1b** (HPA-1b negative, คือ HPA-1a/1a) จากทะเบียนผู้บริจาคที่ตรวจ HPA ไว้ หรือเกล็ดเลือดของมารดาที่ล้างพลาสมาออก ร่วมกับ IVIG (การรักษาเป็นความรู้เสริมนอกสไลด์)"
+     }
+    ],
+    "ref": [
+     "สไลด์ MT440 HPA"
+    ],
+    "nl": [
+     "3.3",
+     "3.4"
+    ],
+    "years": [],
+    "_kind": "meq",
+    "_set": "hpa"
+   },
+   {
+    "id": "P-MEQ-02",
+    "part": "MEQ",
+    "lec": "3",
+    "lecture": "HPA",
+    "topic": "ผู้ป่วยมะเร็งเม็ดเลือดที่ให้เกล็ดเลือดแล้วไม่ขึ้น",
+    "vignette": "หญิงอายุ 45 ปี เป็น acute myeloid leukemia ได้รับเคมีบำบัด เคยตั้งครรภ์ 3 ครั้ง ได้รับเม็ดเลือดแดงและเกล็ดเลือดมาแล้วกว่า 20 ครั้ง ไม่มีไข้ ไม่มีม้ามโต ครั้งล่าสุดได้รับ apheresis platelets ABO ตรงหมู่ จำนวน 3 ×10¹¹ เกล็ดเลือดก่อนให้ 6,000/µL หลังให้ 1 ชั่วโมง 10,500/µL BSA 1.6 m²",
+    "questions": [
+     {
+      "q": "1. จงคำนวณ CCI ที่ 1 ชั่วโมง และแปลผล",
+      "a": "CCI = (10,500 − 6,000) × 1.6 ÷ 3 = 4,500 × 1.6 ÷ 3 = **2,400**\n\nค่าที่ 1 ชั่วโมงต่ำกว่าเกณฑ์ดี (7,500–10,000) มาก ผู้ป่วยไม่มีไข้ ไม่มีม้ามโต และได้เกล็ดเลือด ABO ตรงหมู่ → นึกถึง **immune platelet refractoriness**"
+     },
+     {
+      "q": "2. สาเหตุที่น่าจะเป็นมากที่สุดคือแอนติบอดีชนิดใด เพราะเหตุใด",
+      "a": "1. **anti-HLA class I** — สาเหตุหลักของ MPR (~40%) ส่วน anti-HPA พบ 10–15%\n2. ผู้ป่วยมีปัจจัยกระตุ้นครบ: ตั้งครรภ์หลายครั้ง และรับเลือดที่มีเม็ดเลือดขาวหลายครั้ง (โอกาสสร้าง anti-HLA สูงถึง 39% ในผู้รับเลือดประจำ)"
+     },
+     {
+      "q": "3. ควรส่งตรวจอะไรเพื่อหาแอนติบอดี และแปลผลอย่างไร",
+      "a": "1. **Luminex**: คัดกรองด้วย LABScreen Mixed → ถ้าบวกทำ PRA และ **single antigen bead** เพื่อรู้ความจำเพาะ (ถ้ามี IgM สูงหรือ immune complex ให้เจือจางหรือเติม DTT)\n2. แอนติบอดีต่อเกล็ดเลือดด้วย **SPRCA** (untreated เทียบ chloroquine treated) หรือ **MAIPA** (W6/32 สำหรับ HLA, P2/Gi9/AK2/TEA2 สำหรับ HPA)\n3. บวกเฉพาะ untreated = anti-HLA, บวกทั้งคู่หรือบวกกับ MoAb ของ GP = anti-HPA\n4. ตรวจ HPA genotyping ของผู้ป่วยเพื่อเตรียมหา HPA-matched platelets"
+     },
+     {
+      "q": "4. ถ้าพบ anti-HLA class I ที่ความจำเพาะกว้าง ควรเลือกเกล็ดเลือดอย่างไร และจะป้องกันการสร้างแอนติบอดีเพิ่มได้อย่างไร",
+      "a": "1. ให้ **HLA-matched platelets** หรือเกล็ดเลือดที่เลี่ยงแอนติเจนที่ตรงกับแอนติบอดี (จากผล SAB) / crossmatch แล้วเข้ากันได้ จากทะเบียนผู้บริจาคที่ตรวจ HLA class I ไว้ (ศูนย์บริการโลหิตแห่งชาติ)\n2. ถ้าพบ anti-HPA ร่วมด้วย ให้เลือก **HPA-matched platelets**\n3. ป้องกัน: ใช้ **leukocyte depleted components** ลดการสร้าง anti-HLA จาก 39% เหลือ 15% แต่ไม่ป้องกัน anti-HPA\n4. ติดตาม CCI ที่ 1 ชั่วโมงหลังให้ทุกครั้งเพื่อประเมินผล"
+     }
+    ],
+    "ref": [
+     "สไลด์ MT440 HPA"
+    ],
+    "nl": [
+     "3.4",
+     "3.5"
+    ],
+    "years": [],
+    "_kind": "meq",
+    "_set": "hpa"
+   }
+  ],
+  "osce": [
+   {
+    "id": "P-SAQ-01",
+    "topic": "คำนวณ CCI และแปลผล 3 ราย",
+    "station": "SAQ · 5 นาที",
+    "instruction": "คำนวณ CCI และแปลผล (ดี / ยอมรับได้ / ต่ำ) พร้อมบอกว่านึกถึง immune หรือ non-immune\n\n| ราย | ก่อนให้ (/µL) | หลังให้ (/µL) | เวลาที่เจาะ | BSA (m²) | ให้ (×10¹¹) |\n|---|---|---|---|---|---|\n| 1 | 10,000 | 30,000 | 1 ชม. | 1.8 | 4 |\n| 2 | 8,000 | 12,000 | 1 ชม. | 1.6 | 3.2 |\n| 3 | 12,000 | 15,000 | 20 ชม. | 1.5 | 3 |\n\nราย 3 มีไข้สูงจาก sepsis และค่าที่ 1 ชม. ของถุงเดียวกันได้ CCI 8,500",
+    "answer": "| ราย | วิธีคิด | CCI | แปลผล |\n|---|---|---|---|\n| 1 | 20,000 × 1.8 ÷ 4 | **9,000** | ดี (1 ชม. ≥ 7,500) |\n| 2 | 4,000 × 1.6 ÷ 3.2 | **2,000** | ต่ำตั้งแต่ 1 ชม. → immune refractoriness ตรวจ anti-HLA/anti-HPA |\n| 3 | 3,000 × 1.5 ÷ 3 | **1,500** | ที่ 20 ชม. ต่ำกว่า 4,500 แต่ 1 ชม. ดี → non-immune (sepsis) |\n\n**เกณฑ์ให้คะแนน**: ค่า CCI ถูกข้อละ 1 คะแนน การแปลผลถูกข้อละ 1 คะแนน (รวม 6) ผ่านเมื่อได้ 4/6",
+    "nl": [
+     "3.4"
+    ],
+    "ref": [
+     "สไลด์ MT440 HPA"
+    ]
+   },
+   {
+    "id": "P-SAQ-02",
+    "topic": "อ่านผล SPRCA และ MAIPA",
+    "station": "SAQ · 5 นาที",
+    "instruction": "แปลผลการตรวจแอนติบอดีต่อเกล็ดเลือดของผู้ป่วย 4 ราย\n\n| ราย | SPRCA untreated | SPRCA chloroquine treated | MAIPA ที่ให้ OD สูง |\n|---|---|---|---|\n| A | กระจายตัว | ตกเป็นเม็ดกระดุม | W6/32 |\n| B | กระจายตัว | กระจายตัว | P2 |\n| C | กระจายตัว | กระจายตัว | Gi9 และ W6/32 |\n| D | ตกเป็นเม็ดกระดุม | ตกเป็นเม็ดกระดุม | ไม่มี |",
+    "answer": "| ราย | แปลผล |\n|---|---|\n| A | **anti-HLA class I** อย่างเดียว (หายเมื่อลอก HLA, MAIPA บวกเฉพาะ β2m) |\n| B | **anti-HPA บน GPIIb/IIIa** เช่น anti-HPA-1, -3, -4 หรือ -6 |\n| C | **anti-HPA-5 (GPIa/IIa) ร่วมกับ anti-HLA class I** |\n| D | ไม่พบแอนติบอดีต่อเกล็ดเลือด |\n\nหลักอ่าน: กระจาย = บวก, เม็ดกระดุม = ลบ; chloroquine ลอก HLA ออก\n\n**เกณฑ์**: ข้อละ 1 คะแนน — ผ่านเมื่อได้ 3/4",
+    "nl": [
+     "3.3"
+    ],
+    "ref": [
+     "สไลด์ MT440 HPA"
+    ]
+   }
+  ]
+ }
+]
