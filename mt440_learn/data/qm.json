@@ -1,0 +1,1593 @@
+[
+ {
+  "lec": "4",
+  "date": "MT440 · ปี 2569",
+  "title": "Quality management",
+  "subtitle": "การบริหารคุณภาพในงานธนาคารเลือด — QMS, quality management maturity, วัฒนธรรมองค์กร, การประเมินภายในและภายนอก, มาตรฐานห้องปฏิบัติการกระทรวงสาธารณสุข, PT และ ILC, หน่วยงานรับรองและ CAP, GMP และปัญหาความปลอดภัยผู้ป่วย",
+  "objectives": [
+   "เรียนจบแล้วต้องอธิบาย QMS ประโยชน์หลัก และแยก fake CQI กับ true CQI ได้",
+   "เรียนจบแล้วต้องบอก QMM 6 ระดับ (−1 ถึง 4) และ 4 ช่วงของ QMM progression ได้",
+   "เรียนจบแล้วต้องอธิบาย 7 ขั้นตอนสร้างวัฒนธรรมองค์กรเพื่อคุณภาพได้",
+   "เรียนจบแล้วต้องแยก internal กับ external assessment และบอก 8 ข้อที่ต้องผ่านของมาตรฐานกระทรวงสาธารณสุขได้",
+   "เรียนจบแล้วต้องอธิบายหลัก PT แยก PT กับ ILC และหาสาเหตุรากด้วย fishbone 5 กลุ่มได้",
+   "เรียนจบแล้วต้องอธิบาย GMP ของโลหิต และเสนอแนวทางแก้ปัญหา patient identification และ blood safety ได้"
+  ],
+  "nlGap": "หัวข้อที่ระบุ **(เสริมนอกสไลด์)** เพิ่มเรื่อง weak D กับ antiglobulin phase, เทคนิค 5 Whys, ความสัมพันธ์ PT กับ ILC ตาม ISO/IEC 17043, คำถามปลายเปิดในการระบุตัว และ Swiss cheese model เพื่อช่วยอธิบาย ภาพจำลองบางภาพวาดใหม่จากตัวอย่างในสไลด์",
+  "guidelines": [
+   "**ISO** — What is a quality management system (iso.org/quality-management)",
+   "**US FDA CDER** — Quality Management Maturity (QMM) program",
+   "**มาตรฐานห้องปฏิบัติการทางการแพทย์ กระทรวงสาธารณสุข** (สอดคล้อง ISO 15189) · **ISO 15189** · **ISO 15190**",
+   "**CAP** Transfusion Medicine Checklist และ CAP Accreditation Program",
+   "**ประกาศกระทรวงสาธารณสุข** เรื่องหลักเกณฑ์และวิธีการในการผลิตยา (GMP) 14 ก.ย. 2559",
+   "**สรพ. (HAI) ร่วมกับ ECRI** — Top 10 Patient Safety Issues Thailand 2023"
+  ],
+  "sections": [
+   {
+    "id": "m-01",
+    "title": "QMS คืออะไร ประโยชน์หลัก และทำไมใบรับรองไม่เท่ากับคุณภาพ",
+    "summary": "QMS คือชุดกระบวนการและความรับผิดชอบที่กำหนดไว้ชัดเจน ให้องค์กรทำงานได้อย่างที่ควรเป็น ประโยชน์หลักคือทำงานเป็นมาตรฐาน ป้องกันความผิดพลาด ย้อนรอยได้ และลูกค้าพึงพอใจ แต่ถ้าตั้งเป้าแค่ได้ใบรับรองจะกลายเป็น fake CQI",
+    "minutes": 9,
+    "source": "สไลด์ Quality management หน้า 2–5",
+    "nl": [
+     "4.1"
+    ],
+    "md": "### QMS คืออะไร (นิยามตาม ISO)\n**Quality management system (QMS)** คือ ชุดของ **กระบวนการและความรับผิดชอบที่กำหนดไว้อย่างชัดเจน** ที่ทำให้องค์กรดำเนินงานได้อย่างที่ควรจะเป็น\n\n1. ชี้นำองค์กรโดย **ทำให้การควบคุมคุณภาพเป็นมาตรฐานเดียวกันและดีขึ้น** ทั้งในการผลิต การให้บริการ และกระบวนการหลักอื่น\n2. แต่ละองค์กร **ออกแบบ QMS ของตนเอง (tailor)** ประกอบด้วย policies, processes และ procedures ที่เป็นทางการ\n3. เป้าหมายปลายทางคือ **ยกระดับความพึงพอใจของผู้รับบริการ**\n\n> ในงานธนาคารเลือด \"ผู้รับบริการ\" มีทั้งผู้ป่วยที่รับเลือด แพทย์ผู้สั่งเลือด และผู้บริจาคโลหิต\n\n### ประโยชน์หลักของ QMS (core benefits)\n[[fig:benefits]]\n\n1. **Standardized processes** → ทำงานมีประสิทธิภาพขึ้น → **ผลิตภาพ (productivity) เพิ่ม** เพราะลดหรือตัดงานซ้ำซ้อนและของเสีย (redundancies and waste)\n2. **Defect prevention** → ลดต้นทุนจากการทำซ้ำ (rework) หรือการทิ้ง (scrap) เพราะ **มองเห็นปัญหาก่อนเกิด**\n3. **Record-keeping ที่ดี** → เอกสารครบ ช่วยให้ **ย้อนรอยได้ (traceability)** และ **ระบุผู้รับผิดชอบได้ (accountability)** และช่วยให้ผ่านข้อกำหนดทางกฎหมาย (regulatory compliance)\n4. QMS ทำหน้าที่เป็น **กระบวนการแก้ปัญหา (troubleshooting process)** ในตัว\n5. **คุณภาพสม่ำเสมอ** → ลูกค้าพึงพอใจ → กลายเป็น \"ทูตของแบรนด์\" อย่างไม่เป็นทางการในชุมชน\n\n### ใบรับรองไม่เท่ากับคุณภาพ\nทุกองค์กรเดินเส้นทางเดียวกัน: เลือก **QMS standard** → **implementation** → ขอ **accreditation/certification** แต่ปลายทางต่างกันตาม **เป้าหมายที่ตั้งไว้ตั้งแต่แรก**\n\n[[fig:twopath]]\n\n| เป้าหมาย | หลังได้ใบรับรอง | ผลลัพธ์ |\n|---|---|---|\n| **Target to get certification** — อยากได้ใบรับรอง | ได้ใบรับรอง แต่ **ไม่ปฏิบัติตามแม้แต่วันเดียว (without one day compliance)** | **Fake CQI** → องค์กรความเสี่ยงสูง (high risk organization) |\n| **Target to have quality** — อยากมีคุณภาพจริง | ได้ใบรับรอง และ **ปฏิบัติตามทุกวัน (keep everyday compliance)** | **True CQI** → องค์กรคุณภาพสูง (high quality organization) |\n\n> **CQI** = continuous quality improvement การพัฒนาคุณภาพอย่างต่อเนื่อง ใบรับรองเป็นแค่ผลพลอยได้ของการทำงานมีคุณภาพทุกวัน ไม่ใช่เส้นชัย",
+    "pearls": [
+     "QMS = ชุดกระบวนการและความรับผิดชอบที่กำหนดชัดเจน แต่ละองค์กร tailor เอง (policies, processes, procedures)",
+     "Standardized processes → efficiency → productivity เพราะลด redundancy และ waste",
+     "Defect prevention ลดต้นทุน rework/scrap เพราะเห็นปัญหาก่อนเกิด",
+     "Record-keeping → traceability + accountability + regulatory compliance",
+     "ตั้งเป้าแค่ใบรับรอง = fake CQI (high risk) ส่วนปฏิบัติทุกวัน = true CQI (high quality)"
+    ],
+    "mnem": [
+     {
+      "name": "SDRTC",
+      "what": "ประโยชน์หลัก 5 ข้อของ QMS",
+      "lines": [
+       [
+        "S",
+        "**S**tandardized processes → productivity"
+       ],
+       [
+        "D",
+        "**D**efect prevention → ลด rework/scrap"
+       ],
+       [
+        "R",
+        "**R**ecord-keeping → traceability"
+       ],
+       [
+        "T",
+        "**T**roubleshooting process"
+       ],
+       [
+        "C",
+        "Consistent quality → **C**ustomer satisfaction"
+       ]
+      ],
+      "note": "เรียงจากในองค์กร (กระบวนการ) ออกไปถึงนอกองค์กร (ลูกค้า)"
+     }
+    ],
+    "figs": {
+     "benefits": {
+      "title": "ประโยชน์หลักของ QMS: สิ่งที่ทำ → ผลที่ได้",
+      "cap": "ซ้ายคือสิ่งที่ QMS ทำ ขวาคือผลที่ได้ **มาตรฐานเดียวกัน** ลดงานซ้ำซ้อน **ป้องกันก่อนเกิด** ลดต้นทุน **บันทึกครบ** ย้อนรอยได้ และ **คุณภาพสม่ำเสมอ** ทำให้ลูกค้าพึงพอใจ",
+      "svg": "<svg viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"ประโยชน์หลักของ QMS 5 ข้อ จากสิ่งที่ทำไปสู่ผลที่ได้\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\" style=\"font-size:11px\"><tspan x=\"10\" dy=\"0\">ประโยชน์หลักของ QMS — สิ่งที่ทำ → ผลที่ได้</tspan></text><rect x=\"10\" y=\"24\" width=\"140\" height=\"38\" rx=\"6\" class=\"ac\"/><text x=\"80\" y=\"40.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"80\" dy=\"0\">Standardized</tspan><tspan x=\"80\" dy=\"1.25em\" style=\"font-weight:400\">processes</tspan></text><line x1=\"152\" y1=\"43\" x2=\"186\" y2=\"43\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"188\" y=\"24\" width=\"222\" height=\"38\" rx=\"6\" class=\"ok\"/><text x=\"299\" y=\"40.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"299\" dy=\"0\">ประสิทธิภาพ ผลิตภาพ ↑</tspan><tspan x=\"299\" dy=\"1.25em\" style=\"font-weight:400\">ลดงานซ้ำซ้อนและของเสีย</tspan></text><rect x=\"10\" y=\"70\" width=\"140\" height=\"38\" rx=\"6\" class=\"ac\"/><text x=\"80\" y=\"86.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"80\" dy=\"0\">Defect</tspan><tspan x=\"80\" dy=\"1.25em\" style=\"font-weight:400\">prevention</tspan></text><line x1=\"152\" y1=\"89\" x2=\"186\" y2=\"89\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"188\" y=\"70\" width=\"222\" height=\"38\" rx=\"6\" class=\"ok\"/><text x=\"299\" y=\"86.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"299\" dy=\"0\">ลดต้นทุน rework / scrap</tspan><tspan x=\"299\" dy=\"1.25em\" style=\"font-weight:400\">เห็นปัญหาก่อนเกิด</tspan></text><rect x=\"10\" y=\"116\" width=\"140\" height=\"38\" rx=\"6\" class=\"ac\"/><text x=\"80\" y=\"132.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"80\" dy=\"0\">Record-keeping</tspan><tspan x=\"80\" dy=\"1.25em\" style=\"font-weight:400\">เอกสารครบ</tspan></text><line x1=\"152\" y1=\"135\" x2=\"186\" y2=\"135\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"188\" y=\"116\" width=\"222\" height=\"38\" rx=\"6\" class=\"ok\"/><text x=\"299\" y=\"132.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"299\" dy=\"0\">traceability + accountability</tspan><tspan x=\"299\" dy=\"1.25em\" style=\"font-weight:400\">ผ่าน regulatory compliance</tspan></text><rect x=\"10\" y=\"162\" width=\"140\" height=\"38\" rx=\"6\" class=\"ac\"/><text x=\"80\" y=\"178.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"80\" dy=\"0\">Troubleshooting</tspan><tspan x=\"80\" dy=\"1.25em\" style=\"font-weight:400\">process</tspan></text><line x1=\"152\" y1=\"181\" x2=\"186\" y2=\"181\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"188\" y=\"162\" width=\"222\" height=\"38\" rx=\"6\" class=\"ok\"/><text x=\"299\" y=\"178.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"299\" dy=\"0\">QMS เป็นกลไกแก้ปัญหาในตัว</tspan><tspan x=\"299\" dy=\"1.25em\" style=\"font-weight:400\">หาเหตุและแก้ได้เป็นระบบ</tspan></text><rect x=\"10\" y=\"208\" width=\"140\" height=\"38\" rx=\"6\" class=\"ac\"/><text x=\"80\" y=\"224.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"80\" dy=\"0\">Consistent</tspan><tspan x=\"80\" dy=\"1.25em\" style=\"font-weight:400\">quality</tspan></text><line x1=\"152\" y1=\"227\" x2=\"186\" y2=\"227\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"188\" y=\"208\" width=\"222\" height=\"38\" rx=\"6\" class=\"ok\"/><text x=\"299\" y=\"224.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"299\" dy=\"0\">ลูกค้าพึงพอใจ</tspan><tspan x=\"299\" dy=\"1.25em\" style=\"font-weight:400\">กลายเป็นทูตของแบรนด์</tspan></text></svg>"
+     },
+     "twopath": {
+      "title": "ได้ใบรับรองเหมือนกัน แต่ปลายทางต่างกัน",
+      "cap": "ทั้งสองเส้นทางผ่าน QMS standard → implementation → certification เหมือนกัน ความต่างอยู่ที่ **เป้าหมาย** ถ้าอยากได้แค่ใบรับรอง จะไม่ปฏิบัติจริงหลังได้ใบ = **fake CQI** องค์กรเสี่ยงสูง ถ้าเป้าคือคุณภาพ จะปฏิบัติทุกวัน = **true CQI**",
+      "svg": "<svg viewBox=\"0 0 420 236\" role=\"img\" aria-label=\"สองเส้นทางหลังได้ใบรับรอง fake CQI กับ true CQI\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\" style=\"font-size:11px\"><tspan x=\"10\" dy=\"0\">เส้นทางเดียวกัน แต่ปลายทางต่างกันตามเป้าหมาย</tspan></text><rect x=\"10\" y=\"24\" width=\"120\" height=\"38\" rx=\"6\" class=\"sk\"/><text x=\"70\" y=\"40.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"70\" dy=\"0\">QMS standard</tspan><tspan x=\"70\" dy=\"1.25em\" style=\"font-weight:400\">เลือกมาตรฐาน</tspan></text><line x1=\"132\" y1=\"43\" x2=\"148\" y2=\"43\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"150\" y=\"24\" width=\"120\" height=\"38\" rx=\"6\" class=\"sk\"/><text x=\"210\" y=\"40.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">Implementation</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">นำไปปฏิบัติ</tspan></text><line x1=\"272\" y1=\"43\" x2=\"288\" y2=\"43\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"290\" y=\"24\" width=\"120\" height=\"38\" rx=\"6\" class=\"ac\"/><text x=\"350\" y=\"40.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"350\" dy=\"0\">Accreditation</tspan><tspan x=\"350\" dy=\"1.25em\" style=\"font-weight:400\">/ Certification</tspan></text><path d=\"M350 62 V78 H70 V94\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><path d=\"M70 78 H4 V188 H6\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><rect x=\"10\" y=\"96\" width=\"120\" height=\"44\" rx=\"6\" class=\"ms\"/><text x=\"70\" y=\"115.2\" class=\"mid  b\" style=\"font-size:10.5px\"><tspan x=\"70\" dy=\"0\">เป้า: ได้ใบรับรอง</tspan><tspan x=\"70\" dy=\"1.25em\" style=\"font-weight:400\">get certification</tspan></text><line x1=\"132\" y1=\"118\" x2=\"148\" y2=\"118\" class=\"lbad\" marker-end=\"url(#ah-bad)\"/><rect x=\"150\" y=\"96\" width=\"120\" height=\"44\" rx=\"6\" class=\"sk\"/><text x=\"210\" y=\"115.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">ได้ใบรับรอง</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">แต่ไม่ปฏิบัติสักวัน</tspan></text><line x1=\"272\" y1=\"118\" x2=\"288\" y2=\"118\" class=\"lbad\" marker-end=\"url(#ah-bad)\"/><rect x=\"290\" y=\"96\" width=\"120\" height=\"44\" rx=\"6\" class=\"bad\"/><text x=\"350\" y=\"115.1\" class=\"mid tbad b\" style=\"font-size:11px\"><tspan x=\"350\" dy=\"0\">Fake CQI</tspan><tspan x=\"350\" dy=\"1.25em\" style=\"font-weight:400\">องค์กรเสี่ยงสูง</tspan></text><rect x=\"10\" y=\"166\" width=\"120\" height=\"44\" rx=\"6\" class=\"wa\"/><text x=\"70\" y=\"185.2\" class=\"mid  b\" style=\"font-size:10.5px\"><tspan x=\"70\" dy=\"0\">เป้า: มีคุณภาพจริง</tspan><tspan x=\"70\" dy=\"1.25em\" style=\"font-weight:400\">have quality</tspan></text><line x1=\"132\" y1=\"188\" x2=\"148\" y2=\"188\" class=\"lok\" marker-end=\"url(#ah-ok)\"/><rect x=\"150\" y=\"166\" width=\"120\" height=\"44\" rx=\"6\" class=\"sk\"/><text x=\"210\" y=\"185.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">ได้ใบรับรอง</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">และปฏิบัติทุกวัน</tspan></text><line x1=\"272\" y1=\"188\" x2=\"288\" y2=\"188\" class=\"lok\" marker-end=\"url(#ah-ok)\"/><rect x=\"290\" y=\"166\" width=\"120\" height=\"44\" rx=\"6\" class=\"ok\"/><text x=\"350\" y=\"185.1\" class=\"mid tok b\" style=\"font-size:11px\"><tspan x=\"350\" dy=\"0\">True CQI</tspan><tspan x=\"350\" dy=\"1.25em\" style=\"font-weight:400\">องค์กรคุณภาพสูง</tspan></text><text x=\"210\" y=\"228\" class=\"mid xs mu\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">ใบรับรองเป็นผลพลอยได้ของการทำงานมีคุณภาพทุกวัน ไม่ใช่เป้าหมาย</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "M01-1",
+      "kind": "mcq",
+      "stem": "ตามนิยามของ ISO ข้อใดอธิบาย quality management system (QMS) ได้ตรงที่สุด",
+      "choices": [
+       "ใบรับรองที่หน่วยงานภายนอกออกให้เมื่อห้องปฏิบัติการผ่านการตรวจประเมิน",
+       "การทำ IQC และ EQA ให้ครบทุกรายการตรวจ",
+       "ชุดของกระบวนการและความรับผิดชอบที่กำหนดไว้ชัดเจน ซึ่งทำให้องค์กรดำเนินงานได้อย่างที่ควรจะเป็น",
+       "แบบฟอร์มมาตรฐานชุดเดียวที่ทุกองค์กรทั่วโลกต้องใช้เหมือนกัน",
+       "การตรวจผลงานของบุคลากรโดยหัวหน้างานปีละครั้ง"
+      ],
+      "answer": 2,
+      "explain": "ISO นิยาม QMS ว่าเป็น **ชุดกระบวนการและความรับผิดชอบที่กำหนดชัดเจน** ทำให้องค์กรทำงานได้อย่างที่ควร และแต่ละองค์กร tailor เอง\n- ใบรับรองเป็น **ผลของ accreditation** ไม่ใช่ตัวระบบ\n- IQC/EQA เป็นแค่ **ส่วนหนึ่ง (QC)** ของระบบ\n- QMS **ไม่ได้บังคับแบบฟอร์มเดียวกันทั่วโลก** องค์กรออกแบบเอง\n- การประเมินผลงานบุคลากรเป็นกิจกรรมย่อยด้าน personnel",
+      "pearl": "QMS = กระบวนการ + ความรับผิดชอบที่ชัดเจน",
+      "topic": "Definition of QMS",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.1"
+      ]
+     },
+     {
+      "id": "M01-2",
+      "kind": "mcq",
+      "stem": "ธนาคารเลือดปรับระบบบันทึกจนตรวจย้อนได้ว่าถุงเลือดแต่ละถุงผ่านมือใครและเมื่อไร ประโยชน์ของ QMS ข้อนี้ตรงกับข้อใดมากที่สุด",
+      "choices": [
+       "Defect prevention ที่ลดต้นทุนการทำซ้ำ",
+       "Standardized processes ที่ลดของเสีย",
+       "Customer satisfaction ที่ทำให้ลูกค้าเป็นทูตของแบรนด์",
+       "Productivity ที่เพิ่มจำนวนการตรวจต่อวัน",
+       "Traceability และ accountability ซึ่งช่วยให้ผ่านข้อกำหนดทางกฎหมาย"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ยกตัวอย่าง **record-keeping process** ว่าเอกสารที่ดีขึ้นช่วยให้ **ย้อนรอยได้ (traceability)** และ **ระบุผู้รับผิดชอบได้ (accountability)** รวมทั้งช่วยเรื่อง **regulatory compliance**\n- defect prevention เน้นเห็นปัญหาก่อนเกิดเพื่อลด rework/scrap\n- standardized processes เน้นลดงานซ้ำซ้อน\n- customer satisfaction เป็นผลปลายทางจากคุณภาพสม่ำเสมอ\n- productivity มาจากการลด waste ไม่ใช่จากการบันทึก",
+      "pearl": "บันทึกดี → ย้อนรอยได้ → ผ่านกฎหมาย",
+      "topic": "Core benefits — record keeping",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.1"
+      ]
+     },
+     {
+      "id": "M01-3",
+      "kind": "mcq",
+      "stem": "เหตุใด defect prevention ใน QMS จึงช่วยลดต้นทุนขององค์กร",
+      "choices": [
+       "ลดจำนวนบุคลากรที่ต้องใช้ในห้องปฏิบัติการลงครึ่งหนึ่ง",
+       "ทำให้ไม่ต้องทำ IQC อีกต่อไป",
+       "ทำให้ไม่ต้องจัดเก็บเอกสารและบันทึก",
+       "ลดงานทำซ้ำ (rework) และของที่ต้องทิ้ง (scrap) เพราะเห็นปัญหาก่อนเกิด",
+       "ทำให้ได้รับการยกเว้นการตรวจประเมินจากภายนอก"
+      ],
+      "answer": 3,
+      "explain": "Defect prevention คือ **การรับรู้ปัญหาที่อาจเกิดก่อนที่มันจะเกิด** จึงลดต้นทุนที่มากับการ **ทำซ้ำหรือทิ้ง** เช่น ถุงเลือดที่ต้องทำลายเพราะติดฉลากผิด\n- QMS ไม่ได้ลดคนลงตามสูตร\n- IQC และเอกสารยังต้องทำ เป็นส่วนหนึ่งของการป้องกัน\n- ไม่มีการยกเว้นการตรวจประเมินเพราะมี QMS",
+      "pearl": "ป้องกันก่อนเกิด = ไม่ต้องจ่ายค่าทำซ้ำ",
+      "topic": "Core benefits — defect prevention",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.1"
+      ]
+     },
+     {
+      "id": "M01-4",
+      "kind": "mcq",
+      "stem": "ห้องปฏิบัติการหนึ่งเร่งเขียน SOP และกรอกบันทึกย้อนหลังเฉพาะช่วงก่อนวันตรวจประเมิน หลังได้ใบรับรองก็เลิกบันทึก กรณีนี้ตรงกับข้อใด",
+      "choices": [
+       "True CQI เพราะผ่านการรับรองมาตรฐานแล้ว",
+       "QMM ระดับ 4 optimized",
+       "Fake CQI เพราะตั้งเป้าแค่ได้ใบรับรอง จึงเป็นองค์กรความเสี่ยงสูง",
+       "Interlaboratory comparison",
+       "Everyday compliance ซึ่งเป็นเป้าหมายของ QMS"
+      ],
+      "answer": 2,
+      "explain": "สไลด์แยก 2 เส้นทาง: **target to get certification** → ได้ใบรับรอง **without one day compliance** → **fake CQI (high risk organization)** ส่วน **target to have quality** → **keep everyday compliance** → true CQI\n- การผ่านการรับรองไม่ได้แปลว่า true CQI\n- QMM ระดับ 4 คือคุณภาพฝังใน DNA ขององค์กร ตรงข้ามกับกรณีนี้\n- ILC เป็นการเทียบผลระหว่างห้องปฏิบัติการ ไม่เกี่ยว\n- everyday compliance คือสิ่งที่ห้องปฏิบัติการนี้ไม่ได้ทำ",
+      "pearl": "ได้ใบแต่ไม่ทำทุกวัน = fake CQI",
+      "topic": "Certification vs true CQI",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.1"
+      ]
+     },
+     {
+      "id": "M01-5",
+      "kind": "mcq",
+      "stem": "ข้อใดถูกต้องเกี่ยวกับการออกแบบ QMS ขององค์กร",
+      "choices": [
+       "ต้องลอก QMS ของโรงพยาบาลอื่นที่ผ่านการรับรองมาใช้ทั้งหมด",
+       "QMS ใช้ได้เฉพาะงานผลิต ใช้กับงานบริการไม่ได้",
+       "เมื่อได้ใบรับรองแล้ว ถือว่า QMS เสร็จสมบูรณ์ ไม่ต้องปรับอีก",
+       "แต่ละองค์กรออกแบบ QMS ของตนเองให้เหมาะ โดยมี policies, processes และ procedures ที่เป็นทางการ",
+       "QMS เป็นหน้าที่ของ quality manager คนเดียว"
+      ],
+      "answer": 3,
+      "explain": "สไลด์ระบุว่า **each organization tailors its own QMS** ประกอบด้วย policies, processes, procedures ที่เป็นทางการ และใช้ได้ทั้ง manufacturing, service delivery และกระบวนการหลักอื่น\n- ลอกทั้งระบบโดยไม่ปรับจะไม่เข้ากับบริบทองค์กร\n- QMS ใช้กับงานบริการได้ เช่น งานบริการโลหิต\n- คุณภาพเป็นการพัฒนาต่อเนื่อง ไม่จบเมื่อได้ใบ\n- สไลด์ย้ำว่า **ทุกคนสำคัญ** ต่อความสำเร็จของ QMS",
+      "pearl": "QMS ต้อง tailor ให้เข้ากับองค์กร",
+      "topic": "Definition of QMS — tailor",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "m-02",
+    "title": "Quality management maturity (QMM): ระดับ −1 ถึง 4 และเส้นทางการเติบโต",
+    "summary": "QMM คือระดับที่องค์กรฝังแนวปฏิบัติด้านคุณภาพเข้าไปในกระบวนการทำงานและกลยุทธ์ มากกว่าแค่ทำตามมาตรฐาน ประเมินจากทั้ง KPI ภายในและมุมมองลูกค้าภายนอก แบ่ง 6 ระดับตั้งแต่ regressive ถึง optimized",
+    "minutes": 10,
+    "source": "สไลด์ Quality management หน้า 6–10",
+    "nl": [
+     "4.2"
+    ],
+    "md": "### QMM คืออะไร\n**Quality management maturity (QMM)** คือ **ระดับที่องค์กรฝังแนวปฏิบัติด้านคุณภาพ** เข้าไปในกระบวนการปฏิบัติงานและกลยุทธ์\n\n1. มากกว่าแค่ **ทำตามมาตรฐาน (compliance)** หรือ **ได้ใบรับรอง**\n2. คือการใช้แนวทาง **ทั้งองค์กร (organization-wide)** เพื่อ **CQI**\n\nสไลด์อ้างอิงกรอบ QMM ของ **US FDA — Center for Drug Evaluation and Research (CDER)** ซึ่งใช้ประเมินความพร้อมด้านคุณภาพของผู้ผลิตยา\n\n### ประเมิน maturity ต้องดูทั้งภายในและภายนอก\n1. **ภายใน (internal)** — ดู **KPI** และตัวชี้วัดอื่นที่ใช้ติดตามและพัฒนาคุณภาพ\n2. **ภายนอก (external)** — ดูว่า **ลูกค้ารับรู้คุณภาพของเราอย่างไร** ข้อมูลป้อนกลับจากลูกค้า (customer feedback) ให้ข้อมูลเชิงลึกได้มาก\n\n### 6 ระดับของ maturity\n[[anim:ladder]]\n\n| ระดับ | ชื่อ | ลักษณะ |\n|---|---|---|\n| **−1** | Regressive | ไม่มีแนวทางจัดการคุณภาพอย่างเป็นระบบ ในบริบทผลิตยาคือคุณภาพไม่สม่ำเสมอ เสี่ยงต้องเรียกคืนสินค้า (recall) สูง |\n| **0** | Repeatable / initial | มีบางกระบวนการที่ทำซ้ำได้ แต่ **ยังไม่เป็นมาตรฐาน** |\n| **1** | Consistent / managed | กระบวนการสม่ำเสมอ ทำตามมาตรฐานเป็นประจำ และ **มอบหมายผู้รับผิดชอบงานคุณภาพแล้ว** |\n| **2** | Quantitatively managed / standardized | นอกจากสม่ำเสมอแล้ว **ใช้ข้อมูล (data) บริหารผลงานและขับเคลื่อนการพัฒนา** |\n| **3** | Optimizing | หาวิธีพัฒนาผลงานด้านคุณภาพอย่างต่อเนื่อง **เชิงรุก (proactive)** |\n| **4** | Optimized | คุณภาพฝังอยู่ใน **DNA** ขององค์กร กระบวนการเป็นมาตรฐาน ควบคุมได้ และถูกพัฒนาให้ดีที่สุดต่อเนื่อง |\n\n> ถึงระดับ 4 แล้ว **ยังไม่จบ** — การเดินทางของ maturity ต่อเนื่องเสมอ แต่ละขั้นเป็นฐานของขั้นถัดไป เป้าหมายคือ **ความเป็นเลิศ (excellence) ไม่ใช่แค่ compliance**\n\n### QMM progression: 4 ช่วงและตัวกระตุ้น (trigger)\n[[fig:progress]]\n\n| ช่วง | จุดเน้น | trigger สู่ช่วงถัดไป |\n|---|---|---|\n| **Starting point** | ทำแค่ขั้นต่ำ (bare minimum compliance) · สนใจคุณภาพน้อย | โอกาส **นิยามใหม่ว่าคุณภาพหมายถึงอะไร** |\n| **Stronger** | เน้นแก้ปัญหา · คุณภาพเปลี่ยนจากมุม \"ผลิตภัณฑ์\" ไปสู่ \"ผู้ป่วย\" | โอกาสให้คุณภาพ **ก้าวพ้นการพูดกันแค่ผิวเผิน** |\n| **Embedded** | เน้นพัฒนาต่อเนื่อง · คุณภาพและความต้องการผู้ป่วยขับเคลื่อนทางแก้ | โอกาส **ลดความเสี่ยงและต้นทุนจากความล้มเหลว (failure cost)** |\n| **Standard setting** | นำนวัตกรรมและเทคโนโลยีมาใช้ · คุณภาพเป็นคุณสมบัติที่มีค่าสูงขององค์กร | — |",
+    "pearls": [
+     "QMM = ระดับที่องค์กรฝังคุณภาพเข้าไปในงานและกลยุทธ์ มากกว่า compliance หรือใบรับรอง",
+     "ประเมิน maturity ใช้ทั้ง KPI ภายใน และ customer feedback ภายนอก",
+     "6 ระดับ: −1 regressive, 0 initial, 1 managed, 2 quantitatively managed, 3 optimizing, 4 optimized",
+     "ระดับ 2 ต่างจากระดับ 1 ตรงที่ใช้ข้อมูลบริหารผลงาน",
+     "Progression: starting point → stronger → embedded → standard setting"
+    ],
+    "mnem": [
+     {
+      "name": "R-I-M-Q-O-O",
+      "what": "6 ระดับ QMM จาก −1 ถึง 4",
+      "lines": [
+       [
+        "−1",
+        "**R**egressive — ไร้ระบบ"
+       ],
+       [
+        "0",
+        "**I**nitial / repeatable — ทำซ้ำได้บ้าง"
+       ],
+       [
+        "1",
+        "**M**anaged / consistent — สม่ำเสมอ มีผู้รับผิดชอบ"
+       ],
+       [
+        "2",
+        "**Q**uantitatively managed — ใช้ข้อมูล"
+       ],
+       [
+        "3",
+        "**O**ptimizing — พัฒนาเชิงรุก"
+       ],
+       [
+        "4",
+        "**O**ptimized — อยู่ใน DNA"
+       ]
+      ],
+      "note": "ระดับเริ่มที่ −1 ไม่ใช่ 0 และ \"optimizing\" (กำลังทำ) อยู่ก่อน \"optimized\" (ทำจนเป็นเนื้อเดียว)"
+     }
+    ],
+    "figs": {
+     "progress": {
+      "title": "QMM progression: 4 ช่วงและตัวกระตุ้นระหว่างช่วง",
+      "cap": "องค์กรขยับขึ้นทีละช่วงเมื่อมี **trigger** จาก **starting point** ที่ทำแค่ขั้นต่ำ ไป **stronger** ที่แก้ปัญหาและมองผู้ป่วย ไป **embedded** ที่พัฒนาต่อเนื่อง จนถึง **standard setting** ที่ใช้นวัตกรรมและคุณภาพเป็นคุณค่าขององค์กร",
+      "svg": "<svg viewBox=\"0 0 420 238\" role=\"img\" aria-label=\"QMM progression 4 ช่วงพร้อมตัวกระตุ้น\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"400\" height=\"40\" rx=\"6\" class=\"sk\"/><text x=\"210\" y=\"27.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">Starting point</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">ทำแค่ขั้นต่ำ สนใจคุณภาพน้อย</tspan></text><line x1=\"24\" y1=\"50\" x2=\"48\" y2=\"71\" class=\"lms\" marker-end=\"url(#ah-ms)\"/><text x=\"56\" y=\"65\" class=\"xs tms b\" style=\"font-size:10.5px\"><tspan x=\"56\" dy=\"0\">trigger: นิยามใหม่ว่าคุณภาพคืออะไร</tspan></text><rect x=\"34\" y=\"72\" width=\"376\" height=\"40\" rx=\"6\" class=\"wa\"/><text x=\"222\" y=\"89.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"222\" dy=\"0\">Stronger</tspan><tspan x=\"222\" dy=\"1.25em\" style=\"font-weight:400\">เน้นแก้ปัญหา คุณภาพจากผลิตภัณฑ์ → ผู้ป่วย</tspan></text><line x1=\"48\" y1=\"112\" x2=\"72\" y2=\"133\" class=\"lms\" marker-end=\"url(#ah-ms)\"/><text x=\"80\" y=\"127\" class=\"xs tms b\" style=\"font-size:10.5px\"><tspan x=\"80\" dy=\"0\">trigger: คุณภาพก้าวพ้นการพูดแค่ผิวเผิน</tspan></text><rect x=\"58\" y=\"134\" width=\"352\" height=\"40\" rx=\"6\" class=\"ac\"/><text x=\"234\" y=\"151.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"234\" dy=\"0\">Embedded</tspan><tspan x=\"234\" dy=\"1.25em\" style=\"font-weight:400\">พัฒนาต่อเนื่อง ผู้ป่วยขับเคลื่อนทางแก้</tspan></text><line x1=\"72\" y1=\"174\" x2=\"96\" y2=\"195\" class=\"lms\" marker-end=\"url(#ah-ms)\"/><text x=\"104\" y=\"189\" class=\"xs tms b\" style=\"font-size:10.5px\"><tspan x=\"104\" dy=\"0\">trigger: ลดความเสี่ยงและ failure cost</tspan></text><rect x=\"82\" y=\"196\" width=\"328\" height=\"40\" rx=\"6\" class=\"ok\"/><text x=\"246\" y=\"213.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"246\" dy=\"0\">Standard setting</tspan><tspan x=\"246\" dy=\"1.25em\" style=\"font-weight:400\">นวัตกรรม เทคโนโลยี คุณภาพคือคุณค่าองค์กร</tspan></text></svg>"
+     }
+    },
+    "anims": {
+     "ladder": {
+      "title": "บันได QMM 6 ระดับ",
+      "svg": "<svg viewBox=\"0 0 420 244\" role=\"img\" aria-label=\"บันได 6 ระดับของ quality management maturity จาก −1 ถึง 4\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\" style=\"font-size:11px\"><tspan x=\"10\" dy=\"0\">ขั้นบันได maturity — ขั้นล่างเป็นฐานของขั้นบน</tspan></text><g data-s=\"1\"><rect x=\"10\" y=\"192\" width=\"66\" height=\"44\" rx=\"6\" class=\"bad\"/><text x=\"43\" y=\"214\" class=\"mid b\" style=\"font-size:16px\"><tspan x=\"43\" dy=\"0\">−1</tspan></text><text x=\"43\" y=\"230\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"43\" dy=\"0\">Regressive</tspan><tspan x=\"43\" dy=\"1.25em\">ไร้ระบบ</tspan></text></g><g data-s=\"2\"><rect x=\"78\" y=\"162\" width=\"66\" height=\"74\" rx=\"6\" class=\"ms\"/><text x=\"111\" y=\"184\" class=\"mid b\" style=\"font-size:16px\"><tspan x=\"111\" dy=\"0\">0</tspan></text><text x=\"111\" y=\"200\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"111\" dy=\"0\">Initial</tspan><tspan x=\"111\" dy=\"1.25em\">ทำซ้ำได้บ้าง</tspan></text></g><g data-s=\"3\"><rect x=\"146\" y=\"132\" width=\"66\" height=\"104\" rx=\"6\" class=\"sk\"/><text x=\"179\" y=\"154\" class=\"mid b\" style=\"font-size:16px\"><tspan x=\"179\" dy=\"0\">1</tspan></text><text x=\"179\" y=\"170\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"179\" dy=\"0\">Managed</tspan><tspan x=\"179\" dy=\"1.25em\">สม่ำเสมอ</tspan></text></g><g data-s=\"4\"><rect x=\"214\" y=\"102\" width=\"66\" height=\"134\" rx=\"6\" class=\"wa\"/><text x=\"247\" y=\"124\" class=\"mid b\" style=\"font-size:16px\"><tspan x=\"247\" dy=\"0\">2</tspan></text><text x=\"247\" y=\"140\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"247\" dy=\"0\">Quant.</tspan><tspan x=\"247\" dy=\"1.25em\">ใช้ข้อมูล</tspan></text></g><g data-s=\"5\"><rect x=\"282\" y=\"72\" width=\"66\" height=\"164\" rx=\"6\" class=\"ac\"/><text x=\"315\" y=\"94\" class=\"mid b\" style=\"font-size:16px\"><tspan x=\"315\" dy=\"0\">3</tspan></text><text x=\"315\" y=\"110\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"315\" dy=\"0\">Optimizing</tspan><tspan x=\"315\" dy=\"1.25em\">พัฒนาเชิงรุก</tspan></text></g><g data-s=\"6\"><rect x=\"350\" y=\"42\" width=\"66\" height=\"194\" rx=\"6\" class=\"ok\"/><text x=\"383\" y=\"64\" class=\"mid b\" style=\"font-size:16px\"><tspan x=\"383\" dy=\"0\">4</tspan></text><text x=\"383\" y=\"80\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"383\" dy=\"0\">Optimized</tspan><tspan x=\"383\" dy=\"1.25em\">อยู่ใน DNA</tspan></text></g><g data-s=\"6\"><path d=\"M30 84 Q150 20 380 30\" class=\"lac da\" marker-end=\"url(#ah-ac)\"/><text x=\"200\" y=\"52\" class=\"mid xs tac b\" style=\"font-size:10.5px\"><tspan x=\"200\" dy=\"0\">ถึงระดับ 4 ก็ยังไม่จบ</tspan></text></g></svg>",
+      "steps": [
+       {
+        "t": "Level −1 · Regressive",
+        "cap": "ไม่มีแนวทางจัดการคุณภาพเป็นระบบ คุณภาพไม่สม่ำเสมอ เสี่ยง **recall** สูง"
+       },
+       {
+        "t": "Level 0 · Repeatable / initial",
+        "cap": "มีบางกระบวนการที่ **ทำซ้ำได้** แต่ยังไม่เป็นมาตรฐาน แต่ละคนยังทำต่างกัน"
+       },
+       {
+        "t": "Level 1 · Consistent / managed",
+        "cap": "กระบวนการ **สม่ำเสมอ** ทำตามมาตรฐานเป็นประจำ และ **มอบหมายผู้รับผิดชอบ** งานคุณภาพแล้ว"
+       },
+       {
+        "t": "Level 2 · Quantitatively managed",
+        "cap": "ไม่ใช่แค่สม่ำเสมอ แต่ **ใช้ข้อมูล (data)** บริหารผลงานและขับเคลื่อนการพัฒนา เช่น ติดตาม KPI รายเดือน"
+       },
+       {
+        "t": "Level 3 · Optimizing",
+        "cap": "องค์กร **หาวิธีพัฒนาเชิงรุก** อยู่ตลอด ไม่รอให้เกิดปัญหาก่อน"
+       },
+       {
+        "t": "Level 4 · Optimized",
+        "cap": "คุณภาพ **ฝังอยู่ใน DNA** ขององค์กร แต่ยังพัฒนาต่อได้เสมอ — เป้าหมายคือ excellence ไม่ใช่ compliance"
+       }
+      ]
+     }
+    },
+    "items": [
+     {
+      "id": "M02-1",
+      "kind": "mcq",
+      "stem": "ข้อใดอธิบาย quality management maturity (QMM) ได้ถูกต้องที่สุด",
+      "choices": [
+       "จำนวนใบรับรองมาตรฐานที่องค์กรได้รับสะสม",
+       "อายุของห้องปฏิบัติการนับจากเปิดให้บริการ",
+       "ร้อยละของรายการตรวจที่ผ่าน EQA ในปีที่ผ่านมา",
+       "จำนวนบุคลากรที่ผ่านการอบรม ISO",
+       "ระดับที่องค์กรฝังแนวปฏิบัติด้านคุณภาพเข้าไปในกระบวนการปฏิบัติงานและกลยุทธ์ทั้งองค์กร"
+      ],
+      "answer": 4,
+      "explain": "QMM คือ **degree an organization has embedded quality practices** เข้าไปในงานปฏิบัติการและกลยุทธ์ **มากกว่าแค่ compliance หรือ certification**\n- จำนวนใบรับรองไม่บอก maturity (อาจเป็น fake CQI)\n- อายุองค์กรไม่เกี่ยว\n- ผล EQA และจำนวนคนที่อบรมเป็นแค่ตัวชี้วัดบางส่วน",
+      "pearl": "QMM = คุณภาพฝังลึกแค่ไหน ไม่ใช่ได้ใบกี่ใบ",
+      "topic": "Definition of QMM",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.2"
+      ]
+     },
+     {
+      "id": "M02-2",
+      "kind": "mcq",
+      "stem": "ธนาคารเลือดมีกระบวนการสม่ำเสมอแล้ว และทุกเดือนนำข้อมูล TAT อัตราการทิ้งเลือด และ near-miss มาวิเคราะห์เพื่อกำหนดแผนพัฒนา จัดอยู่ในระดับ QMM ใด",
+      "choices": [
+       "Level −1 regressive",
+       "Level 2 quantitatively managed / standardized",
+       "Level 0 repeatable / initial",
+       "Level 1 consistent / managed",
+       "Level 4 optimized"
+      ],
+      "answer": 1,
+      "explain": "จุดแยก **ระดับ 2** คือ องค์กร **not only has consistent quality processes, but also uses data to manage performance and drive improvements**\n- ระดับ −1 ไม่มีระบบเลย\n- ระดับ 0 มีบางกระบวนการทำซ้ำได้แต่ไม่เป็นมาตรฐาน\n- ระดับ 1 สม่ำเสมอและมีผู้รับผิดชอบ แต่ **ยังไม่ได้ใช้ข้อมูลขับเคลื่อน**\n- ระดับ 4 คือคุณภาพอยู่ใน DNA และถูก optimize ต่อเนื่อง ซึ่งโจทย์ยังไม่บอกถึงขั้นนั้น",
+      "pearl": "สม่ำเสมอ + ใช้ข้อมูล = ระดับ 2",
+      "topic": "QMM levels",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.2"
+      ]
+     },
+     {
+      "id": "M02-3",
+      "kind": "mcq",
+      "stem": "องค์กรไม่มีแนวทางจัดการคุณภาพอย่างเป็นระบบ คุณภาพผลิตภัณฑ์ไม่สม่ำเสมอ และเสี่ยงต้องเรียกคืนสินค้าสูง ตรงกับ QMM ระดับใด",
+      "choices": [
+       "Level 0 repeatable / initial",
+       "Level 1 consistent / managed",
+       "Level 3 optimizing",
+       "Level −1 regressive",
+       "Starting point ของ QMM progression"
+      ],
+      "answer": 3,
+      "explain": "สไลด์บรรยาย **Level −1 regressive** ว่า **lacks a systematic approach** ในบริบทยาคือ **inconsistent product quality and high risk of product recalls**\n- ระดับ 0 อย่างน้อยมีบางกระบวนการที่ทำซ้ำได้\n- ระดับ 1 และ 3 สูงกว่านี้มาก\n- starting point เป็นชื่อช่วงใน progression (ทำขั้นต่ำ) ไม่ใช่ชื่อระดับ maturity",
+      "pearl": "ไม่มีระบบ + recall สูง = −1",
+      "topic": "QMM levels",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.2"
+      ]
+     },
+     {
+      "id": "M02-4",
+      "kind": "mcq",
+      "stem": "ผู้บริหารต้องการประเมินระดับ maturity ด้านคุณภาพของห้องปฏิบัติการ ควรใช้ข้อมูลใด",
+      "choices": [
+       "เฉพาะผลการตรวจประเมินเพื่อรับรองครั้งล่าสุด",
+       "เฉพาะ KPI ภายในเท่านั้น",
+       "เฉพาะความเห็นของผู้บริหารระดับสูง",
+       "เฉพาะจำนวนข้อร้องเรียนต่อปี",
+       "ทั้ง KPI และตัวชี้วัดภายใน ร่วมกับ customer feedback จากภายนอก"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ย้ำว่า **it's crucial to consider both internal and external metrics** ภายในดู KPI ภายนอกดูว่าลูกค้ารับรู้คุณภาพอย่างไร\n- ผลตรวจรับรองบอกแค่ compliance ณ วันตรวจ\n- KPI อย่างเดียวขาดมุมมองลูกค้า\n- ความเห็นผู้บริหารไม่ใช่ข้อมูลวัดผล\n- ข้อร้องเรียนเป็นแค่ส่วนหนึ่งของ feedback",
+      "pearl": "maturity = ข้อมูลใน + เสียงลูกค้า",
+      "topic": "Assessing QMM",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.2"
+      ]
+     },
+     {
+      "id": "M02-5",
+      "kind": "mcq",
+      "stem": "ใน QMM progression ช่วงใดที่องค์กรเน้นการแก้ปัญหา และมุมมองคุณภาพเปลี่ยนจากผลิตภัณฑ์ไปสู่ผู้ป่วย",
+      "choices": [
+       "Starting point",
+       "Embedded",
+       "Stronger",
+       "Standard setting",
+       "Regressive"
+      ],
+      "answer": 2,
+      "explain": "สไลด์ QMM progression: **Stronger — focused on solving problems; quality transitions from product to patient**\n- starting point เน้นทำแค่ขั้นต่ำ\n- embedded เน้นพัฒนาต่อเนื่อง ความต้องการผู้ป่วยขับเคลื่อนทางแก้\n- standard setting เน้นนวัตกรรมและเทคโนโลยี\n- regressive เป็นชื่อระดับ −1 ไม่ใช่ช่วงใน progression",
+      "pearl": "Stronger = แก้ปัญหา + มองผู้ป่วย",
+      "topic": "QMM progression",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "m-03",
+    "title": "วัฒนธรรมองค์กรกับ 7 ขั้นตอนสร้างวัฒนธรรมคุณภาพ",
+    "summary": "วัฒนธรรมองค์กรคือทัศนคติ ค่านิยม และความเชื่อร่วมที่หล่อหลอมเป้าหมายและวิธีทำงาน มันเกิดขึ้นเสมอไม่ว่าตั้งใจหรือไม่ จึงควรออกแบบเองผ่าน 7 ขั้นตอน ตั้งแต่ผู้นำทุ่มเทจนถึงให้พนักงานมีส่วนร่วม และต้องอดทน",
+    "minutes": 7,
+    "source": "สไลด์ Quality management หน้า 11–13",
+    "nl": [
+     "4.1",
+     "4.2"
+    ],
+    "md": "### วัฒนธรรมองค์กร (organizational culture) คืออะไร\nองค์ประกอบต่าง ๆ ที่เกิดขึ้นในองค์กรเพื่อส่งเสริม **การเติบโต ความเป็นระเบียบ ความเป็นหนึ่งเดียว และความยั่งยืน**\n\n1. ประกอบด้วย **ทัศนคติ ค่านิยม และความเชื่อ** ที่หล่อหลอมเป้าหมายขององค์กร ทำให้ทุกคน **มองเห็นภาพเดียวกัน (shared vision)**\n2. กำหนดวิธีทำงานให้สอดคล้องกับกลยุทธ์ขององค์กร\n3. ทุกคนต้อง **คิดร่วมกันและยอมรับเป็นบรรทัดฐานร่วม (shared norm)**\n\n### ทำไมต้องออกแบบวัฒนธรรมเอง\n1. ไม่ว่าตั้งใจหรือไม่ **วัฒนธรรมจะเกิดขึ้นเองเสมอ** — จึงควรหล่อหลอมให้เป็นแบบที่อยากเห็น\n2. วัฒนธรรมแทรกอยู่ทุกส่วน: **วิธีคิด การสื่อสาร การตัดสินใจ และการปฏิบัติทุกระดับ**\n3. การเปลี่ยนวัฒนธรรมต้อง **อำนวยความสะดวกให้ได้ผล** และคุ้มค่าความพยายาม ให้พนักงานรู้สึกถึงบรรยากาศการทำงานที่ดีและมีความสุข\n4. **Be patient!!** วัฒนธรรมองค์กรไม่ได้เกิดขึ้นข้ามคืน\n\n### 7 ขั้นตอนสร้างวัฒนธรรมองค์กร\n[[fig:wheel]]\n\n1. **Leaders** — ผู้นำต้องทุ่มเทเต็มที่และลงมือมีส่วนร่วมจริง\n2. **Understand** — เข้าใจวัฒนธรรมองค์กรในปัจจุบันก่อน\n3. **Plan** — วางกลยุทธ์และแผนปฏิบัติที่ชัดเจนและทำได้จริง\n4. **Be patient** — อดทน การเปลี่ยนต้องใช้เวลา\n5. **Tracking** — ติดตามความก้าวหน้าและวัดผลลัพธ์\n6. **Applicant** — คัดเลือกคนที่เหมาะกับองค์กร\n7. **Employee** — ให้พนักงานมีส่วนร่วมในกระบวนการ\n\n> ข้อความปิดของสไลด์: **ทุกคนสำคัญต่อความสำเร็จของระบบบริหารคุณภาพ** — QMS จะเป็นแค่เอกสาร ถ้าคนในองค์กรไม่ได้ถือคุณภาพเป็นค่านิยมร่วม\n\n> ตัวอย่างในธนาคารเลือด: ถ้าวัฒนธรรมคือ \"รายงาน near-miss แล้วโดนตำหนิ\" คนจะไม่รายงาน ระบบเฝ้าระวังก็ไม่มีข้อมูลไปพัฒนา ผู้นำจึงต้องสร้างวัฒนธรรมที่ **รายงานได้โดยไม่กลัว** (เสริมนอกสไลด์)",
+    "pearls": [
+     "วัฒนธรรมองค์กร = ทัศนคติ ค่านิยม ความเชื่อร่วม ที่ทำให้มี shared vision",
+     "วัฒนธรรมเกิดขึ้นเสมอไม่ว่าตั้งใจหรือไม่ จึงควรออกแบบเอง",
+     "ขั้นแรกคือผู้นำต้องทุ่มเทและลงมือจริง",
+     "Be patient — วัฒนธรรมไม่เกิดข้ามคืน",
+     "ทุกคนสำคัญต่อความสำเร็จของ QMS"
+    ],
+    "mnem": [
+     {
+      "name": "ผู้นำ-เข้าใจ-แผน-อดทน-ติดตาม-เลือกคน-ร่วมมือ",
+      "what": "7 ขั้นตอนสร้างวัฒนธรรมองค์กร",
+      "lines": [
+       [
+        "1",
+        "**Leaders** ทุ่มเทและลงมือ"
+       ],
+       [
+        "2",
+        "**Understand** วัฒนธรรมปัจจุบัน"
+       ],
+       [
+        "3",
+        "**Plan** ชัดและทำได้จริง"
+       ],
+       [
+        "4",
+        "**Be patient**"
+       ],
+       [
+        "5",
+        "**Tracking** วัดผล"
+       ],
+       [
+        "6",
+        "**Applicant** เลือกคนที่ใช่"
+       ],
+       [
+        "7",
+        "**Employee** มีส่วนร่วม"
+       ]
+      ],
+      "note": "เริ่มจาก \"หัว\" (ผู้นำ) จบที่ \"ทุกคน\" (พนักงาน)"
+     }
+    ],
+    "figs": {
+     "wheel": {
+      "title": "7 ขั้นตอนสร้างวัฒนธรรมองค์กร",
+      "cap": "วงล้อเริ่มที่ **ผู้นำ** ด้านบน วนตามเข็มนาฬิกาไปจนถึง **พนักงานมีส่วนร่วม** ตรงกลางคือวัฒนธรรมคุณภาพที่ทุกขั้นช่วยกันสร้าง ขั้น **be patient** เน้นสีไว้เพราะเป็นจุดที่องค์กรมักล้มเลิกก่อนเห็นผล",
+      "svg": "<svg viewBox=\"0 0 420 296\" role=\"img\" aria-label=\"7 ขั้นตอนสร้างวัฒนธรรมองค์กร\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"210\" y1=\"154\" x2=\"210\" y2=\"42\" class=\"lru\"/><line x1=\"210\" y1=\"154\" x2=\"323.835\" y2=\"84.1691\" class=\"lru\"/><line x1=\"210\" y1=\"154\" x2=\"351.95\" y2=\"178.922\" class=\"lru\"/><line x1=\"210\" y1=\"154\" x2=\"273.173\" y2=\"254.909\" class=\"lru\"/><line x1=\"210\" y1=\"154\" x2=\"146.827\" y2=\"254.909\" class=\"lru\"/><line x1=\"210\" y1=\"154\" x2=\"68.0505\" y2=\"178.922\" class=\"lru\"/><line x1=\"210\" y1=\"154\" x2=\"96.1653\" y2=\"84.1691\" class=\"lru\"/><circle cx=\"210\" cy=\"154\" r=\"50\" class=\"ac\"/><text x=\"210\" y=\"150\" class=\"mid b tac\" style=\"font-size:13px\"><tspan x=\"210\" dy=\"0\">วัฒนธรรม</tspan><tspan x=\"210\" dy=\"1.25em\">คุณภาพ</tspan></text><rect x=\"154\" y=\"21\" width=\"112\" height=\"42\" rx=\"6\" class=\"ok\"/><text x=\"210\" y=\"39.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">1 Leaders</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">ผู้นำทุ่มเท ลงมือจริง</tspan></text><rect x=\"267.8\" y=\"63.2\" width=\"112\" height=\"42\" rx=\"6\" class=\"bx\"/><text x=\"323.8\" y=\"81.3\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"323.8\" dy=\"0\">2 Understand</tspan><tspan x=\"323.8\" dy=\"1.25em\" style=\"font-weight:400\">เข้าใจวัฒนธรรมเดิม</tspan></text><rect x=\"295.9\" y=\"157.9\" width=\"112\" height=\"42\" rx=\"6\" class=\"bx\"/><text x=\"351.9\" y=\"176\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"351.9\" dy=\"0\">3 Plan</tspan><tspan x=\"351.9\" dy=\"1.25em\" style=\"font-weight:400\">แผนชัด ทำได้จริง</tspan></text><rect x=\"217.2\" y=\"233.9\" width=\"112\" height=\"42\" rx=\"6\" class=\"ms\"/><text x=\"273.2\" y=\"252\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"273.2\" dy=\"0\">4 Be patient</tspan><tspan x=\"273.2\" dy=\"1.25em\" style=\"font-weight:400\">ไม่เกิดข้ามคืน</tspan></text><rect x=\"90.8\" y=\"233.9\" width=\"112\" height=\"42\" rx=\"6\" class=\"bx\"/><text x=\"146.8\" y=\"252\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"146.8\" dy=\"0\">5 Tracking</tspan><tspan x=\"146.8\" dy=\"1.25em\" style=\"font-weight:400\">ติดตาม วัดผล</tspan></text><rect x=\"12.1\" y=\"157.9\" width=\"112\" height=\"42\" rx=\"6\" class=\"bx\"/><text x=\"68.1\" y=\"176\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"68.1\" dy=\"0\">6 Applicant</tspan><tspan x=\"68.1\" dy=\"1.25em\" style=\"font-weight:400\">เลือกคนที่ใช่</tspan></text><rect x=\"40.2\" y=\"63.2\" width=\"112\" height=\"42\" rx=\"6\" class=\"ok\"/><text x=\"96.2\" y=\"81.3\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"96.2\" dy=\"0\">7 Employee</tspan><tspan x=\"96.2\" dy=\"1.25em\" style=\"font-weight:400\">พนักงานมีส่วนร่วม</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "M03-1",
+      "kind": "mcq",
+      "stem": "ข้อใดถูกต้องเกี่ยวกับการเกิดวัฒนธรรมองค์กร",
+      "choices": [
+       "เกิดเฉพาะในองค์กรที่ประกาศค่านิยมเป็นลายลักษณ์อักษร",
+       "วัฒนธรรมเกิดขึ้นเสมอไม่ว่าตั้งใจหรือไม่ จึงควรหล่อหลอมให้เป็นแบบที่ต้องการ",
+       "ผู้บริหารสั่งให้เกิดได้ภายในหนึ่งเดือน",
+       "เกิดขึ้นโดยอัตโนมัติเมื่อได้ใบรับรอง ISO",
+       "เกี่ยวข้องเฉพาะฝ่ายบริหาร ไม่เกี่ยวกับผู้ปฏิบัติงาน"
+      ],
+      "answer": 1,
+      "explain": "สไลด์: **whether intentionally or not, organizational culture inevitably forms. So why not shape it into the kind of culture we want to see?**\n- วัฒนธรรมเกิดได้แม้ไม่มีเอกสาร\n- สั่งให้เกิดเร็วไม่ได้ ต้อง be patient\n- ใบรับรองไม่สร้างวัฒนธรรม\n- วัฒนธรรมแทรกอยู่ในการปฏิบัติ **ทุกระดับ**",
+      "pearl": "วัฒนธรรมเกิดเองเสมอ → ออกแบบมันเสีย",
+      "topic": "Organizational culture",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.1"
+      ]
+     },
+     {
+      "id": "M03-2",
+      "kind": "mcq",
+      "stem": "ตาม 7 ขั้นตอนสร้างวัฒนธรรมองค์กรในบทเรียน ขั้นแรกคือข้อใด",
+      "choices": [
+       "จ้างที่ปรึกษามาเขียนคู่มือคุณภาพ",
+       "ลงโทษพนักงานที่ทำผิดพลาดให้เป็นตัวอย่าง",
+       "ผู้นำต้องทุ่มเทเต็มที่และลงมือมีส่วนร่วมจริง",
+       "ขอการรับรองมาตรฐานทันทีเพื่อกระตุ้นทีม",
+       "เปลี่ยนเครื่องมือเป็นรุ่นใหม่ทั้งหมด"
+      ],
+      "answer": 2,
+      "explain": "ขั้นที่ 1 คือ **Leaders — need to be fully dedicated and actively engaged** ถ้าผู้นำไม่ทำจริง คนอื่นจะไม่เชื่อ\n- คู่มือคุณภาพเป็นเครื่องมือ ไม่ใช่จุดเริ่มวัฒนธรรม\n- การลงโทษทำให้คนซ่อนปัญหา\n- การขอรับรองก่อนมีวัฒนธรรมเสี่ยงเป็น fake CQI\n- เครื่องมือใหม่ไม่เปลี่ยนค่านิยม",
+      "pearl": "วัฒนธรรมเริ่มที่ผู้นำ",
+      "topic": "7 steps of culture",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.2"
+      ]
+     },
+     {
+      "id": "M03-3",
+      "kind": "mcq",
+      "stem": "ผู้จัดการคุณภาพประกาศสร้างวัฒนธรรมรายงาน near-miss ผ่านไป 2 เดือนจำนวนรายงานยังน้อย จึงคิดจะยกเลิกโครงการ ข้อใดคือหลักที่ผู้จัดการลืม",
+      "choices": [
+       "Select the right people for the organization",
+       "Plan with clear and practical strategies",
+       "Be patient — การสร้างวัฒนธรรมองค์กรไม่ได้เกิดขึ้นข้ามคืน",
+       "Understand the current organizational culture",
+       "Track progress and measure results"
+      ],
+      "answer": 2,
+      "explain": "สไลด์ย้ำ **Be patient!! creating organizational culture doesn't happen overnight** การยกเลิกหลัง 2 เดือนคือการล้มเลิกก่อนเห็นผล\n- การคัดคน การวางแผน และการเข้าใจวัฒนธรรมเดิมเป็นขั้นอื่น ไม่ใช่ปัญหาในโจทย์\n- ผู้จัดการ **ได้ติดตามผลแล้ว** (รู้ว่ารายงานน้อย) สิ่งที่ขาดคือความอดทนและการปรับวิธีโดยไม่ทิ้งเป้าหมาย",
+      "pearl": "วัฒนธรรมต้องใช้เวลา อย่าเลิกเร็ว",
+      "topic": "7 steps of culture",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.2"
+      ]
+     },
+     {
+      "id": "M03-4",
+      "kind": "mcq",
+      "stem": "วัฒนธรรมองค์กรประกอบด้วยปัจจัยใดเป็นหลัก",
+      "choices": [
+       "งบประมาณ ครุภัณฑ์ และอาคารสถานที่",
+       "จำนวนรายการตรวจและ turnaround time",
+       "ทัศนคติ ค่านิยม และความเชื่อร่วม ที่หล่อหลอมเป้าหมายและทำให้มี shared vision",
+       "ผังองค์กรและตำแหน่งงานเท่านั้น",
+       "ผลการประเมิน EQA ย้อนหลัง 3 ปี"
+      ],
+      "answer": 2,
+      "explain": "สไลด์: framework นี้รวม **attitudes, values, and even beliefs** ที่หล่อหลอมเป้าหมายองค์กร **enabling everyone to have a shared vision**\n- งบ อาคาร และผังองค์กรเป็นทรัพยากรหรือโครงสร้าง ไม่ใช่วัฒนธรรม\n- TAT และผล EQA เป็นตัวชี้วัดผลงาน",
+      "pearl": "วัฒนธรรม = ทัศนคติ ค่านิยม ความเชื่อร่วม",
+      "topic": "Organizational culture",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.1"
+      ]
+     },
+     {
+      "id": "M03-5",
+      "kind": "mcq",
+      "stem": "การคัดเลือกบุคลากรใหม่ที่มีค่านิยมด้านคุณภาพสอดคล้องกับองค์กร ตรงกับขั้นใดของการสร้างวัฒนธรรม",
+      "choices": [
+       "Tracking — track progress and measure results",
+       "Applicant — select the right people for the organization",
+       "Employee — engage employees in the process",
+       "Plan — clear and practical strategies",
+       "Understand — the current organizational culture"
+      ],
+      "answer": 1,
+      "explain": "ขั้น **Applicant** คือ **select the right people for the organization** การรับคนที่ค่านิยมตรงช่วยให้วัฒนธรรมคงอยู่\n- tracking คือวัดผลความก้าวหน้า\n- employee คือให้คนที่อยู่แล้วมีส่วนร่วม\n- plan และ understand เป็นขั้นวางแผนและสำรวจ",
+      "pearl": "Applicant = เลือกคนที่ใช่ตั้งแต่ประตูเข้า",
+      "topic": "7 steps of culture",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "m-04",
+    "title": "Monitoring and assessment: การประเมินภายในและภายนอก",
+    "summary": "QMS ต้องระบุว่าหน่วยงานติดตามและประเมินกระบวนการอย่างไร การประเมินภายในเช่น blood utilization, peer review, transfusion audit และ checklist ส่วนการประเมินภายนอกโดย AABB, CAP, CMS, FDA, JCI ให้มุมมองอิสระและมักไม่แจ้งล่วงหน้า การขอรับรองเป็นความสมัครใจและต้องเตรียมตัว",
+    "minutes": 11,
+    "source": "สไลด์ Quality management ชุด Monitoring and assessment หน้า 7–13",
+    "nl": [
+     "4.3"
+    ],
+    "md": "### Assessment คืออะไร\nQMS ต้องอธิบายว่าหน่วยงาน **ติดตามและประเมินกระบวนการของตนอย่างไร** การประเมิน (assessment) คือ **การตรวจสอบอย่างเป็นระบบ** ว่ากิจกรรมที่ทำจริง\n\n1. **ตรงกับที่วางแผนไว้ (comply with planned activities)**\n2. **นำไปปฏิบัติได้ผล (implemented effectively)**\n3. **บรรลุวัตถุประสงค์ (achieve objectives)**\n\nรูปแบบที่ใช้ได้: quality assessment, peer review, self-assessment และ proficiency testing โดยการประเมินรวมถึง **การเทียบผลจริงกับผลที่คาดหวัง**\n\n[[fig:assessmap]]\n\n### ตัวอย่างการประเมินภายใน: ให้ทุกคนตรวจตัวอย่างเดียวกัน\n[[fig:staffrh]]\n\nในสไลด์ ให้เจ้าหน้าที่ 5 คนตรวจหมู่เลือดตัวอย่างเดียวกัน 4 คนรายงาน **A, Rh weak** แต่อีก 1 คนรายงาน **A, Rh negative** การประเมินแบบนี้จับ **ความต่างของสมรรถนะบุคลากร** ได้ก่อนเกิดผลเสียกับผู้ป่วยจริง แล้วนำไปสู่การทบทวนวิธีปฏิบัติและอบรมซ้ำ\n\n> (เสริมนอกสไลด์) weak D มักให้ปฏิกิริยาอ่อนหรือไม่ให้ปฏิกิริยากับ anti-D ใน immediate spin การยืนยันต้องทดสอบต่อถึง **indirect antiglobulin phase** ถ้าข้ามขั้นนี้อาจรายงานเป็น Rh negative\n\n### การประเมินภายในในงานบริการโลหิต\n1. **Blood utilization assessment** — การใช้เลือดเหมาะสมหรือไม่ เชื่อมกับ **Patient Blood Management (PBM)**\n2. **Peer review of transfusion practices** — ตามข้อกำหนดของ AABB, hospital accreditation ฯลฯ\n3. **Transfusion audits**\n4. **Review of policies and practices** → เพื่อให้มั่นใจว่าการให้เลือด **ปลอดภัยและเหมาะสม**\n\n#### Internal assessment checklist — audit ดูอะไรบ้าง\n1. Ordering practices — การสั่งเลือด\n2. Patient identification\n3. Sample collection and labelling\n4. Adverse events ทั้ง infectious และ non-infectious\n5. Near-miss events\n6. Usage and discard — การใช้และการทิ้งเลือด\n7. Appropriateness of use\n8. Blood administration policies\n9. Ability of services to meet patient need\n10. Compliance with peer-review recommendation\n11. Critical laboratory results ก่อนและหลังให้เลือด\n\n#### ทบทวนนโยบายและแนวปฏิบัติความปลอดภัยการให้เลือด\n| ทบทวนอะไร | รายละเอียด |\n|---|---|\n| ผลไม่พึงประสงค์ | transfusion reactions · transfusion-transmitted disease |\n| การแจ้งเตือน | แจ้งแพทย์ผู้ดูแลผู้ป่วยเมื่อมีการ **เรียกคืนผลิตภัณฑ์ (recalled products)** · แจ้งผู้บริจาคเมื่อผลตรวจผิดปกติ |\n| นโยบาย | informed consent · indication for transfusion · release of directed donor units · outpatient or home transfusion |\n| บริการพิเศษ | therapeutic apheresis · perioperative autologous donation · procurement and storage of hematopoietic progenitor cells |\n\n### การประเมินภายนอก (external assessment)\nการตรวจ (inspections) สำรวจ (surveys) ตรวจติดตาม (audits) และประเมิน โดย **องค์กรภายนอก** เช่น **AABB, CAP, CMS, FDA, JCI**\n\n1. ให้การทบทวนผลงานที่ **อิสระและเป็นกลาง (independent objective review)**\n2. ผู้ประเมินภายนอกมักมี **ประสบการณ์กว้าง** และรู้ **best practices**\n3. ปัจจุบันมักตรวจแบบ **ไม่แจ้งล่วงหน้าหรือแจ้งน้อยที่สุด (unannounced / minimal notification)** จึงต้องพร้อมทุกวัน\n\n### เตรียมตัวเข้าร่วมการประเมินภายนอก\n**การขอรับรองเป็นความสมัครใจ (accreditation is voluntary)**\n\n[[anim:prep]]\n\n1. **เตรียมข้อมูล (preparation phase)** — รวบรวมเอกสาร เช่น แบบคำขอรับรอง แบบข้อมูลจำเพาะ ผล internal audit คู่มือคุณภาพ คู่มือการให้บริการทางห้องปฏิบัติการ และ service profile\n2. **ยื่นต่อหน่วยงานที่ทำการประเมิน**\n3. **ทำ internal audit** ก่อนวันจริง\n4. **ซ้อม (drills)** ให้มั่นใจว่าบุคลากรตอบคำถามได้ และเตรียมบุคลากรระดับปฏิบัติการให้พร้อมถูกผู้ประเมินสังเกตการทำงาน",
+    "pearls": [
+     "Assessment = ตรวจอย่างเป็นระบบว่าทำจริงตรงแผน ได้ผล และถึงเป้า โดยเทียบผลจริงกับที่คาดหวัง",
+     "Internal: blood utilization (PBM), peer review, transfusion audit, review of policies",
+     "ให้หลายคนตรวจตัวอย่างเดียวกันช่วยจับความต่างของสมรรถนะบุคลากร",
+     "External (AABB, CAP, CMS, FDA, JCI) = อิสระ เป็นกลาง มี best practice และมักไม่แจ้งล่วงหน้า",
+     "Accreditation เป็น voluntary เตรียมด้วยเอกสาร internal audit และการซ้อม"
+    ],
+    "figs": {
+     "assessmap": {
+      "title": "แผนผังการประเมินภายในและภายนอก",
+      "cap": "การประเมินถามสามข้อ: **ทำตามแผนไหม ได้ผลไหม ถึงเป้าไหม** แบ่งเป็น **ภายใน** (blood utilization, peer review, audit, checklist) และ **ภายนอก** (AABB, CAP, CMS, FDA, JCI) ทั้งสองทางจบที่การเทียบผลจริงกับที่คาดหวังแล้วนำไปปรับปรุง",
+      "svg": "<svg viewBox=\"0 0 420 278\" role=\"img\" aria-label=\"แผนผังการประเมินภายในและภายนอก\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\" style=\"font-size:11px\"><tspan x=\"10\" dy=\"0\">QMS ต้องบอกว่าติดตามและประเมินกระบวนการอย่างไร</tspan></text><rect x=\"100\" y=\"22\" width=\"220\" height=\"40\" rx=\"6\" class=\"ac\"/><text x=\"210\" y=\"39.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">Assessment</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">จริงตามแผน? ได้ผล? ถึงเป้า?</tspan></text><line x1=\"150\" y1=\"62\" x2=\"108\" y2=\"80\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"270\" y1=\"62\" x2=\"312\" y2=\"80\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"10\" y=\"82\" width=\"195\" height=\"28\" rx=\"6\" class=\"ok\"/><text x=\"107.5\" y=\"100\" class=\"mid tok b\" style=\"font-size:11px\"><tspan x=\"107.5\" dy=\"0\">Internal assessment</tspan></text><rect x=\"215\" y=\"82\" width=\"195\" height=\"28\" rx=\"6\" class=\"wa\"/><text x=\"312.5\" y=\"100\" class=\"mid twa b\" style=\"font-size:11px\"><tspan x=\"312.5\" dy=\"0\">External assessment</tspan></text><rect x=\"10\" y=\"116\" width=\"195\" height=\"24\" rx=\"5\" class=\"sk\"/><text x=\"107.5\" y=\"132\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"107.5\" dy=\"0\">Blood utilization / PBM</tspan></text><rect x=\"215\" y=\"116\" width=\"195\" height=\"24\" rx=\"5\" class=\"sk\"/><text x=\"312.5\" y=\"132\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"312.5\" dy=\"0\">AABB  CAP  CMS  FDA  JCI</tspan></text><rect x=\"10\" y=\"144\" width=\"195\" height=\"24\" rx=\"5\" class=\"sk\"/><text x=\"107.5\" y=\"160\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"107.5\" dy=\"0\">Peer review การให้เลือด</tspan></text><rect x=\"215\" y=\"144\" width=\"195\" height=\"24\" rx=\"5\" class=\"sk\"/><text x=\"312.5\" y=\"160\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"312.5\" dy=\"0\">ทบทวนอิสระ เป็นกลาง</tspan></text><rect x=\"10\" y=\"172\" width=\"195\" height=\"24\" rx=\"5\" class=\"sk\"/><text x=\"107.5\" y=\"188\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"107.5\" dy=\"0\">Transfusion audit</tspan></text><rect x=\"215\" y=\"172\" width=\"195\" height=\"24\" rx=\"5\" class=\"sk\"/><text x=\"312.5\" y=\"188\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"312.5\" dy=\"0\">ประสบการณ์กว้าง best practice</tspan></text><rect x=\"10\" y=\"200\" width=\"195\" height=\"24\" rx=\"5\" class=\"sk\"/><text x=\"107.5\" y=\"216\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"107.5\" dy=\"0\">Checklist + ทบทวนนโยบาย</tspan></text><rect x=\"215\" y=\"200\" width=\"195\" height=\"24\" rx=\"5\" class=\"sk\"/><text x=\"312.5\" y=\"216\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"312.5\" dy=\"0\">มักไม่แจ้งล่วงหน้า</tspan></text><line x1=\"107\" y1=\"228\" x2=\"150\" y2=\"240\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"312\" y1=\"228\" x2=\"270\" y2=\"240\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"60\" y=\"242\" width=\"300\" height=\"28\" rx=\"6\" class=\"ms\"/><text x=\"210\" y=\"260\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">เทียบผลจริงกับที่คาดหวัง → ปรับปรุง (CQI)</tspan></text></svg>"
+     },
+     "staffrh": {
+      "title": "ตัวอย่าง internal assessment: 5 คน ตัวอย่างเดียวกัน",
+      "cap": "ตัวอย่างหมู่เลือดหลอดเดียวกันแจกให้เจ้าหน้าที่ 5 คน ผลที่ **ไม่ตรงกับคนอื่น 1 ราย** ไม่ได้แปลว่าเสียงข้างมากถูกเสมอ แต่เป็นสัญญาณให้ **ทบทวนวิธีปฏิบัติ** ของทุกคนและอบรมซ้ำ (ภาพจำลองจากตัวอย่างในสไลด์)",
+      "svg": "<svg viewBox=\"0 0 420 172\" role=\"img\" aria-label=\"ตัวอย่างการประเมินภายใน เจ้าหน้าที่ 5 คนตรวจหมู่เลือดตัวอย่างเดียวกัน\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"140\" y=\"8\" width=\"140\" height=\"30\" rx=\"6\" class=\"ac\"/><text x=\"210\" y=\"27\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">ตัวอย่างเดียวกัน 1 หลอด</tspan></text><line x1=\"210\" y1=\"38\" x2=\"47\" y2=\"64\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><rect x=\"10\" y=\"66\" width=\"74\" height=\"46\" rx=\"6\" class=\"bad\"/><text x=\"47\" y=\"84\" class=\"mid b\" style=\"font-size:11px\"><tspan x=\"47\" dy=\"0\">Staff A</tspan></text><text x=\"47\" y=\"102\" class=\"mid tbad b\" style=\"font-size:10.5px\"><tspan x=\"47\" dy=\"0\">A, Rh neg</tspan></text><line x1=\"210\" y1=\"38\" x2=\"129\" y2=\"64\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><rect x=\"92\" y=\"66\" width=\"74\" height=\"46\" rx=\"6\" class=\"ok\"/><text x=\"129\" y=\"84\" class=\"mid b\" style=\"font-size:11px\"><tspan x=\"129\" dy=\"0\">Staff B</tspan></text><text x=\"129\" y=\"102\" class=\"mid tok b\" style=\"font-size:10.5px\"><tspan x=\"129\" dy=\"0\">A, Rh weak</tspan></text><line x1=\"210\" y1=\"38\" x2=\"211\" y2=\"64\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><rect x=\"174\" y=\"66\" width=\"74\" height=\"46\" rx=\"6\" class=\"ok\"/><text x=\"211\" y=\"84\" class=\"mid b\" style=\"font-size:11px\"><tspan x=\"211\" dy=\"0\">Staff C</tspan></text><text x=\"211\" y=\"102\" class=\"mid tok b\" style=\"font-size:10.5px\"><tspan x=\"211\" dy=\"0\">A, Rh weak</tspan></text><line x1=\"210\" y1=\"38\" x2=\"293\" y2=\"64\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><rect x=\"256\" y=\"66\" width=\"74\" height=\"46\" rx=\"6\" class=\"ok\"/><text x=\"293\" y=\"84\" class=\"mid b\" style=\"font-size:11px\"><tspan x=\"293\" dy=\"0\">Staff D</tspan></text><text x=\"293\" y=\"102\" class=\"mid tok b\" style=\"font-size:10.5px\"><tspan x=\"293\" dy=\"0\">A, Rh weak</tspan></text><line x1=\"210\" y1=\"38\" x2=\"375\" y2=\"64\" class=\"lmu\" marker-end=\"url(#ah-mu)\"/><rect x=\"338\" y=\"66\" width=\"74\" height=\"46\" rx=\"6\" class=\"ok\"/><text x=\"375\" y=\"84\" class=\"mid b\" style=\"font-size:11px\"><tspan x=\"375\" dy=\"0\">Staff E</tspan></text><text x=\"375\" y=\"102\" class=\"mid tok b\" style=\"font-size:10.5px\"><tspan x=\"375\" dy=\"0\">A, Rh weak</tspan></text><rect x=\"10\" y=\"124\" width=\"400\" height=\"40\" rx=\"6\" class=\"ms\"/><text x=\"210\" y=\"141.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">ผลไม่ตรงกัน 1 ใน 5 คน → ทบทวนวิธีปฏิบัติของคนนั้น</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">เช่น ทดสอบถึง antiglobulin phase หรือไม่ แล้วอบรมซ้ำ</tspan></text></svg>"
+     }
+    },
+    "anims": {
+     "prep": {
+      "title": "เตรียมตัวเข้าร่วมการประเมินภายนอก",
+      "svg": "<svg viewBox=\"0 0 420 214\" role=\"img\" aria-label=\"4 ขั้นเตรียมตัวเข้าร่วมการประเมินภายนอก\" xmlns=\"http://www.w3.org/2000/svg\"><g data-s=\"1\"><rect x=\"10\" y=\"10\" width=\"400\" height=\"40\" rx=\"6\" class=\"ok\"/><text x=\"210\" y=\"27.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">1 เตรียมข้อมูลและเอกสาร</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">แบบคำขอ ข้อมูลจำเพาะ คู่มือคุณภาพ คู่มือบริการ service profile</tspan></text><line x1=\"210\" y1=\"50\" x2=\"210\" y2=\"61\" class=\"ln\" marker-end=\"url(#ah)\"/></g><g data-s=\"2\"><rect x=\"10\" y=\"62\" width=\"400\" height=\"40\" rx=\"6\" class=\"wa\"/><text x=\"210\" y=\"79.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">2 ยื่นต่อหน่วยงานที่ทำการประเมิน</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">การขอรับรองเป็นความสมัครใจ (voluntary)</tspan></text><line x1=\"210\" y1=\"102\" x2=\"210\" y2=\"113\" class=\"ln\" marker-end=\"url(#ah)\"/></g><g data-s=\"3\"><rect x=\"10\" y=\"114\" width=\"400\" height=\"40\" rx=\"6\" class=\"ac\"/><text x=\"210\" y=\"131.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">3 Internal audit ก่อนวันจริง</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">หาข้อบกพร่องและแก้ไขเองก่อน</tspan></text><line x1=\"210\" y1=\"154\" x2=\"210\" y2=\"165\" class=\"ln\" marker-end=\"url(#ah)\"/></g><g data-s=\"4\"><rect x=\"10\" y=\"166\" width=\"400\" height=\"40\" rx=\"6\" class=\"ms\"/><text x=\"210\" y=\"183.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">4 ซ้อม (drills)</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">บุคลากรตอบคำถามได้ พร้อมให้ผู้ประเมินสังเกตงาน</tspan></text></g></svg>",
+      "steps": [
+       {
+        "t": "เตรียมข้อมูล",
+        "cap": "รวบรวม **แบบคำขอรับรอง แบบข้อมูลจำเพาะ คู่มือคุณภาพ คู่มือการให้บริการ service profile** และผล internal audit"
+       },
+       {
+        "t": "ยื่นคำขอ",
+        "cap": "ส่งต่อหน่วยงานที่ทำการประเมิน — การขอรับรองเป็น **ความสมัครใจ**"
+       },
+       {
+        "t": "Internal audit",
+        "cap": "ตรวจตัวเองก่อนวันจริง หาข้อบกพร่องและแก้ไขให้เรียบร้อย"
+       },
+       {
+        "t": "ซ้อม (drills)",
+        "cap": "ซ้อมให้ **บุคลากรตอบคำถามได้** และเตรียมบุคลากรระดับปฏิบัติให้พร้อมถูก **สังเกตการทำงาน** โดยผู้ประเมิน"
+       }
+      ]
+     }
+    },
+    "items": [
+     {
+      "id": "M04-1",
+      "kind": "mcq",
+      "stem": "ในบริบทของ QMS ข้อใดคือความหมายของ assessment",
+      "choices": [
+       "การนับจำนวนตัวอย่างที่ตรวจในแต่ละเดือน",
+       "การทำ IQC ประจำวันเพียงอย่างเดียว",
+       "การตรวจสอบอย่างเป็นระบบว่ากิจกรรมที่ทำจริงตรงตามแผน นำไปปฏิบัติได้ผล และบรรลุวัตถุประสงค์",
+       "การสอบความรู้บุคลากรใหม่ก่อนเริ่มงาน",
+       "การซ่อมบำรุงเครื่องมือตามรอบ"
+      ],
+      "answer": 2,
+      "explain": "สไลด์: assessments คือ **systemic examinations to determine whether actual activities comply with planned activities, are implemented effectively and achieve objectives** และรวมการ **เทียบผลจริงกับผลที่คาดหวัง**\n- การนับงานเป็นสถิติ ไม่ใช่การประเมิน\n- IQC เป็น QC ของการวิเคราะห์\n- การสอบความรู้และการบำรุงรักษาเป็นกิจกรรมเฉพาะเรื่อง",
+      "pearl": "Assessment = ทำจริงตรงแผน ได้ผล ถึงเป้า",
+      "topic": "Monitoring and assessment",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M04-2",
+      "kind": "mcq",
+      "stem": "ธนาคารเลือดให้เจ้าหน้าที่ 5 คนตรวจหมู่เลือดตัวอย่างเดียวกัน 4 คนรายงาน A, Rh weak แต่ 1 คนรายงาน A, Rh negative ข้อใดเป็นการดำเนินการต่อที่เหมาะสมที่สุด",
+      "choices": [
+       "ถือตามเสียงข้างมาก บันทึกผลแล้วปิดเรื่อง",
+       "ส่งตัวอย่างไปห้องปฏิบัติการอื่นตรวจแทนทุกครั้ง",
+       "ยกเลิกการตรวจ Rh ในห้องปฏิบัติการนี้",
+       "ทบทวนวิธีปฏิบัติของผู้ที่รายงานต่าง เช่น ได้ทดสอบถึง antiglobulin phase หรือไม่ แล้วอบรมซ้ำ",
+       "ให้ทุกคนรายงานผลแบบเดียวกับหัวหน้างาน"
+      ],
+      "answer": 3,
+      "explain": "นี่คือ **internal assessment** แบบเทียบผลจริงกับที่คาดหวัง เป้าหมายคือหาสาเหตุของความต่างแล้วแก้ที่วิธีปฏิบัติและ competency (เสริมนอกสไลด์: weak D ต้องทดสอบถึง IAT phase)\n- เสียงข้างมากไม่ใช่การแก้ปัญหา คนที่ต่างอาจทำผิดซ้ำกับผู้ป่วยจริง\n- ส่งต่อทุกครั้งไม่ได้แก้สมรรถนะของแล็บ\n- ยกเลิกการตรวจไม่สมเหตุสมผล\n- การให้ตามหัวหน้าไม่ได้ยืนยันว่าวิธีถูก",
+      "pearl": "ผลต่าง = สัญญาณทบทวนวิธีและ competency",
+      "topic": "Internal assessment example",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M04-3",
+      "kind": "mcq",
+      "stem": "ข้อใดเป็นลักษณะสำคัญของการประเมินภายนอก (external assessment)",
+      "choices": [
+       "ทำโดยหัวหน้างานภายในหน่วยงานเอง",
+       "ต้องแจ้งล่วงหน้าอย่างน้อย 1 ปีเสมอ",
+       "ดูเฉพาะผลการตรวจ ไม่ดูเอกสารและการปฏิบัติงาน",
+       "ให้การทบทวนที่อิสระและเป็นกลาง ผู้ประเมินรู้ best practices และปัจจุบันมักไม่แจ้งล่วงหน้า",
+       "เป็นภาคบังคับสำหรับห้องปฏิบัติการทุกแห่งตามกฎหมาย"
+      ],
+      "answer": 3,
+      "explain": "สไลด์: external assessment ให้ **independent objective review** ผู้ประเมินมี **broad-based experience, knowledge of best practices** และ **increasingly performed unannounced / with minimal notification**\n- ทำโดยคนในหน่วยงานคือ internal\n- แนวโน้มคือแจ้งน้อยหรือไม่แจ้ง\n- ผู้ประเมินดูทั้งเอกสารและการปฏิบัติ\n- สไลด์ระบุว่า **accreditation is voluntary**",
+      "pearl": "ภายนอก = อิสระ + best practice + อาจไม่แจ้ง",
+      "topic": "External assessment",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M04-4",
+      "kind": "mcq",
+      "stem": "รายการใดอยู่ใน internal assessment checklist ของงานบริการโลหิตตามบทเรียน",
+      "choices": [
+       "Near-miss events และ usage and discard ของเลือด",
+       "ราคาน้ำยาของแต่ละบริษัทผู้ขาย",
+       "จำนวนผู้บริจาคที่มาในวันหยุดสุดสัปดาห์",
+       "ความพึงพอใจของบริษัทผู้ขายน้ำยา",
+       "จำนวนวันลาพักร้อนของบุคลากร"
+      ],
+      "answer": 0,
+      "explain": "checklist ในสไลด์ได้แก่ ordering practices, patient identification, sample collection and labelling, adverse events, **near-miss events**, **usage and discard**, appropriateness of use, blood administration policies, ability to meet patient need, compliance with peer review และ critical results ก่อนและหลังให้เลือด\nตัวเลือกอื่นเป็นข้อมูลบริหารทั่วไปที่ไม่ได้อยู่ใน checklist นี้",
+      "pearl": "Audit ดูทั้งเหตุการณ์จริงและเกือบพลาด",
+      "topic": "Internal assessment checklist",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M04-5",
+      "kind": "mcq",
+      "stem": "Blood utilization assessment ในการประเมินภายในของงานบริการโลหิตเชื่อมโยงกับแนวคิดใด",
+      "choices": [
+       "Good Manufacturing Practice (GMP)",
+       "Patient Blood Management (PBM)",
+       "Quality management maturity (QMM)",
+       "Interlaboratory comparison (ILC)",
+       "Universal precautions"
+      ],
+      "answer": 1,
+      "explain": "สไลด์เขียน **Blood utilization: Patient Blood Management (PBM)** คือการประเมินว่าใช้เลือดเหมาะสม จำเป็น และปลอดภัย\n- GMP เป็นหลักการผลิต\n- QMM คือระดับ maturity\n- ILC เป็นการเทียบผลระหว่างแล็บ\n- universal precautions เป็นเรื่องความปลอดภัยบุคลากร",
+      "pearl": "ประเมินการใช้เลือด = PBM",
+      "topic": "Blood utilization assessment",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M04-6",
+      "kind": "mcq",
+      "stem": "ข้อใดเป็นการเตรียมตัวก่อนรับการประเมินภายนอกที่ถูกต้องตามบทเรียน",
+      "choices": [
+       "เก็บเอกสารที่มีข้อบกพร่องออกจากระบบก่อนวันตรวจ",
+       "ให้เฉพาะหัวหน้างานพบผู้ประเมิน",
+       "หยุดให้บริการในวันที่ผู้ประเมินมาตรวจ",
+       "ทำ internal audit และซ้อมให้บุคลากรตอบคำถามได้และพร้อมถูกสังเกตการทำงาน",
+       "เขียน SOP ใหม่ทั้งหมดในสัปดาห์ก่อนตรวจ"
+      ],
+      "answer": 3,
+      "explain": "สไลด์: performs **internal audits**, **conduct drills to ensure that staff can answer questions** และ **prepare non-management staff for observation of their performance by assessors**\n- การซ่อนเอกสารคือ fake CQI\n- ผู้ประเมินสังเกตบุคลากรทุกระดับ\n- ต้องเห็นงานจริง จึงไม่ควรหยุดบริการ\n- เขียน SOP ใหม่กะทันหันทำให้คนปฏิบัติไม่ตรง",
+      "pearl": "ก่อนตรวจ: audit ตัวเอง + ซ้อม",
+      "topic": "Preparation for external assessment",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "m-05",
+    "title": "มาตรฐานห้องปฏิบัติการทางการแพทย์ กระทรวงสาธารณสุข: 8 ข้อที่ต้องผ่าน",
+    "summary": "มาตรฐานห้องปฏิบัติการทางการแพทย์ของกระทรวงสาธารณสุขสอดคล้องกับ ISO 15189 มี 75 ข้อ แบ่งเป็นข้อกำหนดทั่วไป 67 ข้อ และข้อกำหนดสำคัญ 8 ข้อที่ต้องผ่าน ได้แก่ competency, workspace, calibration, IQC, EQA, safety management, safety training และ continual improvement",
+    "minutes": 10,
+    "source": "สไลด์ Quality management หน้า 14–20",
+    "nl": [
+     "4.1",
+     "4.3"
+    ],
+    "md": "### โครงสร้างมาตรฐาน\n1. ข้อกำหนด **สอดคล้องกับ ISO 15189**\n2. มีทั้งหมด **75 ข้อ (checklist items)**\n3. แบ่งเป็น **ข้อกำหนดทั่วไป 67 ข้อ** และ **ข้อกำหนดสำคัญ 8 ข้อ (essential requirements — the must)**\n\n[[fig:must8]]\n\n### 8 ข้อที่ต้องผ่าน\n| ลำดับ | ข้อในมาตรฐาน | เรื่อง | สาระ |\n|---|---|---|---|\n| 1 | ข้อ 15 | Staff competency | ประเมินความสามารถบุคลากร **ทุกระดับ** ในการปฏิบัติหน้าที่ |\n| 2 | ข้อ 17 | Workspace | พื้นที่เหมาะสม สะดวก ปลอดภัย แบ่ง **3 ส่วน** · คำนึงถึงการป้องกันการปนเปื้อน |\n| 3 | ข้อ 36 | Instruments | มี **แผนและผลการสอบเทียบ (calibration)** เครื่องมือหลักที่มีผลต่อคุณภาพ |\n| 4 | ข้อ 56 | IQC | มีระบบ IQC และบันทึก **ทุกรายการตรวจ** · กำหนดช่วงยอมรับ · จำนวนและความถี่เหมาะสม · ทบทวนและแก้ไข |\n| 5 | ข้อ 57 | EQA | เข้าร่วม EQA **ทุกรายการตรวจ** · ไม่มีผู้จัด → ILC · ทำ ILC ไม่ได้ → ประเมินสมรรถนะการตรวจเอง |\n| 6 | ข้อ 59 | Safety management | แผนป้องกันอัคคีภัย · ป้ายเตือน · spill kit · eyewash · อ่างล้างมือ · ชุดปฐมพยาบาล |\n| 7 | ข้อ 60 | Safety practice | ยึดหลัก **universal precautions** และอบรมบุคลากรด้านความปลอดภัย |\n| 8 | ข้อ 69 | Continual improvement | พัฒนาประสิทธิภาพ QMS และบริการอย่างต่อเนื่อง |\n\n#### ข้อ 17 พื้นที่ 3 ส่วน\n1. พื้นที่เก็บตัวอย่างที่ส่งมา\n2. พื้นที่เตรียมตัวอย่างและทดสอบ\n3. พื้นที่บริหาร จัดการเอกสาร และที่พักบุคลากร\n\nการออกแบบต้องคำนึงถึง **การป้องกันการปนเปื้อน ความสะดวกในการใช้งาน คุณภาพ และความปลอดภัย**\n\n#### ข้อ 56 IQC\n1. มีระบบ IQC พร้อมบันทึก ติดตามผลการวิเคราะห์ **ทุกรายการที่เปิดให้บริการ** รวมถึงกำหนด **ช่วงที่ยอมรับได้ (acceptable ranges)**\n2. กำหนด **จำนวนและความถี่** ของการควบคุมให้เหมาะกับแต่ละการทดสอบ\n3. ทบทวนผล QC และข้อมูลที่เกี่ยวข้อง เพื่อ **แก้ไข (corrective action)** และให้ผลน่าเชื่อถือ\n4. ถ้า **IQC ไม่ผ่าน → หาสาเหตุ → แก้ไขให้เรียบร้อย → จึงตรวจซ้ำ**\n\n#### ข้อ 57 EQA เมื่อไม่มีผู้จัด\n[[fig:eqachain]]\n\n#### ข้อ 59 safety management ต้องมี\n1. แผนและระบบป้องกันอัคคีภัย\n2. ป้ายเตือนพื้นต่างระดับ (uneven surfaces)\n3. ระเบียบความปลอดภัยในห้องปฏิบัติการ เพื่อป้องกันบุคลากรติดเชื้อ\n4. **Spill kit** สำหรับสารเคมี เลือด สารคัดหลั่ง หรือเชื้อก่อโรคอันตรายที่หก\n5. **ที่ล้างตาฉุกเฉิน (emergency eyewash)** พร้อมใช้\n6. **อ่างล้างมือ** ในพื้นที่ที่เสี่ยงสัมผัสเลือดหรือสารคัดหลั่ง\n7. ชุดปฐมพยาบาล (first aid kits)\n\n#### ข้อ 69 continual improvement ใช้ข้อมูลจาก\n1. ผลการทบทวน QMS\n2. Corrective actions\n3. การป้องกันความเสี่ยง (risk prevention)\n4. กระบวนการก่อน ระหว่าง และหลังการทดสอบ\n\nแล้วนำมา **จัดทำแผนพัฒนา (improvement plans)**",
+    "pearls": [
+     "มาตรฐาน กสธ. สอดคล้อง ISO 15189: 75 ข้อ = ทั่วไป 67 + สำคัญ 8 (the must)",
+     "ข้อ 17 workspace แบ่ง 3 พื้นที่: เก็บตัวอย่าง, เตรียมและทดสอบ, บริหาร/เอกสาร/ที่พัก",
+     "ข้อ 56 IQC ทุกรายการตรวจ ถ้าไม่ผ่านต้องหาสาเหตุและแก้ก่อนตรวจซ้ำ",
+     "ข้อ 57 EQA ทุกรายการ → ไม่มีผู้จัดใช้ ILC → ทำไม่ได้จึงประเมินสมรรถนะเอง",
+     "ข้อ 59 safety management: ไฟ ป้าย spill kit eyewash อ่างล้างมือ ปฐมพยาบาล"
+    ],
+    "mnem": [
+     {
+      "name": "15-17-36-56-57-59-60-69",
+      "what": "เลขข้อของ 8 ข้อที่ต้องผ่าน",
+      "lines": [
+       [
+        "15",
+        "**Competency** — คน"
+       ],
+       [
+        "17",
+        "**Workspace** — ที่"
+       ],
+       [
+        "36",
+        "**Calibration** — เครื่อง"
+       ],
+       [
+        "56",
+        "**IQC** — QC ใน"
+       ],
+       [
+        "57",
+        "**EQA** — QC นอก"
+       ],
+       [
+        "59",
+        "**Safety management**"
+       ],
+       [
+        "60",
+        "**Universal precautions** + อบรม"
+       ],
+       [
+        "69",
+        "**Continual improvement**"
+       ]
+      ],
+      "note": "จำเป็นคู่: 15–17 คนกับที่, 36 เครื่อง, 56–57 QC ในกับนอก, 59–60 ปลอดภัย, 69 พัฒนา"
+     }
+    ],
+    "figs": {
+     "must8": {
+      "title": "8 ข้อที่ต้องผ่าน (essential requirements)",
+      "cap": "การ์ด 8 ใบเรียงตามเลขข้อ สีบอกกลุ่ม: **คน** (ข้อ 15) **สถานที่และเครื่องมือ** (17, 36) **การควบคุมคุณภาพ** (56, 57) **ความปลอดภัย** (59, 60) และ **การพัฒนาต่อเนื่อง** (69) ข้อกำหนดที่เหลือ 67 ข้อเป็นข้อทั่วไป",
+      "svg": "<svg viewBox=\"0 0 420 218\" role=\"img\" aria-label=\"ข้อกำหนดสำคัญ 8 ข้อของมาตรฐานห้องปฏิบัติการทางการแพทย์ กระทรวงสาธารณสุข\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\" style=\"font-size:11px\"><tspan x=\"10\" dy=\"0\">8 ข้อที่ต้องผ่าน (the must) — เรียงตามเลขข้อในมาตรฐาน</tspan></text><rect x=\"10\" y=\"26\" width=\"96\" height=\"76\" rx=\"8\" class=\"ok\"/><text x=\"58\" y=\"46\" class=\"mid xs mu b\" style=\"font-size:10.5px\"><tspan x=\"58\" dy=\"0\">ข้อ 15</tspan></text><text x=\"58\" y=\"68\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"58\" dy=\"0\">Competency</tspan></text><text x=\"58\" y=\"88\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"58\" dy=\"0\">ทุกระดับ</tspan></text><rect x=\"112\" y=\"26\" width=\"96\" height=\"76\" rx=\"8\" class=\"wa\"/><text x=\"160\" y=\"46\" class=\"mid xs mu b\" style=\"font-size:10.5px\"><tspan x=\"160\" dy=\"0\">ข้อ 17</tspan></text><text x=\"160\" y=\"68\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"160\" dy=\"0\">Workspace</tspan></text><text x=\"160\" y=\"88\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"160\" dy=\"0\">แบ่ง 3 พื้นที่</tspan></text><rect x=\"214\" y=\"26\" width=\"96\" height=\"76\" rx=\"8\" class=\"wa\"/><text x=\"262\" y=\"46\" class=\"mid xs mu b\" style=\"font-size:10.5px\"><tspan x=\"262\" dy=\"0\">ข้อ 36</tspan></text><text x=\"262\" y=\"68\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"262\" dy=\"0\">Calibration</tspan></text><text x=\"262\" y=\"88\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"262\" dy=\"0\">แผน + ผล</tspan></text><rect x=\"316\" y=\"26\" width=\"96\" height=\"76\" rx=\"8\" class=\"ac\"/><text x=\"364\" y=\"46\" class=\"mid xs mu b\" style=\"font-size:10.5px\"><tspan x=\"364\" dy=\"0\">ข้อ 56</tspan></text><text x=\"364\" y=\"68\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"364\" dy=\"0\">IQC</tspan></text><text x=\"364\" y=\"88\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"364\" dy=\"0\">ทุกรายการตรวจ</tspan></text><rect x=\"10\" y=\"110\" width=\"96\" height=\"76\" rx=\"8\" class=\"ac\"/><text x=\"58\" y=\"130\" class=\"mid xs mu b\" style=\"font-size:10.5px\"><tspan x=\"58\" dy=\"0\">ข้อ 57</tspan></text><text x=\"58\" y=\"152\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"58\" dy=\"0\">EQA</tspan></text><text x=\"58\" y=\"172\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"58\" dy=\"0\">ไม่มี → ILC</tspan></text><rect x=\"112\" y=\"110\" width=\"96\" height=\"76\" rx=\"8\" class=\"bad\"/><text x=\"160\" y=\"130\" class=\"mid xs mu b\" style=\"font-size:10.5px\"><tspan x=\"160\" dy=\"0\">ข้อ 59</tspan></text><text x=\"160\" y=\"152\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"160\" dy=\"0\">Safety mgmt</tspan></text><text x=\"160\" y=\"172\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"160\" dy=\"0\">ไฟ spill eyewash</tspan></text><rect x=\"214\" y=\"110\" width=\"96\" height=\"76\" rx=\"8\" class=\"bad\"/><text x=\"262\" y=\"130\" class=\"mid xs mu b\" style=\"font-size:10.5px\"><tspan x=\"262\" dy=\"0\">ข้อ 60</tspan></text><text x=\"262\" y=\"152\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"262\" dy=\"0\">Precautions</tspan></text><text x=\"262\" y=\"172\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"262\" dy=\"0\">universal + อบรม</tspan></text><rect x=\"316\" y=\"110\" width=\"96\" height=\"76\" rx=\"8\" class=\"ms\"/><text x=\"364\" y=\"130\" class=\"mid xs mu b\" style=\"font-size:10.5px\"><tspan x=\"364\" dy=\"0\">ข้อ 69</tspan></text><text x=\"364\" y=\"152\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"364\" dy=\"0\">Improvement</tspan></text><text x=\"364\" y=\"172\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"364\" dy=\"0\">พัฒนาต่อเนื่อง</tspan></text><text x=\"210\" y=\"210\" class=\"mid xs mu b\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">75 ข้อ = ข้อกำหนดทั่วไป 67 + ข้อกำหนดสำคัญ 8 · สอดคล้อง ISO 15189</tspan></text></svg>"
+     },
+     "eqachain": {
+      "title": "ข้อ 57: ทางเลือกเมื่อไม่มี EQA",
+      "cap": "ต้องเข้าร่วม **EQA ทุกรายการตรวจ** ก่อน ถ้าไม่มีหน่วยงานจัด EQA ให้ทำ **interlaboratory comparison** ถ้ายังทำไม่ได้อีก จึง **ประเมินสมรรถนะการตรวจของห้องปฏิบัติการเอง**",
+      "svg": "<svg viewBox=\"0 0 420 96\" role=\"img\" aria-label=\"ลำดับทางเลือกเมื่อไม่มี EQA ตามข้อ 57\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"24\" width=\"116\" height=\"44\" rx=\"6\" class=\"ok\"/><text x=\"68\" y=\"43.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"68\" dy=\"0\">EQA</tspan><tspan x=\"68\" dy=\"1.25em\" style=\"font-weight:400\">ทุกรายการตรวจ</tspan></text><line x1=\"128\" y1=\"46\" x2=\"150\" y2=\"46\" class=\"lms\" marker-end=\"url(#ah-ms)\"/><text x=\"139\" y=\"16\" class=\"mid xs tms b\" style=\"font-size:10.5px\"><tspan x=\"139\" dy=\"0\">ไม่มีผู้จัด</tspan></text><rect x=\"152\" y=\"24\" width=\"116\" height=\"44\" rx=\"6\" class=\"wa\"/><text x=\"210\" y=\"43.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">ILC</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">เทียบระหว่างแล็บ</tspan></text><line x1=\"270\" y1=\"46\" x2=\"292\" y2=\"46\" class=\"lms\" marker-end=\"url(#ah-ms)\"/><text x=\"281\" y=\"16\" class=\"mid xs tms b\" style=\"font-size:10.5px\"><tspan x=\"281\" dy=\"0\">ทำไม่ได้</tspan></text><rect x=\"294\" y=\"24\" width=\"116\" height=\"44\" rx=\"6\" class=\"ms\"/><text x=\"352\" y=\"43.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"352\" dy=\"0\">ประเมินสมรรถนะ</tspan><tspan x=\"352\" dy=\"1.25em\" style=\"font-weight:400\">การตรวจของตนเอง</tspan></text><text x=\"210\" y=\"88\" class=\"mid xs mu\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">ข้อ 57: เลือกทางแรกก่อนเสมอ ถอยไปทางถัดไปเมื่อทำไม่ได้จริง</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "M05-1",
+      "kind": "mcq",
+      "stem": "มาตรฐานห้องปฏิบัติการทางการแพทย์ของกระทรวงสาธารณสุขมีโครงสร้างอย่างไร",
+      "choices": [
+       "12 quality system essentials",
+       "75 ข้อ แบ่งเป็นข้อกำหนดทั่วไป 67 ข้อ และข้อกำหนดสำคัญ 8 ข้อ",
+       "75 ข้อ ทุกข้อเป็นข้อกำหนดสำคัญ",
+       "67 ข้อ แบ่งเป็นข้อกำหนดทั่วไป 59 ข้อ และข้อกำหนดสำคัญ 8 ข้อ",
+       "15 ข้อ ตามโครงสร้างของ ISO 15190"
+      ],
+      "answer": 1,
+      "explain": "สไลด์: **aligned with ISO 15189, compose of 75 checklist items: 67 general requirements + 8 essential requirements (the must)**\n- 12 QSE เป็นกรอบของ WHO/CLSI ไม่ใช่โครงสร้างมาตรฐานนี้\n- ไม่ใช่ทุกข้อเป็นข้อสำคัญ\n- 67 คือจำนวนข้อทั่วไป ไม่ใช่จำนวนรวม\n- ISO 15190 เป็นมาตรฐานด้านความปลอดภัย",
+      "pearl": "75 = 67 ทั่วไป + 8 the must",
+      "topic": "MOPH lab standard",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.1"
+      ]
+     },
+     {
+      "id": "M05-2",
+      "kind": "mcq",
+      "stem": "ห้องปฏิบัติการเปิดรายการตรวจใหม่ที่ยังไม่มีหน่วยงานใดจัด EQA ในประเทศ ตามข้อ 57 ควรทำอย่างไร",
+      "choices": [
+       "ทำ interlaboratory comparison และถ้าทำไม่ได้ จึงประเมินสมรรถนะการตรวจของตนเอง",
+       "ได้รับยกเว้นข้อ 57 โดยไม่ต้องทำอะไรเพิ่ม",
+       "เพิ่มความถี่ IQC แทนโดยไม่ต้องเทียบกับภายนอก",
+       "งดให้บริการรายการนั้นจนกว่าจะมีผู้จัด EQA",
+       "ส่งผลการตรวจให้แพทย์ผู้สั่งตัดสินความถูกต้องเอง"
+      ],
+      "answer": 0,
+      "explain": "ข้อ 57: **must participate in EQA for all tests** ถ้า **external assessment institutes are unavailable → inter-laboratory comparisons** ถ้า **ILC not possible → assess laboratory's testing performance**\n- ไม่มีการยกเว้น\n- IQC ดูความแม่นยำภายใน ไม่แทนการเทียบภายนอก\n- การงดบริการไม่ใช่สิ่งที่มาตรฐานกำหนด\n- ความถูกต้องเป็นหน้าที่ของห้องปฏิบัติการ ไม่ใช่แพทย์",
+      "pearl": "EQA → ILC → ประเมินเอง",
+      "topic": "Essential requirement — EQA",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M05-3",
+      "kind": "mcq",
+      "stem": "ผล IQC ของการตรวจหมู่เลือดในรอบเช้าไม่ผ่านเกณฑ์ ตามข้อ 56 ควรทำอย่างไร",
+      "choices": [
+       "หาสาเหตุและแก้ไขให้เรียบร้อยก่อน แล้วจึงตรวจตัวอย่างซ้ำ",
+       "รายงานผลผู้ป่วยไปก่อนแล้วค่อยแก้ QC ภายหลัง",
+       "รัน QC ซ้ำไปเรื่อย ๆ จนกว่าจะผ่าน",
+       "ขยายช่วงที่ยอมรับได้ให้กว้างขึ้น",
+       "เปลี่ยนไปใช้ QC lot ใหม่ทันทีโดยไม่หาสาเหตุ"
+      ],
+      "answer": 0,
+      "explain": "ข้อ 56: **if IQC results do not pass, check causes → resolved before re-testing** และต้องทบทวนผล QC เพื่อ corrective action\n- รายงานผลรอบที่ QC ไม่ผ่านเสี่ยงผลผิดถึงผู้ป่วย\n- รันซ้ำจนผ่านเป็นการซ่อนปัญหา\n- ขยายช่วงยอมรับทำให้ QC จับความผิดพลาดไม่ได้\n- เปลี่ยน lot โดยไม่หาสาเหตุอาจไม่ได้แก้ที่ต้นเหตุ",
+      "pearl": "QC ไม่ผ่าน: หาเหตุ → แก้ → ค่อยตรวจซ้ำ",
+      "topic": "Essential requirement — IQC",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M05-4",
+      "kind": "mcq",
+      "stem": "ข้อ 17 กำหนดให้แบ่งพื้นที่ห้องปฏิบัติการเป็น 3 ส่วน ข้อใดถูกต้อง",
+      "choices": [
+       "พื้นที่ pre-analytic, analytic และ post-analytic",
+       "ห้องเย็น ห้องอุณหภูมิห้อง และห้องปลอดเชื้อ",
+       "พื้นที่รับบริจาค แยกส่วนประกอบ และจ่ายเลือด",
+       "พื้นที่เก็บตัวอย่างที่ส่งมา พื้นที่เตรียมและทดสอบตัวอย่าง และพื้นที่บริหาร เอกสาร และที่พักบุคลากร",
+       "พื้นที่ BSL-1, BSL-2 และ BSL-3"
+      ],
+      "answer": 3,
+      "explain": "ข้อ 17: แบ่งเป็น **storage area for submitted samples, sample preparation and testing, administrative or document management area and staff lounge** โดยออกแบบให้ป้องกันการปนเปื้อน สะดวก มีคุณภาพ และปลอดภัย\n- pre/analytic/post เป็นขั้นตอนงาน ไม่ใช่การแบ่งพื้นที่\n- ห้องเย็นหรือ BSL เป็นการแบ่งตามลักษณะงานเฉพาะ\n- รับบริจาค แยกส่วน จ่ายเลือด เป็นงานของศูนย์บริการโลหิต",
+      "pearl": "เก็บ – ตรวจ – บริหาร/พัก",
+      "topic": "Essential requirement — workspace",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.1"
+      ]
+     },
+     {
+      "id": "M05-5",
+      "kind": "mcq",
+      "stem": "สิ่งใดอยู่ในข้อ 59 safety management ของมาตรฐานกระทรวงสาธารณสุข",
+      "choices": [
+       "Spill kit, emergency eyewash, อ่างล้างมือในพื้นที่เสี่ยง และชุดปฐมพยาบาล",
+       "แผนและผลการสอบเทียบเครื่องมือหลัก",
+       "การประเมิน competency บุคลากรทุกระดับ",
+       "การเข้าร่วม EQA ทุกรายการตรวจ",
+       "แผนพัฒนาจากผลการทบทวน QMS"
+      ],
+      "answer": 0,
+      "explain": "ข้อ 59 ประกอบด้วย fire prevention, signage for uneven surfaces, lab safety protocols, **spill kits, emergency eyewash, handwashing sinks, first aid kits**\n- calibration คือข้อ 36\n- competency คือข้อ 15\n- EQA คือข้อ 57\n- แผนพัฒนาคือข้อ 69",
+      "pearl": "ข้อ 59 = อุปกรณ์และระบบความปลอดภัย",
+      "topic": "Essential requirement — safety",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "m-06",
+    "title": "Proficiency testing และการหาสาเหตุรากด้วย fishbone",
+    "summary": "PT เป็นเงื่อนไขของการรับรอง ใช้ยืนยันว่าระบบการตรวจทำงานได้ตามที่คาด อย่างน้อยปีละ 2 ครั้ง ต้องตรวจเหมือนตัวอย่างผู้ป่วยและห้ามคุยผลกับแล็บอื่น ผลไม่ผ่านต้องสืบสวนและแก้ไข โดยใช้ cause-and-effect diagram 5 กลุ่มหาสาเหตุราก",
+    "minutes": 11,
+    "source": "สไลด์ Quality management หน้า 21–24",
+    "nl": [
+     "4.3"
+    ],
+    "md": "### Proficiency testing (PT) คืออะไร\n1. เป็น **เงื่อนไขของการรับรอง (a condition for certification)**\n2. **จุดประสงค์**: ตรวจว่าวิธีการ วัสดุ เครื่องมือ ฯลฯ ของระบบการตรวจ **ทำงานได้ตามที่คาดไว้**\n3. **ทำไมต้องทำ**: ห้องปฏิบัติการต้องมีอีกวิธีหนึ่งในการ **ยืนยันความถูกต้องของการตรวจ อย่างน้อยปีละ 2 ครั้ง** และต้องใช้ **โปรแกรม PT ที่ได้รับการรับรอง (approved PT programs)**\n\n### Do และ Don't\n| ✓ Do | ✗ Don't |\n|---|---|\n| ตรวจด้วย **กระบวนการงานประจำ (routine work processes)** | **คุยหรือเทียบผล** กับห้องปฏิบัติการอื่น |\n| จัดการและตรวจ PT sample **เหมือนตัวอย่างผู้ป่วยหรือผู้บริจาค** | **ส่ง PT sample ไปให้สมาชิกอื่นตรวจ** ระหว่างช่วงสำรวจ (active survey period) |\n\n> PT วัด \"ระบบจริง\" ของเรา ถ้าทำพิเศษกว่างานประจำ เช่น ให้คนเก่งที่สุดตรวจ หรือตรวจซ้ำหลายรอบ ผลที่ได้จะไม่สะท้อนสิ่งที่ผู้ป่วยได้รับทุกวัน\n\n### หลังได้รายงานผล\n[[anim:ptflow]]\n\nรายงานสรุปผล (summary evaluation report) จากผู้จัดต้อง **ทบทวนและบันทึก (reviewed and documented)**\n\n1. **ผลไม่ผ่าน (unacceptable)** → สืบสวน (investigation) → **corrective action** → ปรับปรุงหรือแก้ไขกระบวนการ ทั้งด้านบุคลากรและระบบคุณภาพ\n2. **ผลผ่าน (acceptable)** → ยังต้องใช้เพื่อ **พัฒนาระบบคุณภาพอย่างต่อเนื่อง**\n\n### หาสาเหตุรากของปัญหา (root cause)\nไล่จาก **ปัญหา → ถามว่าทำไม (why?) → เหตุผล (reason) → สาเหตุราก (root cause)** แล้วใช้ **cause-and-effect diagram (fishbone)** แยกปัจจัย 5 กลุ่ม\n\n[[fig:fishbone]]\n\n| กลุ่ม | ตัวอย่างสาเหตุที่ทำให้ test run ล้มเหลว |\n|---|---|\n| **Personnel** | อบรมไม่พอ · ทำหลายงานพร้อมกัน (multi-tasking) · อัตรากำลังไม่พอ · เร่งรีบเกินไป |\n| **Procedure** | SOP ไม่ชัด · ไม่ได้กำหนดเกณฑ์ความเหมาะสมของตัวอย่าง · วิธีไม่เหมาะกับการใช้งานหรือไม่ได้ validate |\n| **Reagents, supplies** | ผิด lot · ปนเปื้อน · หมดอายุ |\n| **Equipment** | ไม่ได้สอบเทียบ · ใช้ calibrator ผิด · เครื่องเสีย · ไม่ได้บำรุงรักษา |\n| **Environment** | ห้องร้อนเกินไป · ระบายอากาศไม่ดี · สิ่งแวดล้อมปนเปื้อน · ไม่มีตารางทำความสะอาดหรือทำไม่พอ |\n\n> (เสริมนอกสไลด์) เทคนิค **5 Whys** — ถาม \"ทำไม\" ซ้ำหลายรอบจนถึงสาเหตุที่ถ้าแก้แล้วปัญหาไม่กลับมา อย่าหยุดที่ \"คนทำผิด\" เพราะมักมีสาเหตุเชิงระบบอยู่ข้างหลัง",
+    "pearls": [
+     "PT เป็นเงื่อนไขของการรับรอง ทำอย่างน้อยปีละ 2 ครั้ง ด้วยโปรแกรมที่ได้รับการรับรอง",
+     "Do: ตรวจแบบงานประจำ เหมือนตัวอย่างผู้ป่วยหรือผู้บริจาค",
+     "Don't: คุยผลหรือส่ง PT sample ให้สมาชิกอื่นระหว่าง active survey period",
+     "Unacceptable → investigation → corrective action ส่วน acceptable → continuous improvement",
+     "Fishbone 5 กลุ่ม: personnel, procedure, reagents/supplies, equipment, environment"
+    ],
+    "mnem": [
+     {
+      "name": "PPREE",
+      "what": "5 ก้างของ fishbone สำหรับ failed test run",
+      "lines": [
+       [
+        "P",
+        "**P**ersonnel — คน"
+       ],
+       [
+        "P",
+        "**P**rocedure — วิธี"
+       ],
+       [
+        "R",
+        "**R**eagents, supplies — น้ำยา"
+       ],
+       [
+        "E",
+        "**E**quipment — เครื่อง"
+       ],
+       [
+        "E",
+        "**E**nvironment — ที่"
+       ]
+      ],
+      "note": "คน-วิธี-น้ำยา-เครื่อง-ที่ ไล่ครบ 5 ก้างก่อนสรุปว่าใครผิด"
+     }
+    ],
+    "figs": {
+     "fishbone": {
+      "title": "Cause-and-effect diagram ของ failed test run",
+      "cap": "หัวปลาคือปัญหา **failed test run** ก้าง 5 ก้างคือกลุ่มสาเหตุ บนคือ **personnel, procedure, reagents** ล่างคือ **equipment, environment** ใต้ชื่อแต่ละกลุ่มคือตัวอย่างจากสไลด์ ไล่ทีละก้างเพื่อหา root cause แทนการเดา",
+      "svg": "<svg viewBox=\"0 0 420 240\" role=\"img\" aria-label=\"Cause-and-effect diagram 5 กลุ่มของ failed test run\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"14\" y1=\"124\" x2=\"334\" y2=\"124\" class=\"ln w3\"/><rect x=\"336\" y=\"102\" width=\"76\" height=\"44\" rx=\"10\" class=\"bad\"/><text x=\"374\" y=\"120\" class=\"mid b tbad\" style=\"font-size:12px\"><tspan x=\"374\" dy=\"0\">Failed</tspan><tspan x=\"374\" dy=\"1.25em\">test run</tspan></text><line x1=\"108\" y1=\"38\" x2=\"124\" y2=\"122\" class=\"ln w2\"/><rect x=\"10\" y=\"10\" width=\"100\" height=\"24\" rx=\"6\" class=\"ac\"/><text x=\"60\" y=\"26\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"60\" dy=\"0\">Personnel</tspan></text><text x=\"58\" y=\"56\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"58\" dy=\"0\">อบรมไม่พอ</tspan></text><text x=\"58\" y=\"73\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"58\" dy=\"0\">คนไม่พอ เร่งรีบ</tspan></text><text x=\"58\" y=\"90\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"58\" dy=\"0\">multi-tasking</tspan></text><line x1=\"214\" y1=\"38\" x2=\"230\" y2=\"122\" class=\"ln w2\"/><rect x=\"116\" y=\"10\" width=\"100\" height=\"24\" rx=\"6\" class=\"ac\"/><text x=\"166\" y=\"26\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"166\" dy=\"0\">Procedure</tspan></text><text x=\"164\" y=\"56\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"164\" dy=\"0\">SOP ไม่ชัด</tspan></text><text x=\"164\" y=\"73\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"164\" dy=\"0\">เกณฑ์ตัวอย่างไม่ชัด</tspan></text><text x=\"164\" y=\"90\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"164\" dy=\"0\">ไม่ได้ validate</tspan></text><line x1=\"320\" y1=\"38\" x2=\"336\" y2=\"122\" class=\"ln w2\"/><rect x=\"222\" y=\"10\" width=\"100\" height=\"24\" rx=\"6\" class=\"ac\"/><text x=\"272\" y=\"26\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"272\" dy=\"0\">Reagents</tspan></text><text x=\"270\" y=\"56\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"270\" dy=\"0\">ผิด lot</tspan></text><text x=\"270\" y=\"73\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"270\" dy=\"0\">ปนเปื้อน</tspan></text><text x=\"270\" y=\"90\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"270\" dy=\"0\">หมดอายุ</tspan></text><line x1=\"160\" y1=\"206\" x2=\"176\" y2=\"126\" class=\"ln w2\"/><rect x=\"62\" y=\"208\" width=\"100\" height=\"24\" rx=\"6\" class=\"ac\"/><text x=\"112\" y=\"224\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"112\" dy=\"0\">Equipment</tspan></text><text x=\"110\" y=\"150\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"110\" dy=\"0\">ไม่ได้ calibrate</tspan></text><text x=\"110\" y=\"167\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"110\" dy=\"0\">ใช้ calibrator ผิด</tspan></text><text x=\"110\" y=\"184\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"110\" dy=\"0\">เครื่องเสีย ไม่ MA</tspan></text><line x1=\"272\" y1=\"206\" x2=\"288\" y2=\"126\" class=\"ln w2\"/><rect x=\"174\" y=\"208\" width=\"100\" height=\"24\" rx=\"6\" class=\"ac\"/><text x=\"224\" y=\"224\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"224\" dy=\"0\">Environment</tspan></text><text x=\"222\" y=\"150\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"222\" dy=\"0\">ห้องร้อนเกิน</tspan></text><text x=\"222\" y=\"167\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"222\" dy=\"0\">ระบายอากาศไม่ดี</tspan></text><text x=\"222\" y=\"184\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"222\" dy=\"0\">ทำความสะอาดไม่พอ</tspan></text></svg>"
+     }
+    },
+    "anims": {
+     "ptflow": {
+      "title": "PT ตั้งแต่รับตัวอย่างจนถึงการแก้ไข",
+      "svg": "<svg viewBox=\"0 0 420 224\" role=\"img\" aria-label=\"ขั้นตอน proficiency testing ตั้งแต่รับตัวอย่างจนถึงแก้ไขเมื่อผลไม่ผ่าน\" xmlns=\"http://www.w3.org/2000/svg\"><g data-s=\"1\"><rect x=\"10\" y=\"24\" width=\"120\" height=\"44\" rx=\"6\" class=\"sk\"/><text x=\"70\" y=\"43.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"70\" dy=\"0\">รับ PT sample</tspan><tspan x=\"70\" dy=\"1.25em\" style=\"font-weight:400\">จากโปรแกรมที่รับรอง</tspan></text></g><g data-s=\"2\"><line x1=\"132\" y1=\"46\" x2=\"148\" y2=\"46\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"150\" y=\"24\" width=\"120\" height=\"44\" rx=\"6\" class=\"wa\"/><text x=\"210\" y=\"43.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">ตรวจแบบงานประจำ</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">เหมือนตัวอย่างผู้ป่วย</tspan></text></g><g data-s=\"3\"><line x1=\"272\" y1=\"46\" x2=\"288\" y2=\"46\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"290\" y=\"24\" width=\"120\" height=\"44\" rx=\"6\" class=\"ac\"/><text x=\"350\" y=\"43.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"350\" dy=\"0\">Summary report</tspan><tspan x=\"350\" dy=\"1.25em\" style=\"font-weight:400\">ทบทวน + บันทึก</tspan></text></g><g data-s=\"4\"><line x1=\"350\" y1=\"68\" x2=\"350\" y2=\"98\" class=\"lok\" marker-end=\"url(#ah-ok)\"/><rect x=\"290\" y=\"100\" width=\"120\" height=\"44\" rx=\"6\" class=\"ok\"/><text x=\"350\" y=\"119.1\" class=\"mid tok b\" style=\"font-size:11px\"><tspan x=\"350\" dy=\"0\">Acceptable</tspan><tspan x=\"350\" dy=\"1.25em\" style=\"font-weight:400\">พัฒนาต่อเนื่อง</tspan></text><line x1=\"320\" y1=\"68\" x2=\"240\" y2=\"98\" class=\"lbad\" marker-end=\"url(#ah-bad)\"/><rect x=\"150\" y=\"100\" width=\"120\" height=\"44\" rx=\"6\" class=\"bad\"/><text x=\"210\" y=\"119.1\" class=\"mid tbad b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">Unacceptable</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">สืบสวนหาสาเหตุ</tspan></text></g><g data-s=\"5\"><line x1=\"210\" y1=\"144\" x2=\"210\" y2=\"170\" class=\"lbad\" marker-end=\"url(#ah-bad)\"/><rect x=\"150\" y=\"172\" width=\"120\" height=\"44\" rx=\"6\" class=\"ms\"/><text x=\"210\" y=\"191.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">Corrective action</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">แก้ที่ root cause</tspan></text><line x1=\"148\" y1=\"194\" x2=\"132\" y2=\"194\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"10\" y=\"172\" width=\"120\" height=\"44\" rx=\"6\" class=\"wa\"/><text x=\"70\" y=\"191.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"70\" dy=\"0\">Improvement</tspan><tspan x=\"70\" dy=\"1.25em\" style=\"font-weight:400\">บุคลากร + ระบบ</tspan></text><path d=\"M70 172 V84 H196 V70\" class=\"lmu da\" marker-end=\"url(#ah-mu)\"/><text x=\"78\" y=\"100\" class=\"xs mu\" style=\"font-size:10.5px\"><tspan x=\"78\" dy=\"0\">รอบหน้า</tspan></text></g></svg>",
+      "steps": [
+       {
+        "t": "รับ PT sample",
+        "cap": "รับตัวอย่างจาก **โปรแกรม PT ที่ได้รับการรับรอง** อย่างน้อยปีละ 2 ครั้ง"
+       },
+       {
+        "t": "ตรวจแบบงานประจำ",
+        "cap": "ตรวจด้วย **routine work process** เหมือนตัวอย่างผู้ป่วยหรือผู้บริจาค ห้ามคุยผลหรือส่งต่อให้แล็บอื่น"
+       },
+       {
+        "t": "ทบทวนรายงาน",
+        "cap": "รายงานสรุปผลจากผู้จัดต้อง **ทบทวนและบันทึก** ทุกครั้ง"
+       },
+       {
+        "t": "แยกทาง",
+        "cap": "ผล **ผ่าน** → ใช้พัฒนาต่อเนื่อง ผล **ไม่ผ่าน** → เริ่ม **investigation** หาสาเหตุ"
+       },
+       {
+        "t": "แก้และปรับปรุง",
+        "cap": "ทำ **corrective action** ที่ root cause แล้ว **ปรับปรุงกระบวนการ** ทั้งบุคลากรและระบบคุณภาพ ให้รอบหน้าดีขึ้น"
+       }
+      ]
+     }
+    },
+    "items": [
+     {
+      "id": "M06-1",
+      "kind": "mcq",
+      "stem": "ตามบทเรียน ห้องปฏิบัติการต้องยืนยันความถูกต้องของการตรวจด้วย proficiency testing อย่างไร",
+      "choices": [
+       "อย่างน้อยปีละ 2 ครั้ง ด้วยโปรแกรม PT ที่ได้รับการรับรอง",
+       "ปีละ 1 ครั้งก่อนวันตรวจประเมิน",
+       "ทุกวันพร้อมกับ IQC",
+       "เฉพาะเมื่อ IQC ไม่ผ่าน",
+       "ทุก 3 ปีตามรอบการต่ออายุการรับรอง"
+      ],
+      "answer": 0,
+      "explain": "สไลด์: **laboratories must have another means to verify the accuracy of test procedure, at least twice annually** และ **approved PT programs are required**\n- ปีละครั้งหรือทุก 3 ปีน้อยเกินไป\n- PT ไม่ใช่ IQC ที่ทำประจำวัน\n- PT ต้องทำตามรอบ ไม่ใช่ทำเมื่อมีปัญหา",
+      "pearl": "PT ≥ 2 ครั้ง/ปี โปรแกรมที่รับรอง",
+      "topic": "Proficiency testing",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M06-2",
+      "kind": "mcq",
+      "stem": "ระหว่างทำ PT รอบ antibody identification เจ้าหน้าที่เสนอให้โทรถามเพื่อนที่โรงพยาบาลอื่นซึ่งอยู่ในโปรแกรมเดียวกันว่าได้ผลอะไร ก่อนส่งผล ข้อใดถูก",
+      "choices": [
+       "ไม่ควรทำ เพราะห้ามคุยผลหรือส่ง PT sample ให้สมาชิกอื่นระหว่าง active survey period",
+       "ควรทำ เพื่อให้ผลที่ส่งถูกต้องที่สุด",
+       "ทำได้ถ้าเป็นโรงพยาบาลในเครือเดียวกัน",
+       "ทำได้ถ้าบันทึกการปรึกษาไว้ในแบบฟอร์ม",
+       "ทำได้ถ้าเจ้าหน้าที่ไม่มั่นใจผลของตนเอง"
+      ],
+      "answer": 0,
+      "explain": "สไลด์ระบุ **Don't: discuss the results or send PT samples to other members during active survey period** เพราะ PT ต้องสะท้อนสมรรถนะจริงของห้องปฏิบัติการเรา\n- ผลที่ \"ถูก\" จากการลอกไม่ได้บอกว่าระบบเราทำงานได้\n- ในเครือเดียวกันหรือมีบันทึกก็ยังเป็นการคุยผล\n- ความไม่มั่นใจคือสิ่งที่ PT ต้องการจับ เพื่อนำไปพัฒนา",
+      "pearl": "PT = สอบเดี่ยว ห้ามลอก",
+      "topic": "PT do and don't",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M06-3",
+      "kind": "mcq",
+      "stem": "ข้อใดเป็นวิธีจัดการ PT sample ที่ถูกต้อง",
+      "choices": [
+       "ให้หัวหน้างานที่ชำนาญที่สุดตรวจเสมอ",
+       "ตรวจซ้ำ 3 ครั้งแล้วรายงานผลที่ตรงกันมากที่สุด",
+       "ใช้น้ำยา lot ใหม่ล่าสุดเฉพาะกับ PT",
+       "ตรวจด้วยวิธีอ้างอิงที่ไม่ได้ใช้ในงานประจำ",
+       "ตรวจด้วยกระบวนการงานประจำ เหมือนตัวอย่างผู้ป่วยหรือผู้บริจาค"
+      ],
+      "answer": 4,
+      "explain": "สไลด์: **must be performed using routine work processes** และ **PT samples should be handled and tested as patient or donor specimens**\nตัวเลือกอื่นทั้งหมดเป็นการ \"ทำพิเศษ\" ซึ่งทำให้ผล PT ดีกว่าความจริง และไม่ได้วัดระบบที่ผู้ป่วยได้รับทุกวัน",
+      "pearl": "PT ต้องเหมือนงานจริง",
+      "topic": "PT do and don't",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M06-4",
+      "kind": "mcq",
+      "stem": "รายงานสรุปผล PT แจ้งว่าผลการตรวจหมู่เลือด ABO ของห้องปฏิบัติการไม่ผ่าน (unacceptable) สิ่งที่ต้องทำต่อคือข้อใด",
+      "choices": [
+       "ไม่ต้องทำอะไร ถ้ารอบถัดไปผ่าน",
+       "ขอให้ผู้จัดเปลี่ยนค่าเป้าหมาย",
+       "สืบสวนหาสาเหตุ ทำ corrective action และปรับปรุงกระบวนการทั้งด้านบุคลากรและระบบคุณภาพ",
+       "ลาออกจากโปรแกรม PT แล้วสมัครโปรแกรมใหม่",
+       "ตักเตือนผู้ตรวจรายนั้นแล้วปิดเรื่อง"
+      ],
+      "answer": 2,
+      "explain": "สไลด์: summary report ต้อง **reviewed and documented** ถ้า **unacceptable → investigation → corrective action → process improvement/correction (personnel, quality system)**\n- รอรอบหน้าคือปล่อยให้ผู้ป่วยเสี่ยงต่อ\n- ค่าเป้าหมายเป็นของผู้จัด\n- เปลี่ยนโปรแกรมไม่ได้แก้ปัญหา\n- การตักเตือนอย่างเดียวไม่ได้หา root cause เชิงระบบ",
+      "pearl": "PT ไม่ผ่าน: สืบสวน → CAPA → ปรับกระบวนการ",
+      "topic": "PT evaluation report",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M06-5",
+      "kind": "mcq",
+      "stem": "การสืบสวน failed test run พบว่าใช้ calibrator ผิดตัว ตาม cause-and-effect diagram ในบทเรียน สาเหตุนี้จัดอยู่กลุ่มใด",
+      "choices": [
+       "Personnel",
+       "Procedure",
+       "Reagents, supplies",
+       "Equipment",
+       "Environment"
+      ],
+      "answer": 3,
+      "explain": "ในสไลด์ root cause analysis ของ failed test run จัด **wrong calibrator used** ไว้ในกลุ่ม **Equipment** ร่วมกับ out of calibration, mechanical failure และ maintenance not done\n- personnel คือเรื่องอบรม อัตรากำลัง ความรีบ\n- procedure คือ SOP และ validation\n- reagents คือ lot ผิด ปนเปื้อน หมดอายุ\n- environment คืออุณหภูมิ การระบายอากาศ ความสะอาด",
+      "pearl": "calibrator ผิด → ก้าง equipment",
+      "topic": "Root cause analysis",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M06-6",
+      "kind": "mcq",
+      "stem": "ผล PT รอบนี้ผ่านทุกรายการ (acceptable) ข้อใดเป็นการปฏิบัติต่อรายงานที่ถูกต้อง",
+      "choices": [
+       "ทิ้งรายงานได้เลยเพราะผ่านแล้ว",
+       "เก็บไว้เฉพาะใบประกาศนียบัตร",
+       "ไม่ต้องทบทวนเพราะไม่มีปัญหา",
+       "ทบทวน บันทึก และใช้ข้อมูลเพื่อพัฒนาระบบคุณภาพอย่างต่อเนื่อง",
+       "หยุดเข้าร่วมโปรแกรมในปีถัดไป"
+      ],
+      "answer": 3,
+      "explain": "สไลด์: summary evaluation report ต้อง **reviewed and documented** ทั้งสองกรณี ผลผ่านใช้เพื่อ **continuous quality system improvement** เช่น ดูแนวโน้มว่าค่าเข้าใกล้ขอบเขตหรือไม่\nตัวเลือกอื่นเป็นการละทิ้งข้อมูลที่ใช้พัฒนาได้ และการหยุดเข้าร่วมขัดกับข้อกำหนดปีละ 2 ครั้ง",
+      "pearl": "ผ่านแล้วก็ยังต้องทบทวน",
+      "topic": "PT evaluation report",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "m-07",
+    "title": "Interlaboratory comparison และหน่วยงานรับรองมาตรฐาน (รวม CAP)",
+    "summary": "เมื่อไม่มี EQA อย่างเป็นทางการ ใช้ ILC เช่นแลก IQC material หรือแบ่ง split sample ระหว่างห้องปฏิบัติการ ต่างจาก PT ที่จัดโดยบุคคลที่สามอิสระและประเมินผู้เข้าร่วมแต่ละราย หน่วยงานรับรองมีทั้งต่างประเทศ (AABB, CAP, JCI, ISO) และในประเทศ (HA, LA, กรมวิทยาศาสตร์การแพทย์)",
+    "minutes": 10,
+    "source": "สไลด์ Quality management หน้า 25–28",
+    "nl": [
+     "4.4",
+     "4.3"
+    ],
+    "md": "### Interlaboratory comparison (ILC)\n**นิยาม:** การจัด ดำเนินการ และประเมินผลการวัดของสิ่งตัวอย่างเดียวกันหรือคล้ายกัน **โดยห้องปฏิบัติการตั้งแต่ 2 แห่งขึ้นไป**\n\nเมื่อไม่มี **EQA อย่างเป็นทางการ** มาตรฐานอนุญาตให้ใช้ ILC แทน เช่น\n\n1. **แลกเปลี่ยน IQC material ชุดเดียวกัน**\n2. **แบ่งตัวอย่างผู้ป่วย (split patient samples)** ส่งตรวจหลายแห่ง\n\nเพื่อให้ผลตรงกันข้ามเครื่องและข้ามสถานที่\n\n[[fig:ilcpt]]\n\n| ประเด็น | PT | ILC |\n|---|---|---|\n| จัดโดยบุคคลที่สามอิสระ (independent third party) | **ใช่** | **ไม่จำเป็น** อาจมีห้องปฏิบัติการอ้างอิง (reference lab) ร่วมด้วย |\n| ความหมายของผล | **ประเมินสมรรถนะของผู้เข้าร่วมแต่ละราย (determine participant performance)** | **เปรียบเทียบสมรรถนะกันในกลุ่มสมาชิก (compare performance amongst the group)** |\n\n> (เสริมนอกสไลด์) ตามนิยามของ ISO/IEC 17043 PT คือการประเมินสมรรถนะผู้เข้าร่วมเทียบเกณฑ์ที่กำหนดไว้ **โดยอาศัย interlaboratory comparison** — PT จึงเป็น ILC แบบหนึ่งที่มีผู้จัดอิสระเป็นผู้ประเมิน\n\n#### EQA ในงานธนาคารเลือดครอบคลุม\n1. Blood grouping (ABO, Rh)\n2. Antibody screening and identification\n3. Crossmatching\n4. Infectious marker screening\n5. Blood component preparation\n\n### หน่วยงานกำกับและรับรองมาตรฐาน\nช่วย **กำกับ ติดตาม และพัฒนาแนวปฏิบัติการให้เลือด** เพื่อส่งเสริมมาตรฐานคุณภาพสูงในทุกด้านของการดูแลผู้ป่วย ผลิตภัณฑ์ และบริการที่เกี่ยวข้อง\n\n[[fig:bodies]]\n\n| ประเทศ/ระดับ | หน่วยงาน |\n|---|---|\n| สหราชอาณาจักร | CPA (Clinical Pathology Accreditation) · UKAS (UK Accreditation Service) |\n| ออสเตรเลีย | RCPA (The Royal College of Pathologists of Australasia) |\n| สหรัฐอเมริกา | AABB · CAP (College of American Pathologists) · JCI (Joint Commission International) |\n| สากล | ISO 9001 quality management · ISO 15189 medical laboratory |\n| ไทย | ราชวิทยาลัยพยาธิแพทย์แห่งประเทศไทย · สถาบันรับรองคุณภาพสถานพยาบาล (สรพ.) → **HA** · สภาเทคนิคการแพทย์ → **LA** · กรมวิทยาศาสตร์การแพทย์ สำนักมาตรฐานห้องปฏิบัติการ (สมป.) → ISO 15189 (medical lab) · ISO 15190 (lab safety) · ISO 17025 (ห้องปฏิบัติการด้านอาหาร/ยา) · ภาคเอกชน: ISO 9001 |\n\n### CAP accreditation\nคำขวัญของ CAP: \"Every patient deserves the Gold Standard of treatment\"\n\n#### Checklist 3 ชุดที่ใช้\n1. All common checklist\n2. Transfusion medicine checklist\n3. Team leader assessment of director and quality checklist\n\n#### ขั้นตอนเข้าร่วม\n1. ดาวน์โหลด checklist จากเว็บไซต์ CAP — และควรเข้าร่วม **CAP external quality assessment scheme** ให้ได้ผลตามที่กำหนด\n2. สมัครขอรับการตรวจ (apply for inspection)\n3. ประกาศผล (result announced)\n\n#### ผู้ตรวจ (inspector) ทำอะไร\n**Read → Observe → Ask → Discover** อ่านเอกสาร สังเกตการปฏิบัติจริง ถามบุคลากร แล้วค้นพบช่องว่างระหว่างสิ่งที่เขียนกับสิ่งที่ทำ\n\n#### หัวข้อใน Transfusion Medicine Checklist\n1. Summary of changes\n2. Introduction\n3. Quality management and quality control\n4. Procedures and tests\n5. Transfusion procedures\n6. Apheresis\n7. Therapeutic phlebotomies\n8. Component preparation, storage and modification\n9. Hematopoietic progenitor cells\n10. Storage and issue of tissues\n11. Blood/component donor selection and collection\n12. Personnel\n13. Physical facilities",
+    "pearls": [
+     "ILC = การวัดสิ่งตัวอย่างเดียวกันหรือคล้ายกันโดย ≥ 2 ห้องปฏิบัติการ ใช้เมื่อไม่มี EQA",
+     "ILC ทำได้โดยแลก IQC material ชุดเดียวกัน หรือ split patient samples",
+     "PT จัดโดยบุคคลที่สามอิสระ ประเมินผู้เข้าร่วมแต่ละราย ส่วน ILC เทียบกันในกลุ่ม",
+     "ไทย: สรพ. → HA, สภาเทคนิคการแพทย์ → LA, กรมวิทยาศาสตร์การแพทย์ สมป. → ISO 15189/15190/17025",
+     "CAP inspector: Read → Observe → Ask → Discover"
+    ],
+    "mnem": [
+     {
+      "name": "ROAD",
+      "what": "วิธีทำงานของผู้ตรวจ CAP",
+      "lines": [
+       [
+        "R",
+        "**R**ead — อ่านเอกสาร"
+       ],
+       [
+        "O",
+        "**O**bserve — สังเกตงานจริง"
+       ],
+       [
+        "A",
+        "**A**sk — ถามบุคลากร"
+       ],
+       [
+        "D",
+        "**D**iscover — ค้นพบช่องว่าง"
+       ]
+      ],
+      "note": "ROAD: ผู้ตรวจเดินถนนจากเอกสารไปถึงงานจริง"
+     }
+    ],
+    "figs": {
+     "ilcpt": {
+      "title": "PT กับ ILC ต่างกันอย่างไร",
+      "cap": "ซ้าย: **PT** มีผู้จัดอิสระส่งตัวอย่างให้ทุกแล็บ แล้ว **ประเมินแต่ละแห่ง** ว่าผ่านหรือไม่ ขวา: **ILC** แล็บแลก IQC material หรือ split sample กันเอง แล้ว **เทียบกันในกลุ่ม** ใช้เมื่อไม่มี EQA อย่างเป็นทางการ",
+      "svg": "<svg viewBox=\"0 0 420 224\" role=\"img\" aria-label=\"เปรียบเทียบ proficiency testing กับ interlaboratory comparison\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"b tac\" style=\"font-size:13px\"><tspan x=\"10\" dy=\"0\">PT</tspan></text><text x=\"225\" y=\"16\" class=\"b twa\" style=\"font-size:13px\"><tspan x=\"225\" dy=\"0\">ILC</tspan></text><line x1=\"210\" y1=\"6\" x2=\"210\" y2=\"200\" class=\"lru da\"/><rect x=\"35\" y=\"26\" width=\"144\" height=\"36\" rx=\"6\" class=\"ac\"/><text x=\"107\" y=\"41.2\" class=\"mid  b\" style=\"font-size:10.5px\"><tspan x=\"107\" dy=\"0\">ผู้จัดอิสระ</tspan><tspan x=\"107\" dy=\"1.25em\" style=\"font-weight:400\">independent third party</tspan></text><line x1=\"107\" y1=\"62\" x2=\"43\" y2=\"94\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"16\" y=\"96\" width=\"54\" height=\"26\" rx=\"6\" class=\"bx\"/><text x=\"43\" y=\"113\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"43\" dy=\"0\">Lab 1</tspan></text><line x1=\"43\" y1=\"122\" x2=\"43\" y2=\"148\" class=\"lok\" marker-end=\"url(#ah-ok)\"/><line x1=\"107\" y1=\"62\" x2=\"107\" y2=\"94\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"80\" y=\"96\" width=\"54\" height=\"26\" rx=\"6\" class=\"bx\"/><text x=\"107\" y=\"113\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"107\" dy=\"0\">Lab 2</tspan></text><line x1=\"107\" y1=\"122\" x2=\"107\" y2=\"148\" class=\"lok\" marker-end=\"url(#ah-ok)\"/><line x1=\"107\" y1=\"62\" x2=\"171\" y2=\"94\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"144\" y=\"96\" width=\"54\" height=\"26\" rx=\"6\" class=\"bx\"/><text x=\"171\" y=\"113\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"171\" dy=\"0\">Lab 3</tspan></text><line x1=\"171\" y1=\"122\" x2=\"171\" y2=\"148\" class=\"lok\" marker-end=\"url(#ah-ok)\"/><rect x=\"14\" y=\"150\" width=\"186\" height=\"44\" rx=\"6\" class=\"ok\"/><text x=\"107\" y=\"169.2\" class=\"mid  b\" style=\"font-size:10.5px\"><tspan x=\"107\" dy=\"0\">ประเมินผู้เข้าร่วมทีละแห่ง</tspan><tspan x=\"107\" dy=\"1.25em\" style=\"font-weight:400\">participant performance</tspan></text><text x=\"315\" y=\"34\" class=\"mid xs twa b\" style=\"font-size:10.5px\"><tspan x=\"315\" dy=\"0\">แลก IQC material / split sample</tspan></text><rect x=\"232\" y=\"46\" width=\"60\" height=\"26\" rx=\"6\" class=\"bx\"/><text x=\"262\" y=\"63\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"262\" dy=\"0\">Lab A</tspan></text><rect x=\"338\" y=\"46\" width=\"60\" height=\"26\" rx=\"6\" class=\"bx\"/><text x=\"368\" y=\"63\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"368\" dy=\"0\">Lab B</tspan></text><rect x=\"285\" y=\"104\" width=\"60\" height=\"26\" rx=\"6\" class=\"bx\"/><text x=\"315\" y=\"121\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"315\" dy=\"0\">Lab C</tspan></text><line x1=\"294\" y1=\"59\" x2=\"336\" y2=\"59\" class=\"lwa da\" marker-end=\"url(#ah-wa)\" marker-start=\"url(#ah-wa)\"/><line x1=\"268\" y1=\"73\" x2=\"300\" y2=\"102\" class=\"lwa da\" marker-end=\"url(#ah-wa)\" marker-start=\"url(#ah-wa)\"/><line x1=\"362\" y1=\"73\" x2=\"330\" y2=\"102\" class=\"lwa da\" marker-end=\"url(#ah-wa)\" marker-start=\"url(#ah-wa)\"/><line x1=\"315\" y1=\"130\" x2=\"315\" y2=\"148\" class=\"lwa\" marker-end=\"url(#ah-wa)\"/><rect x=\"222\" y=\"150\" width=\"188\" height=\"44\" rx=\"6\" class=\"wa\"/><text x=\"316\" y=\"169.2\" class=\"mid  b\" style=\"font-size:10.5px\"><tspan x=\"316\" dy=\"0\">เทียบสมรรถนะกันในกลุ่ม</tspan><tspan x=\"316\" dy=\"1.25em\" style=\"font-weight:400\">compare amongst the group</tspan></text><text x=\"210\" y=\"216\" class=\"mid xs tms b\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">ใช้ ILC เมื่อไม่มี EQA อย่างเป็นทางการ</tspan></text></svg>"
+     },
+     "bodies": {
+      "title": "หน่วยงานกำกับและรับรองมาตรฐาน",
+      "cap": "แถวบนคือหน่วยงานต่างประเทศ (**UK, Australia, USA**) ซ้ายล่างคือมาตรฐาน **ISO** ที่ใช้ทั่วโลก ขวาล่างคือหน่วยงานใน **ประเทศไทย** และมาตรฐานที่แต่ละหน่วยงานให้การรับรอง",
+      "svg": "<svg viewBox=\"0 0 420 204\" role=\"img\" aria-label=\"หน่วยงานกำกับและรับรองมาตรฐานทั้งต่างประเทศและในประเทศไทย\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\" style=\"font-size:11px\"><tspan x=\"10\" dy=\"0\">ช่วยกำกับ ติดตาม และพัฒนาแนวปฏิบัติการให้เลือด</tspan></text><rect x=\"10\" y=\"24\" width=\"128\" height=\"52\" rx=\"6\" class=\"sk\"/><text x=\"74\" y=\"47.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"74\" dy=\"0\">UK</tspan><tspan x=\"74\" dy=\"1.25em\" style=\"font-weight:400\">CPA  UKAS</tspan></text><rect x=\"146\" y=\"24\" width=\"128\" height=\"52\" rx=\"6\" class=\"sk\"/><text x=\"210\" y=\"47.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"210\" dy=\"0\">Australia</tspan><tspan x=\"210\" dy=\"1.25em\" style=\"font-weight:400\">RCPA</tspan></text><rect x=\"282\" y=\"24\" width=\"128\" height=\"52\" rx=\"6\" class=\"sk\"/><text x=\"346\" y=\"47.1\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"346\" dy=\"0\">USA</tspan><tspan x=\"346\" dy=\"1.25em\" style=\"font-weight:400\">AABB  CAP  JCI</tspan></text><rect x=\"10\" y=\"86\" width=\"128\" height=\"110\" rx=\"6\" class=\"wa\"/><text x=\"74\" y=\"118.5\" class=\"mid  b\" style=\"font-size:10.5px\"><tspan x=\"74\" dy=\"0\">ISO</tspan><tspan x=\"74\" dy=\"1.25em\" style=\"font-weight:400\">9001 คุณภาพทั่วไป</tspan><tspan x=\"74\" dy=\"1.25em\" style=\"font-weight:400\">15189 แล็บการแพทย์</tspan><tspan x=\"74\" dy=\"1.25em\" style=\"font-weight:400\">15190 ความปลอดภัย</tspan><tspan x=\"74\" dy=\"1.25em\" style=\"font-weight:400\">17025 ทดสอบ/สอบเทียบ</tspan></text><rect x=\"146\" y=\"86\" width=\"264\" height=\"110\" rx=\"6\" class=\"ac\"/><text x=\"278\" y=\"112\" class=\"mid  b\" style=\"font-size:10.5px\"><tspan x=\"278\" dy=\"0\">ไทย</tspan><tspan x=\"278\" dy=\"1.25em\" style=\"font-weight:400\">สรพ. → HA (โรงพยาบาล)</tspan><tspan x=\"278\" dy=\"1.25em\" style=\"font-weight:400\">สภาเทคนิคการแพทย์ → LA</tspan><tspan x=\"278\" dy=\"1.25em\" style=\"font-weight:400\">กรมวิทย์ฯ สมป. → ISO 15189 / 15190 / 17025</tspan><tspan x=\"278\" dy=\"1.25em\" style=\"font-weight:400\">ราชวิทยาลัยพยาธิแพทย์ฯ</tspan><tspan x=\"278\" dy=\"1.25em\" style=\"font-weight:400\">เอกชน: ISO 9001</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "M07-1",
+      "kind": "mcq",
+      "stem": "ห้องปฏิบัติการ 3 แห่งแบ่งตัวอย่างผู้ป่วยชุดเดียวกันส่งตรวจกันเอง เพราะไม่มีผู้จัด EQA สำหรับรายการนั้น แล้วนำผลมาเทียบกัน กิจกรรมนี้เรียกว่าอะไร",
+      "choices": [
+       "Proficiency testing ที่จัดโดยบุคคลที่สามอิสระ",
+       "Interlaboratory comparison (ILC)",
+       "Internal quality control",
+       "Internal audit",
+       "Peer review of transfusion practices"
+      ],
+      "answer": 1,
+      "explain": "ILC คือ **organization, performance and evaluation of measurements on the same or similar items by two or more laboratories** และสไลด์ระบุว่าใช้เมื่อ **formal EQA is unavailable** เช่น **split patient samples** หรือแลก IQC material\n- PT ต้องมีผู้จัดอิสระ\n- IQC ทำภายในแล็บเดียว\n- internal audit และ peer review เป็นการประเมินระบบหรือการปฏิบัติ ไม่ใช่การเทียบผลวัด",
+      "pearl": "split sample ระหว่างแล็บ = ILC",
+      "topic": "Interlaboratory comparison",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.4"
+      ]
+     },
+     {
+      "id": "M07-2",
+      "kind": "mcq",
+      "stem": "ข้อใดอธิบายความแตกต่างระหว่าง PT และ ILC ได้ถูกต้อง",
+      "choices": [
+       "PT เปรียบเทียบกันในกลุ่ม ส่วน ILC ประเมินผู้เข้าร่วมแต่ละราย",
+       "PT และ ILC เหมือนกันทุกประการ",
+       "PT ทำภายในห้องปฏิบัติการเดียว ส่วน ILC ทำหลายแห่ง",
+       "ILC ต้องจัดโดยบุคคลที่สามอิสระเสมอ ส่วน PT ไม่ต้อง",
+       "PT ประเมินสมรรถนะของผู้เข้าร่วมแต่ละราย ส่วน ILC เปรียบเทียบสมรรถนะกันในกลุ่มสมาชิก"
+      ],
+      "answer": 4,
+      "explain": "ตารางในสไลด์: PT **organized by an independent third party: Yes** และผล **determine participant performance** ส่วน ILC **No** และผล **compare performance amongst the group of participating members**\n- ตัวเลือกที่สลับกันผิดทั้งสองด้าน\n- ทั้งคู่เกี่ยวกับหลายแล็บ PT ไม่ได้ทำแล็บเดียว\n- ผู้จัดอิสระเป็นลักษณะของ PT ไม่ใช่ ILC",
+      "pearl": "PT = ประเมินรายตัว / ILC = เทียบในกลุ่ม",
+      "topic": "PT vs ILC",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.4"
+      ]
+     },
+     {
+      "id": "M07-3",
+      "kind": "mcq",
+      "stem": "รายการใดต่อไปนี้ทั้งหมดอยู่ใน EQA ของงานธนาคารเลือดตามบทเรียน",
+      "choices": [
+       "ABO/Rh grouping, HbA1c, serum creatinine, crossmatching และ urine sediment",
+       "ABO/Rh grouping, antibody screening และ identification, crossmatching, infectious marker screening และ blood component preparation",
+       "Gram stain, antibody screening, CBC, crossmatching และ HIV viral load",
+       "Coagulation, ABO grouping, lipid profile, crossmatching และ blood culture",
+       "Crossmatching, HLA typing, tumor markers, ABO grouping และ semen analysis"
+      ],
+      "answer": 1,
+      "explain": "สไลด์ระบุ EQA in blood bank: **blood grouping (ABO, Rh), Ab screening and identification, crossmatching, infectious marker screening, blood component preparation**\nตัวเลือกอื่นปนรายการของเคมีคลินิก จุลชีววิทยา โลหิตวิทยา หรือภูมิคุ้มกันวิทยาที่ไม่ได้อยู่ในรายการนี้",
+      "pearl": "EQA ธนาคารเลือด 5 เรื่อง: หมู่ – แอนติบอดี – crossmatch – เชื้อ – ส่วนประกอบ",
+      "topic": "EQA in blood bank",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.4"
+      ]
+     },
+     {
+      "id": "M07-4",
+      "kind": "mcq",
+      "stem": "หน่วยงานใดให้การรับรองมาตรฐานห้องปฏิบัติการ LA (Laboratory Accreditation) ในประเทศไทย",
+      "choices": [
+       "สถาบันรับรองคุณภาพสถานพยาบาล (สรพ.)",
+       "สภาเทคนิคการแพทย์",
+       "กรมวิทยาศาสตร์การแพทย์ สำนักมาตรฐานห้องปฏิบัติการ",
+       "ราชวิทยาลัยพยาธิแพทย์แห่งประเทศไทย",
+       "College of American Pathologists (CAP)"
+      ],
+      "answer": 1,
+      "explain": "สไลด์จับคู่ **สภาเทคนิคการแพทย์ → LA (Laboratory Accreditation)**\n- สรพ. รับรอง **HA** ระดับโรงพยาบาล\n- กรมวิทยาศาสตร์การแพทย์ สมป. รับรองตาม ISO 15189/15190/17025\n- ราชวิทยาลัยพยาธิแพทย์เป็นองค์กรวิชาชีพแพทย์พยาธิ\n- CAP เป็นหน่วยงานของสหรัฐฯ",
+      "pearl": "LA = สภาเทคนิคการแพทย์",
+      "topic": "Regulatory bodies — Thailand",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M07-5",
+      "kind": "mcq",
+      "stem": "ISO 15190 เป็นมาตรฐานด้านใด",
+      "choices": [
+       "คุณภาพและความสามารถของห้องปฏิบัติการทางการแพทย์",
+       "ระบบบริหารคุณภาพทั่วไปขององค์กร",
+       "ความปลอดภัยของห้องปฏิบัติการทางการแพทย์",
+       "ความสามารถของห้องปฏิบัติการทดสอบและสอบเทียบ",
+       "หลักเกณฑ์วิธีการที่ดีในการผลิตยา (GMP)"
+      ],
+      "answer": 2,
+      "explain": "สไลด์: **15189 → medical lab, 15190 → lab safety, 17025 → ห้องปฏิบัติการด้านอาหาร/ยา** และภาคเอกชนใช้ **ISO 9001**\n- คุณภาพและความสามารถแล็บการแพทย์คือ ISO 15189\n- QMS ทั่วไปคือ ISO 9001\n- testing and calibration คือ ISO/IEC 17025\n- GMP เป็นประกาศกระทรวงสาธารณสุข ไม่ใช่ ISO 15190",
+      "pearl": "15189 คุณภาพ / 15190 ปลอดภัย / 17025 ทดสอบ",
+      "topic": "ISO standards",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     },
+     {
+      "id": "M07-6",
+      "kind": "mcq",
+      "stem": "ผู้ตรวจของ CAP ใช้แนวทางใดในการตรวจประเมินห้องปฏิบัติการ",
+      "choices": [
+       "Read, Observe, Ask แล้ว Discover",
+       "Plan, Do, Check, Act",
+       "Define, Measure, Analyze, Improve, Control",
+       "Sort, Set in order, Shine, Standardize, Sustain",
+       "Identify, Analyze, Evaluate, Treat"
+      ],
+      "answer": 0,
+      "explain": "สไลด์ CAP: **Inspector... Read, Observe, Ask → Discover** คืออ่านเอกสาร สังเกตงาน ถามบุคลากร แล้วค้นพบสิ่งที่ไม่สอดคล้อง\n- PDCA คือวงจรพัฒนาคุณภาพ\n- DMAIC คือ Six Sigma\n- 5S คือการจัดระเบียบพื้นที่\n- identify–analyze–evaluate–treat คือกระบวนการจัดการความเสี่ยง",
+      "pearl": "CAP inspector = ROAD",
+      "topic": "CAP accreditation",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "m-08",
+    "title": "GMP ของโลหิต และปัญหาความปลอดภัยผู้ป่วยในธนาคารเลือด",
+    "summary": "ตามประกาศกระทรวงสาธารณสุข 14 ก.ย. 2559 เลือดและผลิตภัณฑ์ของเลือดถือเป็นยา ต้องควบคุมตาม GMP ทุกขั้นตั้งแต่คัดเลือกผู้บริจาคจนส่งมอบ Top 10 Patient Safety Issues Thailand 2023 มีทั้ง patient identification และ blood safety ซึ่งแก้ได้ด้วย multiple identifiers, independent double-check และระบบติดตามเลือด",
+    "minutes": 12,
+    "source": "สไลด์ Quality management หน้า 29–37",
+    "nl": [
+     "4.5"
+    ],
+    "md": "### เลือดคือยา → ต้องทำตาม GMP\n**ประกาศกระทรวงสาธารณสุข** (ราชกิจจานุเบกษา **14 กันยายน 2559**) เรื่อง การกำหนดรายละเอียดเกี่ยวกับหลักเกณฑ์และวิธีการในการผลิตยาแผนปัจจุบัน และแก้ไขเพิ่มเติมหลักเกณฑ์และวิธีการในการผลิตยาแผนโบราณ ตามกฎหมายว่าด้วยยา พ.ศ. 2559\n\n→ **เลือดและผลิตภัณฑ์ของเลือดถือเป็นยา** จึงต้องดำเนินการทุกอย่างที่เกี่ยวข้องตาม **Good Manufacturing Practice (GMP)**\n\n[[fig:v2v]]\n\nควบคุม **ทุกขั้นตอน** ตั้งแต่ **การคัดเลือกผู้บริจาคที่หน่วยรับบริจาค** จนถึง **การส่งมอบผลิตภัณฑ์เลือดโดยผู้ผลิต** (ศูนย์บริการโลหิตแห่งชาติ NBC → โรงพยาบาล)\n\n1. **Traceability** — ย้อนรอยจากผู้บริจาคแต่ละคนถึงถุงเลือดได้\n2. **เอกสารถูกต้อง (accurate documentation)**\n3. **การเก็บรักษาที่เหมาะสม** ทั้งระหว่างการผลิตและการกระจาย\n4. **ระบบฉลาก (labeling) ที่เหมาะสม**\n5. **มาตรการความปลอดภัย** ลดความเสี่ยงจากสารก่อการติดเชื้อทั้งหมด รวมถึงโรคติดเชื้ออุบัติใหม่\n\n### Top 10 Patient Safety Issues Thailand 2023\nรายงานของ **สถาบันรับรองคุณภาพสถานพยาบาล (องค์การมหาชน) — สรพ.** ร่วมกับ ECRI\n\n1. Medication errors\n2. Infection prevention and control\n3. **Patient identification**\n4. Diagnostic errors\n5. Safe surgery\n6. Infection and exposure for healthcare personnel\n7. **Laboratory/pathology inaccuracies**\n8. **Blood safety**\n9. Health information security\n10. Antimicrobial resistance (AMR)\n\n> ข้อที่เกี่ยวกับงานธนาคารเลือดโดยตรงคือ **ข้อ 3 patient identification** และ **ข้อ 8 blood safety** และเกี่ยวข้องกับ **ข้อ 7** ด้วย\n\n### ตัวอย่างที่ 1: ระบุตัวผู้ป่วยผิด (incorrect patient identification)\nกราฟในสไลด์ช่วงปี 2018–2022 แสดงว่ายังมีรายงานเหตุการณ์ระบุตัวผิดจำนวนมากต่อเนื่องทุกปี\n\n[[fig:idcause]]\n\n| ปัจจัย | ตัวอย่าง |\n|---|---|\n| ด้านบุคลากร (staff issues) | สิ่งรบกวนในสิ่งแวดล้อม · ไม่เข้าใจกระบวนการระบุตัวผู้ป่วย · ภาระงานล้น · ผู้ป่วยไม่เต็มใจให้ข้อมูล |\n| ด้านกระบวนการ (process) | ใช้ทางลัดและ workaround · ใช้คำถามปลายปิด · ไม่มี protocol ระบุตัวผู้ป่วยที่แสดงตัวผิด · รับผู้ป่วยผิดคนหรือสร้างเวชระเบียนซ้ำตอนลงทะเบียน · ใช้เลขห้องหรือเลขเตียงระบุตัว · ไม่ double check ตัวระบุหรือสายรัดข้อมือ |\n\n> (เสริมนอกสไลด์) คำถามปลายปิด เช่น \"คุณชื่อสมชายใช่ไหมครับ\" ผู้ป่วยที่สับสนหรือได้ยินไม่ชัดอาจตอบ \"ใช่\" ควรใช้คำถามปลายเปิด \"คุณชื่ออะไรครับ\" แล้วเทียบกับสายรัดข้อมือ\n\nข้อเสนอแนะ (actionable recommendations)\n1. ผู้นำสื่อสารความสำคัญของการระบุตัวผู้ป่วยถึงบุคลากร\n2. ประเมินกระบวนการระบุตัว เช่น ที่ข้างเตียง หรือก่อนทุกหัตถการ\n3. ใช้ **สายรัดข้อมือคุณภาพสูง**\n4. จัดการประเด็น **PDPA** อาจใช้เทคโนโลยีอื่นร่วม เช่น **biometric**\n5. ใช้ **ระบบเทคโนโลยีสารสนเทศสุขภาพ (health IT)** ลดความผิดพลาดจากมนุษย์\n\n### ตัวอย่างที่ 2: เหตุการณ์ไม่พึงประสงค์ด้าน blood safety\nกราฟช่วงปี 2018–2022 แสดงว่ายังมีรายงานเหตุการณ์จำนวนมาก\n\nปัจจัยร่วม (contributing factors)\n1. **ไม่ปฏิบัติตามแนวทางการให้เลือด** — ไม่มี independent double-check และระบุตัวและติดตามผลิตภัณฑ์เลือดไม่ถูกต้องเมื่อออกจากธนาคารเลือด\n2. **ขาดความเข้าใจเรื่อง blood safety** — protocol และนโยบายสื่อสารไม่ทั่วถึง\n\n[[anim:barrier]]\n\nข้อเสนอแนะ\n1. ตรวจว่ามีนโยบายและ SOP ครบ และ **สื่อสาร SOP อย่างได้ผล**\n2. ใช้ **ตัวระบุผู้ป่วยหลายตัว (multiple patient identifiers)** และระบบยืนยันอื่น\n3. พิจารณาระบบ **ติดตามเลือด (monitoring system to track blood)**\n4. **Independent double-check ก่อนจ่ายเลือด**\n\n> (เสริมนอกสไลด์) ภาพด่านหลายชั้นมาจาก **Swiss cheese model** ของ James Reason — แต่ละด่านมีรูรั่วได้ ความผิดพลาดถึงผู้ป่วยเมื่อรูของทุกด่านเรียงตรงกัน จึงต้องมีหลายด่านซ้อนกัน",
+    "pearls": [
+     "ประกาศ กสธ. 14 ก.ย. 2559: เลือดและผลิตภัณฑ์เลือด = ยา → ต้องทำตาม GMP",
+     "GMP คุมทุกขั้นจากคัดเลือกผู้บริจาคถึงส่งมอบ: traceability, เอกสาร, การเก็บ, ฉลาก, ความปลอดภัยด้านการติดเชื้อ",
+     "Top 10 Patient Safety Issues Thailand 2023 (สรพ.): patient identification ข้อ 3, blood safety ข้อ 8",
+     "ห้ามใช้เลขห้องหรือเลขเตียงระบุตัว และหลีกเลี่ยงคำถามปลายปิด",
+     "Blood safety: multiple identifiers + independent double-check ก่อนจ่าย + ระบบติดตามเลือด"
+    ],
+    "mnem": [
+     {
+      "name": "SMIT",
+      "what": "ข้อเสนอแนะ blood safety adverse events",
+      "lines": [
+       [
+        "S",
+        "**S**OP มีครบและสื่อสารได้ผล"
+       ],
+       [
+        "M",
+        "**M**ultiple patient identifiers"
+       ],
+       [
+        "I",
+        "**I**ndependent double-check ก่อนจ่าย"
+       ],
+       [
+        "T",
+        "**T**racking ติดตามถุงเลือด"
+       ]
+      ],
+      "note": "SMIT: ด่าน 4 ชั้นก่อนเลือดถึงผู้ป่วย"
+     }
+    ],
+    "figs": {
+     "v2v": {
+      "title": "GMP คุมทุกขั้นตั้งแต่ผู้บริจาคถึงผู้ป่วย",
+      "cap": "แถวบนคือห่วงโซ่จาก **ผู้บริจาค** ถึง **โรงพยาบาล** ลูกศรสองหัวคือ **traceability** ที่ต้องย้อนได้ทั้งสองทาง แถวล่างคือสิ่งที่ GMP บังคับให้คุมทุกจุด: **เอกสาร การเก็บรักษา ฉลาก และการลดความเสี่ยงติดเชื้อ**",
+      "svg": "<svg viewBox=\"0 0 420 176\" role=\"img\" aria-label=\"ห่วงโซ่การผลิตโลหิตภายใต้ GMP และ traceability\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"16\" class=\"sm b mu\" style=\"font-size:11px\"><tspan x=\"10\" dy=\"0\">เลือด = ยา → GMP คุมทุกขั้น ตั้งแต่ผู้บริจาคถึงผู้ป่วย</tspan></text><rect x=\"10\" y=\"26\" width=\"74\" height=\"40\" rx=\"6\" class=\"ac\"/><text x=\"47\" y=\"43.4\" class=\"mid  b\" style=\"font-size:10px\"><tspan x=\"47\" dy=\"0\">ผู้บริจาค</tspan><tspan x=\"47\" dy=\"1.25em\" style=\"font-weight:400\">คัดเลือก</tspan></text><line x1=\"85\" y1=\"46\" x2=\"91\" y2=\"46\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"92\" y=\"26\" width=\"74\" height=\"40\" rx=\"6\" class=\"sk\"/><text x=\"129\" y=\"43.4\" class=\"mid  b\" style=\"font-size:10px\"><tspan x=\"129\" dy=\"0\">เจาะเก็บ</tspan><tspan x=\"129\" dy=\"1.25em\" style=\"font-weight:400\">หน่วยบริจาค</tspan></text><line x1=\"167\" y1=\"46\" x2=\"173\" y2=\"46\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"174\" y=\"26\" width=\"74\" height=\"40\" rx=\"6\" class=\"sk\"/><text x=\"211\" y=\"43.4\" class=\"mid  b\" style=\"font-size:10px\"><tspan x=\"211\" dy=\"0\">NBC</tspan><tspan x=\"211\" dy=\"1.25em\" style=\"font-weight:400\">ตรวจ แยก</tspan></text><line x1=\"249\" y1=\"46\" x2=\"255\" y2=\"46\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"256\" y=\"26\" width=\"74\" height=\"40\" rx=\"6\" class=\"sk\"/><text x=\"293\" y=\"43.4\" class=\"mid  b\" style=\"font-size:10px\"><tspan x=\"293\" dy=\"0\">เก็บ กระจาย</tspan><tspan x=\"293\" dy=\"1.25em\" style=\"font-weight:400\">เก็บถูกวิธี</tspan></text><line x1=\"331\" y1=\"46\" x2=\"337\" y2=\"46\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"338\" y=\"26\" width=\"74\" height=\"40\" rx=\"6\" class=\"ac\"/><text x=\"375\" y=\"43.4\" class=\"mid  b\" style=\"font-size:10px\"><tspan x=\"375\" dy=\"0\">โรงพยาบาล</tspan><tspan x=\"375\" dy=\"1.25em\" style=\"font-weight:400\">→ ผู้ป่วย</tspan></text><line x1=\"22\" y1=\"84\" x2=\"398\" y2=\"84\" class=\"lok w2\" marker-end=\"url(#ah-ok)\" marker-start=\"url(#ah-ok)\"/><text x=\"210\" y=\"102\" class=\"mid xs tok b\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">Traceability — ย้อนรอยผู้บริจาคแต่ละคนถึงถุงเลือดได้</tspan></text><rect x=\"10\" y=\"114\" width=\"96\" height=\"32\" rx=\"6\" class=\"ok\"/><text x=\"58\" y=\"133.6\" class=\"mid  b\" style=\"font-size:10px\"><tspan x=\"58\" dy=\"0\">เอกสารถูกต้อง</tspan></text><rect x=\"111\" y=\"114\" width=\"96\" height=\"32\" rx=\"6\" class=\"ok\"/><text x=\"159\" y=\"133.6\" class=\"mid  b\" style=\"font-size:10px\"><tspan x=\"159\" dy=\"0\">เก็บรักษาเหมาะสม</tspan></text><rect x=\"212\" y=\"114\" width=\"96\" height=\"32\" rx=\"6\" class=\"ok\"/><text x=\"260\" y=\"133.6\" class=\"mid  b\" style=\"font-size:10px\"><tspan x=\"260\" dy=\"0\">ฉลากเหมาะสม</tspan></text><rect x=\"313\" y=\"114\" width=\"96\" height=\"32\" rx=\"6\" class=\"ok\"/><text x=\"361\" y=\"133.6\" class=\"mid  b\" style=\"font-size:10px\"><tspan x=\"361\" dy=\"0\">ลดเสี่ยงติดเชื้อ</tspan></text><text x=\"210\" y=\"168\" class=\"mid xs mu\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">ประกาศกระทรวงสาธารณสุข ราชกิจจานุเบกษา 14 ก.ย. 2559</tspan></text></svg>"
+     },
+     "idcause": {
+      "title": "ทำไมจึงระบุตัวผู้ป่วยผิด และแก้อย่างไร",
+      "cap": "ซ้ายคือปัจจัย 2 กลุ่มจากสไลด์: **บุคลากร** และ **กระบวนการ** ซึ่งรวมกันนำไปสู่ **ระบุตัวผิดคน** ขวาคือข้อเสนอแนะที่ทำเป็นด่านกั้น ตั้งแต่ผู้นำสื่อสาร ไปจนถึงใช้ health IT ลด human error",
+      "svg": "<svg viewBox=\"0 0 420 238\" role=\"img\" aria-label=\"ปัจจัยที่ทำให้ระบุตัวผู้ป่วยผิดและแนวทางแก้\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"10\" width=\"180\" height=\"24\" rx=\"6\" class=\"ms\"/><text x=\"100\" y=\"26\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"100\" dy=\"0\">ปัจจัยด้านบุคลากร (staff)</tspan></text><rect x=\"10\" y=\"38\" width=\"180\" height=\"70\" rx=\"6\" class=\"sk\"/><text x=\"18\" y=\"54\" class=\"xs\" style=\"font-size:10.5px\"><tspan x=\"18\" dy=\"0\">• สิ่งรบกวนรอบตัว</tspan></text><text x=\"18\" y=\"69\" class=\"xs\" style=\"font-size:10.5px\"><tspan x=\"18\" dy=\"0\">• ไม่เข้าใจกระบวนการระบุตัว</tspan></text><text x=\"18\" y=\"84\" class=\"xs\" style=\"font-size:10.5px\"><tspan x=\"18\" dy=\"0\">• ภาระงานล้น</tspan></text><text x=\"18\" y=\"99\" class=\"xs\" style=\"font-size:10.5px\"><tspan x=\"18\" dy=\"0\">• ผู้ป่วยไม่เต็มใจให้ข้อมูล</tspan></text><rect x=\"10\" y=\"118\" width=\"180\" height=\"24\" rx=\"6\" class=\"ms\"/><text x=\"100\" y=\"134\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"100\" dy=\"0\">ปัจจัยด้านกระบวนการ (process)</tspan></text><rect x=\"10\" y=\"146\" width=\"180\" height=\"84\" rx=\"6\" class=\"sk\"/><text x=\"18\" y=\"162\" class=\"xs\" style=\"font-size:10.5px\"><tspan x=\"18\" dy=\"0\">• ทางลัด / workaround</tspan></text><text x=\"18\" y=\"177\" class=\"xs\" style=\"font-size:10.5px\"><tspan x=\"18\" dy=\"0\">• คำถามปลายปิด</tspan></text><text x=\"18\" y=\"192\" class=\"xs\" style=\"font-size:10.5px\"><tspan x=\"18\" dy=\"0\">• ใช้เลขห้อง/เตียงแทนตัวผู้ป่วย</tspan></text><text x=\"18\" y=\"207\" class=\"xs\" style=\"font-size:10.5px\"><tspan x=\"18\" dy=\"0\">• ไม่ double check สายรัดข้อมือ</tspan></text><text x=\"18\" y=\"222\" class=\"xs\" style=\"font-size:10.5px\"><tspan x=\"18\" dy=\"0\">• ลงทะเบียนผิดคน / ซ้ำ</tspan></text><line x1=\"192\" y1=\"72\" x2=\"210\" y2=\"108\" class=\"lbad\" marker-end=\"url(#ah-bad)\"/><line x1=\"192\" y1=\"186\" x2=\"210\" y2=\"148\" class=\"lbad\" marker-end=\"url(#ah-bad)\"/><rect x=\"206\" y=\"108\" width=\"70\" height=\"40\" rx=\"6\" class=\"bad\"/><text x=\"241\" y=\"125.1\" class=\"mid tbad b\" style=\"font-size:11px\"><tspan x=\"241\" dy=\"0\">ระบุตัว</tspan><tspan x=\"241\" dy=\"1.25em\" style=\"font-weight:400\">ผิดคน</tspan></text><rect x=\"290\" y=\"10\" width=\"120\" height=\"220\" rx=\"6\" class=\"ok\"/><text x=\"350\" y=\"130.8\" class=\"mid  b\" style=\"font-size:11px\"></text><text x=\"350\" y=\"30\" class=\"mid b tok\" style=\"font-size:11px\"><tspan x=\"350\" dy=\"0\">แก้อย่างไร</tspan></text><text x=\"350\" y=\"54\" class=\"mid xs b\" style=\"font-size:10.5px\"><tspan x=\"350\" dy=\"0\">ผู้นำสื่อสาร</tspan></text><text x=\"350\" y=\"71\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"350\" dy=\"0\">ความสำคัญ</tspan></text><text x=\"350\" y=\"88\" class=\"mid xs b\" style=\"font-size:10.5px\"><tspan x=\"350\" dy=\"0\">ประเมินข้างเตียง</tspan></text><text x=\"350\" y=\"105\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"350\" dy=\"0\">และทุกหัตถการ</tspan></text><text x=\"350\" y=\"122\" class=\"mid xs b\" style=\"font-size:10.5px\"><tspan x=\"350\" dy=\"0\">สายรัดข้อมือ</tspan></text><text x=\"350\" y=\"139\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"350\" dy=\"0\">คุณภาพสูง</tspan></text><text x=\"350\" y=\"156\" class=\"mid xs b\" style=\"font-size:10.5px\"><tspan x=\"350\" dy=\"0\">biometric</tspan></text><text x=\"350\" y=\"173\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"350\" dy=\"0\">(ดูแล PDPA)</tspan></text><text x=\"350\" y=\"190\" class=\"mid xs b\" style=\"font-size:10.5px\"><tspan x=\"350\" dy=\"0\">health IT</tspan></text><text x=\"350\" y=\"207\" class=\"mid xs\" style=\"font-size:10.5px\"><tspan x=\"350\" dy=\"0\">ลด human error</tspan></text><line x1=\"288\" y1=\"128\" x2=\"280\" y2=\"128\" class=\"lok\" marker-end=\"url(#ah-ok)\"/></svg>"
+     }
+    },
+    "anims": {
+     "barrier": {
+      "title": "ด่านหลายชั้นก่อนจ่ายเลือด",
+      "svg": "<svg viewBox=\"0 0 420 232\" role=\"img\" aria-label=\"ด่านป้องกันหลายชั้นก่อนจ่ายเลือด แบบ Swiss cheese\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"80\" width=\"80\" height=\"44\" rx=\"6\" class=\"bad\"/><text x=\"50\" y=\"98\" class=\"mid b tbad\" style=\"font-size:11px\"><tspan x=\"50\" dy=\"0\">ถุงเลือด</tspan><tspan x=\"50\" dy=\"1.25em\">ผิดคน</tspan></text><rect x=\"340\" y=\"80\" width=\"70\" height=\"44\" rx=\"6\" class=\"sk\"/><text x=\"375\" y=\"106\" class=\"mid  b\" style=\"font-size:11px\"><tspan x=\"375\" dy=\"0\">ผู้ป่วย</tspan></text><g data-s=\"1\" data-x=\"2\"><line x1=\"92\" y1=\"102\" x2=\"336\" y2=\"102\" class=\"lbad w2\" marker-end=\"url(#ah-bad)\"/><text x=\"215\" y=\"140\" class=\"mid xs tbad b\" style=\"font-size:10.5px\"><tspan x=\"215\" dy=\"0\">ไม่มีด่านกั้น → ถึงผู้ป่วยผิดคน</tspan></text></g><g data-s=\"2\"><rect x=\"130\" y=\"30\" width=\"20\" height=\"64\" rx=\"4\" class=\"wa\"/><rect x=\"130\" y=\"110\" width=\"20\" height=\"64\" rx=\"4\" class=\"wa\"/><text x=\"140\" y=\"22\" class=\"mid xs twa b\" style=\"font-size:10.5px\"><tspan x=\"140\" dy=\"0\">SOP สื่อสารแล้ว</tspan></text></g><g data-s=\"3\"><rect x=\"180\" y=\"30\" width=\"20\" height=\"64\" rx=\"4\" class=\"wa\"/><rect x=\"180\" y=\"110\" width=\"20\" height=\"64\" rx=\"4\" class=\"wa\"/><text x=\"190\" y=\"190\" class=\"mid xs twa b\" style=\"font-size:10.5px\"><tspan x=\"190\" dy=\"0\">หลาย ID</tspan></text></g><g data-s=\"4\"><rect x=\"230\" y=\"30\" width=\"20\" height=\"64\" rx=\"4\" class=\"wa\"/><rect x=\"230\" y=\"110\" width=\"20\" height=\"64\" rx=\"4\" class=\"wa\"/><text x=\"240\" y=\"22\" class=\"mid xs twa b\" style=\"font-size:10.5px\"><tspan x=\"240\" dy=\"0\">ระบบติดตามเลือด</tspan></text></g><g data-s=\"5\"><rect x=\"280\" y=\"30\" width=\"20\" height=\"144\" rx=\"4\" class=\"ok\"/><text x=\"290\" y=\"190\" class=\"mid xs tok b\" style=\"font-size:10.5px\"><tspan x=\"290\" dy=\"0\">independent</tspan><tspan x=\"290\" dy=\"1.25em\">double-check</tspan></text></g><g data-s=\"5\"><line x1=\"92\" y1=\"102\" x2=\"276\" y2=\"102\" class=\"lbad w2\" marker-end=\"url(#ah-bad)\"/><text x=\"210\" y=\"224\" class=\"mid xs tok b\" style=\"font-size:10.5px\"><tspan x=\"210\" dy=\"0\">✓ รูรั่วของด่านแรก ๆ ถูกจับได้ที่ double-check ก่อนจ่ายเลือด</tspan></text></g></svg>",
+      "steps": [
+       {
+        "t": "ไม่มีด่านกั้น",
+        "cap": "ถุงเลือดที่ระบุตัวหรือติดฉลากผิดเดินทางจากธนาคารเลือดถึงผู้ป่วยได้ตรง ๆ นี่คือรูปแบบของ **blood safety adverse event**"
+       },
+       {
+        "t": "ด่าน 1 · SOP และนโยบาย",
+        "cap": "มีนโยบายและ SOP ครบ และ **สื่อสารให้ทุกคนรู้** แต่ยังมีรูรั่วถ้าบุคลากรใช้ทางลัด"
+       },
+       {
+        "t": "ด่าน 2 · multiple identifiers",
+        "cap": "ใช้ **ตัวระบุผู้ป่วยมากกว่า 1 ตัว** และไม่ใช้เลขเตียง ช่วยจับกรณีชื่อคล้ายกันได้มากขึ้น แต่ก็ยังพลาดได้"
+       },
+       {
+        "t": "ด่าน 3 · tracking",
+        "cap": "**ระบบติดตามถุงเลือด** หลังออกจากธนาคารเลือด แก้ปัญหาการระบุและติดตามผลิตภัณฑ์ไม่ถูกต้อง"
+       },
+       {
+        "t": "ด่าน 4 · independent double-check",
+        "cap": "**ตรวจซ้ำโดยอิสระก่อนจ่ายเลือด** ถ้าด่านก่อนหน้ารั่ว ด่านนี้ยังจับได้ หลายด่านซ้อนกันจึงปลอดภัยกว่าด่านเดียว"
+       }
+      ]
+     }
+    },
+    "items": [
+     {
+      "id": "M08-1",
+      "kind": "mcq",
+      "stem": "เหตุใดงานผลิตเลือดและส่วนประกอบของเลือดในประเทศไทยจึงต้องปฏิบัติตาม GMP",
+      "choices": [
+       "เพราะเป็นข้อกำหนดของ ISO 15189 เท่านั้น",
+       "ประกาศกระทรวงสาธารณสุข พ.ศ. 2559 ตามกฎหมายว่าด้วยยา ถือว่าเลือดและผลิตภัณฑ์ของเลือดเป็นยา",
+       "เพราะ CAP บังคับห้องปฏิบัติการไทยทุกแห่ง",
+       "เพราะเลือดจัดเป็นเครื่องมือแพทย์ตามกฎหมายเครื่องมือแพทย์",
+       "เพราะเป็นข้อกำหนดของ ISO 15190 ด้านความปลอดภัย"
+      ],
+      "answer": 1,
+      "explain": "สไลด์: ประกาศกระทรวงสาธารณสุขในราชกิจจานุเบกษา **14 กันยายน 2559** เรื่องหลักเกณฑ์และวิธีการในการผลิตยา → **เลือดและผลิตภัณฑ์ของเลือดถือเป็นยา จึงต้องดำเนินการตาม GMP**\n- ISO 15189 เป็นมาตรฐานคุณภาพแล็บ ไม่ใช่ที่มาของ GMP\n- CAP เป็นการรับรองแบบสมัครใจ\n- เลือดไม่ได้จัดเป็นเครื่องมือแพทย์\n- ISO 15190 เป็นเรื่องความปลอดภัยในแล็บ",
+      "pearl": "เลือด = ยา → GMP",
+      "topic": "GMP for blood",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.5"
+      ]
+     },
+     {
+      "id": "M08-2",
+      "kind": "mcq",
+      "stem": "ศูนย์บริการโลหิตพบภายหลังว่าผู้บริจาครายหนึ่งติดเชื้อ จึงต้องเรียกคืนถุงเลือดทุกถุงจากการบริจาคครั้งก่อน หลัก GMP ข้อใดทำให้ทำได้",
+      "choices": [
+       "ระบบฉลากสีตามหมู่เลือด",
+       "การเก็บรักษาที่อุณหภูมิเหมาะสมระหว่างขนส่ง",
+       "การให้ความรู้ผู้บริจาคก่อนบริจาค",
+       "การทำ IQC ทุกรอบการตรวจ",
+       "Traceability ที่ย้อนรอยจากผู้บริจาคแต่ละคนถึงถุงเลือดได้"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ GMP: **traceability of each donor to their blood bag** ร่วมกับเอกสารถูกต้อง ทำให้หาว่าถุงใดมาจากผู้บริจาคคนนี้และส่งไปโรงพยาบาลใด\n- ฉลากช่วยระบุผลิตภัณฑ์ แต่ไม่ได้ผูกถึงผู้บริจาคถ้าไม่มีระบบย้อนรอย\n- การเก็บรักษาเป็นเรื่องคุณภาพผลิตภัณฑ์\n- การให้ความรู้และ IQC ไม่ได้ช่วยเรียกคืน",
+      "pearl": "เรียกคืนได้เพราะย้อนรอยได้",
+      "topic": "GMP — traceability",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.5"
+      ]
+     },
+     {
+      "id": "M08-3",
+      "kind": "mcq",
+      "stem": "ใน Top 10 Patient Safety Issues Thailand 2023 ของ สรพ. ข้อใดเกี่ยวข้องกับงานธนาคารเลือดโดยตรงมากที่สุด",
+      "choices": [
+       "Safe surgery และ antimicrobial resistance",
+       "Medication errors และ health information security",
+       "Diagnostic errors และ safe surgery",
+       "Infection prevention and control และ AMR",
+       "Patient identification และ blood safety"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ใช้ **patient identification (ข้อ 3)** และ **blood safety (ข้อ 8)** เป็นตัวอย่างปัญหาความปลอดภัยในธนาคารเลือด\nตัวเลือกอื่นเป็นหัวข้อในรายการเดียวกันแต่เป็นงานของฝ่ายอื่นเป็นหลัก เช่น ห้องผ่าตัด เภสัชกรรม หรือการควบคุมการติดเชื้อ",
+      "pearl": "ธนาคารเลือด: ระบุตัว + blood safety",
+      "topic": "Top 10 patient safety issues",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.5"
+      ]
+     },
+     {
+      "id": "M08-4",
+      "kind": "mcq",
+      "stem": "ตามบทเรียน ข้อใดเป็นปัจจัยด้านกระบวนการ (process) ที่ทำให้ระบุตัวผู้ป่วยผิด",
+      "choices": [
+       "ใช้เลขห้องหรือเลขเตียงในการระบุตัวผู้ป่วย",
+       "ภาระงานล้นมือของบุคลากร",
+       "สิ่งรบกวนในสิ่งแวดล้อมการทำงาน",
+       "ผู้ป่วยไม่เต็มใจให้ข้อมูล",
+       "บุคลากรไม่เข้าใจกระบวนการระบุตัว"
+      ],
+      "answer": 0,
+      "explain": "สไลด์แยกปัจจัยเป็น 2 กลุ่ม **process** ได้แก่ shortcuts/workarounds, close-ended questions, ไม่มี protocol, ลงทะเบียนผิดหรือซ้ำ, **using a room number or bed assignment to identify a patient**, ไม่ double check\nตัวเลือกที่เหลือทั้งหมดอยู่ในกลุ่ม **staff issues**: environmental distractions, lack of understanding, work overload, patients reluctant to provide information",
+      "pearl": "เลขเตียงไม่ใช่ตัวระบุผู้ป่วย",
+      "topic": "Incorrect patient identification",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.5"
+      ]
+     },
+     {
+      "id": "M08-5",
+      "kind": "mcq",
+      "stem": "ก่อนเจาะเลือดส่ง crossmatch พยาบาลถามผู้ป่วยว่า \"คุณชื่อสมศรีใช่ไหมคะ\" ผู้ป่วยพยักหน้า ข้อใดถูกต้องที่สุด",
+      "choices": [
+       "ถูกต้อง เพราะสุภาพและรวดเร็ว",
+       "ถูกต้อง ถ้าถามซ้ำ 2 ครั้ง",
+       "ไม่จำเป็นต้องถาม ถ้าผู้ป่วยนอนตรงเลขเตียงที่ระบุในใบขอเลือด",
+       "ใช้ได้เฉพาะกับผู้ป่วยที่รู้สึกตัวดี",
+       "เป็นคำถามปลายปิดซึ่งเป็นปัจจัยเสี่ยงด้านกระบวนการ ควรให้ผู้ป่วยบอกชื่อเองแล้วเทียบกับสายรัดข้อมือ"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ระบุ **use of close-ended questions** เป็นปัจจัยด้านกระบวนการ และแนะนำให้ประเมินกระบวนการระบุตัวที่ข้างเตียง ผู้ป่วยที่สับสนหรือได้ยินไม่ชัดอาจตอบรับชื่อคนอื่น (เสริมนอกสไลด์: ใช้คำถามปลายเปิดและหลายตัวระบุ)\n- การถามซ้ำแบบเดิมยังเป็นคำถามปลายปิด\n- การใช้เลขเตียงเป็นปัจจัยเสี่ยงอีกข้อหนึ่ง\n- ผู้ป่วยรู้สึกตัวดีก็ตอบผิดได้",
+      "pearl": "อย่าถาม \"ใช่ไหม\" ให้ผู้ป่วยบอกชื่อเอง",
+      "topic": "Incorrect patient identification",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.5"
+      ]
+     },
+     {
+      "id": "M08-6",
+      "kind": "mcq",
+      "stem": "ธนาคารเลือดเกือบจ่ายถุงเลือดผิดคนเพราะผู้ป่วยสองรายชื่อคล้ายกัน และเจ้าหน้าที่จ่ายเลือดคนเดียวโดยไม่มีผู้ตรวจซ้ำ ข้อเสนอแนะใดตรงกับบทเรียนมากที่สุด",
+      "choices": [
+       "ใช้ independent double-check ก่อนจ่ายเลือด ร่วมกับ multiple patient identifiers และระบบติดตามถุงเลือด",
+       "เพิ่มจำนวนการ crossmatch ต่อผู้ป่วยเป็น 2 ครั้ง",
+       "ให้ผู้ป่วยลงนามรับเลือดเพียงอย่างเดียว",
+       "ลดจำนวนบุคลากรที่เกี่ยวข้องเพื่อลดความสับสน",
+       "จ่ายเลือดเฉพาะในเวลาราชการ"
+      ],
+      "answer": 0,
+      "explain": "ปัจจัยในโจทย์ตรงกับสไลด์: **no independent double-checks** ข้อเสนอแนะคือ **use multiple patient identifiers, consider a monitoring system to track blood, use independent double-checking before issuing** และสื่อสาร SOP\n- crossmatch ซ้ำไม่แก้การระบุตัว\n- ลายเซ็นผู้ป่วยไม่ใช่ด่านตรวจของธนาคารเลือด\n- ลดคนทำให้ไม่มีผู้ตรวจซ้ำ\n- การจำกัดเวลาไม่แก้ต้นเหตุ",
+      "pearl": "จ่ายเลือด = ตรวจซ้ำอิสระ + หลายตัวระบุ",
+      "topic": "Blood safety adverse events",
+      "src": "สไลด์ MT440 Quality management",
+      "ref": [],
+      "nl": [
+       "4.5"
+      ]
+     }
+    ]
+   }
+  ],
+  "meq": [
+   {
+    "id": "M-MEQ-01",
+    "part": "MEQ",
+    "lec": "4",
+    "lecture": "Quality management",
+    "topic": "PT ไม่ผ่านและ near-miss จ่ายเลือดผิดคนในเดือนเดียวกัน",
+    "vignette": "ธนาคารเลือดโรงพยาบาลทั่วไปขนาด 400 เตียง ได้รับรายงานสรุปผล PT รอบล่าสุดว่า **antibody identification ไม่ผ่าน** 1 ตัวอย่าง ในเดือนเดียวกันมี near-miss: เจ้าหน้าที่จ่ายถุงเลือดของผู้ป่วยรายหนึ่งให้ผู้ป่วยอีกรายที่ชื่อคล้ายกัน แต่พยาบาลตรวจพบก่อนให้เลือด\n\nการทบทวนเบื้องต้นพบว่า\n1. ช่วงนั้นมีเจ้าหน้าที่ลาป่วย 2 คน เวรดึกเหลือคนเดียวทำทั้งรับตัวอย่าง crossmatch และจ่ายเลือด\n2. SOP การจ่ายเลือดไม่ได้ระบุว่าต้องมีผู้ตรวจซ้ำ\n3. ตู้เก็บ reagent red cell panel มีบันทึกอุณหภูมิสูงเกินช่วงที่กำหนดหลายวัน และเลยกำหนดบำรุงรักษา\n4. หอผู้ป่วยระบุผู้ป่วยในใบขอเลือดด้วยชื่อและเลขเตียง",
+    "questions": [
+     {
+      "q": "1. จงทำ root cause analysis ของผล PT ที่ไม่ผ่านด้วย cause-and-effect diagram 5 กลุ่ม โดยใช้ข้อมูลในสถานการณ์",
+      "a": "1. **Personnel** — อัตรากำลังไม่พอ (ลาป่วย 2 คน) ทำหลายงานพร้อมกัน (multi-tasking) และเร่งรีบ\n2. **Procedure** — SOP ไม่ชัดหรือไม่ครอบคลุม ควรทบทวน SOP antibody identification ด้วย\n3. **Reagents, supplies** — reagent red cell panel เก็บที่อุณหภูมิผิด อาจเสื่อมสภาพจนแอนติเจนให้ปฏิกิริยาอ่อน\n4. **Equipment** — ตู้เก็บน้ำยาควบคุมอุณหภูมิไม่ได้ และไม่ได้บำรุงรักษาตามรอบ\n5. **Environment** — ตรวจเพิ่มว่าห้องร้อนหรือระบายอากาศไม่ดีหรือไม่\n\n**Root cause ที่น่าจะเป็น**: น้ำยาเก็บผิดอุณหภูมิจากตู้ที่ไม่ได้ดูแล ร่วมกับอัตรากำลังไม่พอ ไม่ใช่แค่ \"คนตรวจพลาด\""
+     },
+     {
+      "q": "2. หลังได้รายงาน PT ที่ไม่ผ่าน ห้องปฏิบัติการต้องทำอะไรบ้างตามหลัก PT",
+      "a": "1. **ทบทวนและบันทึก** summary evaluation report\n2. **Investigation** หาสาเหตุราก (ข้อ 1)\n3. **Corrective action** เช่น เลิกใช้ panel lot ที่เก็บผิด ซ่อมและบำรุงรักษาตู้ อบรมซ้ำ จัดอัตรากำลัง\n4. **Process improvement** ทั้งด้านบุคลากรและระบบคุณภาพ แล้วติดตามผลในรอบถัดไป\n5. (เสริมนอกสไลด์) ประเมินผลกระทบต่อผลผู้ป่วยที่ตรวจด้วย panel ช่วงเดียวกัน\n\nห้ามคุยผลหรือส่งตัวอย่างไปให้แล็บอื่นระหว่าง active survey period"
+     },
+     {
+      "q": "3. ปัญหาในสถานการณ์นี้เกี่ยวข้องกับข้อกำหนดสำคัญ 8 ข้อ (the must) ของมาตรฐานห้องปฏิบัติการทางการแพทย์ กระทรวงสาธารณสุข ข้อใดบ้าง",
+      "a": "1. **ข้อ 15 competency** — ประเมินความสามารถบุคลากรที่ทำ antibody identification และจ่ายเลือด\n2. **ข้อ 36 calibration** — เครื่องมือหลักที่มีผลต่อคุณภาพ รวมตู้ควบคุมอุณหภูมิ ต้องมีแผนและผล\n3. **ข้อ 56 IQC** — ทบทวนผล QC ของน้ำยาและแก้ไขก่อนตรวจซ้ำ\n4. **ข้อ 57 EQA** — PT ไม่ผ่านต้องสืบสวนและแก้ไข\n5. **ข้อ 69 continual improvement** — ใช้ข้อมูลจาก corrective action และ near-miss ทำแผนพัฒนา"
+     },
+     {
+      "q": "4. จงเสนอ actionable recommendations เพื่อป้องกันการจ่ายเลือดผิดคน ตาม Top 10 Patient Safety Issues Thailand 2023",
+      "a": "1. แก้ SOP ให้มี **independent double-check ก่อนจ่ายเลือด** และสื่อสาร SOP ให้ทุกเวรรู้\n2. ใช้ **multiple patient identifiers** เช่น ชื่อ-สกุลร่วมกับ HN **เลิกใช้เลขเตียง** เป็นตัวระบุ\n3. พิจารณา **ระบบติดตามถุงเลือด** หรือ health IT เช่น barcode เพื่อลด human error\n4. **ผู้นำสื่อสารความสำคัญ** ของการระบุตัวผู้ป่วย และจัดอัตรากำลังเวรดึกให้มีผู้ตรวจซ้ำได้\n5. รายงาน near-miss เข้าระบบ แล้วนำไปทบทวนใน internal assessment"
+     }
+    ],
+    "ref": [
+     "สไลด์ MT440 Quality management"
+    ],
+    "nl": [
+     "4.3",
+     "4.5"
+    ],
+    "years": [],
+    "_kind": "meq",
+    "_set": "qm"
+   }
+  ],
+  "osce": [
+   {
+    "id": "M-SAQ-01",
+    "topic": "จัดสาเหตุ failed test run ลงก้างปลา 5 กลุ่ม",
+    "station": "SAQ · 5 นาที",
+    "instruction": "จัดสาเหตุของ failed test run ต่อไปนี้ลงใน cause-and-effect diagram กลุ่ม personnel, procedure, reagents/supplies, equipment หรือ environment\n\n1. ใช้ calibrator ผิดตัว\n2. น้ำยา anti-D หมดอายุ\n3. SOP ไม่ได้ระบุว่าตัวอย่าง hemolysis ใช้ตรวจได้หรือไม่\n4. เจ้าหน้าที่เวรดึกทำ 3 งานพร้อมกัน\n5. ห้องตรวจไม่มีตารางทำความสะอาด\n6. วิธีตรวจใหม่ยังไม่ได้ validate\n7. เครื่องปั่นไม่ได้บำรุงรักษาตามรอบ\n8. ห้องร้อนเพราะเครื่องปรับอากาศเสีย",
+    "answer": "| ข้อ | กลุ่ม |\n|---|---|\n| 1 | Equipment |\n| 2 | Reagents, supplies |\n| 3 | Procedure (specimen suitability not defined) |\n| 4 | Personnel (multi-tasking) |\n| 5 | Environment |\n| 6 | Procedure (not validated) |\n| 7 | Equipment (maintenance not done) |\n| 8 | Environment |\n\n**เกณฑ์**: ข้อละ 1 คะแนน — ผ่านเมื่อได้ 6/8",
+    "nl": [
+     "4.3"
+    ],
+    "ref": [
+     "สไลด์ MT440 Quality management"
+    ]
+   },
+   {
+    "id": "M-SAQ-02",
+    "topic": "แยก internal / external assessment และ PT / ILC",
+    "station": "SAQ · 4 นาที",
+    "instruction": "ระบุว่าแต่ละกิจกรรมเป็น internal assessment, external assessment, PT หรือ ILC\n\n1. ผู้ตรวจ CAP มาเยี่ยมโดยแจ้งล่วงหน้าเพียง 1 วัน\n2. ทบทวนอัตราการทิ้งเลือดหมดอายุรายเดือน\n3. สมัครโปรแกรม EQA หมู่เลือดของหน่วยงานผู้จัดอิสระ รับตัวอย่างปีละ 3 รอบ\n4. แลก IQC material ชุดเดียวกันกับโรงพยาบาลใกล้เคียง 2 แห่ง เพราะไม่มีผู้จัด EQA\n5. คณะกรรมการบริการโลหิตของโรงพยาบาลทบทวนความเหมาะสมของการสั่งเลือดของแพทย์\n6. สรพ. ตรวจประเมินเพื่อต่ออายุ HA",
+    "answer": "| ข้อ | ประเภท | เหตุผล |\n|---|---|---|\n| 1 | External assessment | องค์กรภายนอก แจ้งน้อยที่สุด |\n| 2 | Internal assessment | usage and discard ใน checklist |\n| 3 | PT | ผู้จัดอิสระ ประเมินผู้เข้าร่วม |\n| 4 | ILC | เทียบกันในกลุ่ม เมื่อไม่มี EQA |\n| 5 | Internal assessment | peer review / blood utilization |\n| 6 | External assessment | หน่วยงานรับรองภายนอก |\n\n**เกณฑ์**: ข้อละ 1 คะแนน — ผ่านเมื่อได้ 5/6",
+    "nl": [
+     "4.3",
+     "4.4"
+    ],
+    "ref": [
+     "สไลด์ MT440 Quality management"
+    ]
+   }
+  ]
+ }
+]
