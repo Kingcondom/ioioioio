@@ -1,0 +1,1383 @@
+[
+ {
+  "lec": "2",
+  "date": "MT440 · ปี 2569",
+  "title": "HNA, plasma protein antigens and antibodies",
+  "subtitle": "แอนติเจนและแอนติบอดีของ neutrophil (HNA-1 ถึง HNA-5) ความสำคัญทางคลินิก วิธีตรวจ GAT, GIFT, MAIGA, MPHA และ PCR-SSP รวมถึงแอนติบอดีต่อโปรตีนในพลาสมา (IgA, haptoglobin) และการสืบค้นปฏิกิริยาแพ้จากการให้เลือด",
+  "objectives": [
+   "เรียนจบแล้วต้องบอกชื่อ glycoprotein ยีน และแอนติเจนของ HNA-1 ถึง HNA-5 ตามระบบ ISBT ได้",
+   "เรียนจบแล้วต้องอธิบายกลไกของ NAIN, autoimmune neutropenia, FNHTR, TRAIN และ TRALI โดยแยกได้ว่าแอนติบอดีมาจากใคร",
+   "เรียนจบแล้วต้องอธิบายหลักการ GAT, GIFT, MAIGA และ MPHA และเลือกวิธีคัดกรองกับวิธีหาความจำเพาะได้",
+   "เรียนจบแล้วต้องแปลผลแผงผู้บริจาค MPHA ก่อนและหลังดูดซับ HLA และอ่านแถบ PCR-SSP ของ HNA-1 ได้",
+   "เรียนจบแล้วต้องแยก anaphylactic กับ anaphylactoid transfusion reaction จากระดับ IgA และชนิดของ anti-IgA ได้",
+   "เรียนจบแล้วต้องอธิบายความสำคัญของภาวะขาด haptoglobin ในคนเอเชีย และใช้ tryptase สืบค้นปฏิกิริยาแพ้ได้"
+  ],
+  "nlGap": "เนื้อหาที่ติดป้าย **(เสริมนอกสไลด์)** เช่น TRALI two-hit model, HNA-3a กับ TRALI รุนแรง, FCGR3B copy number, HNA-2 null และการเลือกส่วนประกอบเลือดสำหรับผู้มี anti-IgA เพิ่มเพื่อให้เข้าใจกลไกและตรงกับความรู้ปัจจุบัน ตารางและภาพหลายหน้าในสไลด์เป็นรูปภาพ ตัวอย่างฝึกแปลผลในหัวข้อ 2.4 จึงสร้างขึ้นตามหลักการ",
+  "guidelines": [
+   "**ISBT Granulocyte Immunobiology Working Party** — HNA nomenclature และแนวทางตรวจแอนติบอดีต่อ granulocyte (GAT + GIFT คัดกรอง, MAIGA หาชนิด)",
+   "**AABB Technical Manual** — Platelet and granulocyte antigens and antibodies; Noninfectious complications of blood transfusion",
+   "**Koda et al. 2000; Shimada et al. 2002, 2007** — haptoglobin deficiency (HPdel) กับ anaphylactic transfusion reaction",
+   "**Schwartz et al. 1987, 1995** — tryptase เป็นตัวบ่งชี้ mast cell activation"
+  ],
+  "sections": [
+   {
+    "id": "n-01",
+    "title": "การเรียกชื่อตาม ISBT และแอนติเจน HNA ทั้ง 5 ระบบ",
+    "summary": "ISBT เรียกแอนติเจนของ neutrophil ว่า HNA มี 5 ระบบ แต่ละระบบอยู่บน glycoprotein หนึ่งชนิด: CD16, CD177, CTL2, CD11b และ CD11a แอนติเจนในระบบเดียวกันต่างกันด้วย SNP",
+    "minutes": 10,
+    "source": "สไลด์ HNA & plasma protein หน้า 2–4",
+    "nl": [
+     "2.1"
+    ],
+    "md": "### ชื่อทางการและหลักการตั้งชื่อ\nชื่อทางการที่ใช้ในปัจจุบันคือ **Human Neutrophil Antigen (HNA)** กำหนดโดยการประชุมของ **ISBT** (International Society of Blood Transfusion) ปัจจุบันจัดไว้ **5 ระบบ** คือ HNA-1 ถึง HNA-5\n\nหลักการอ่านชื่อ\n1. **HNA-ตัวเลข** คือ \"ระบบ\" ซึ่งตรงกับ glycoprotein หนึ่งชนิดที่แอนติเจนอยู่\n2. **ตัวอักษรท้าย (a, b, c)** คือแอนติเจนต่างชนิดในระบบเดียวกัน เกิดจากอัลลีลต่างกันของยีนเดียวกัน\n3. ความต่างของอัลลีลส่วนใหญ่เป็น **single nucleotide polymorphism (SNP)** ที่ทำให้กรดอะมิโนเปลี่ยนหนึ่งตำแหน่ง\n\n| ระบบ | แอนติเจน | Glycoprotein | ยีน | การยึดเยื่อหุ้ม (เสริมนอกสไลด์) |\n|---|---|---|---|---|\n| **HNA-1** | 1a, 1b, 1c | FcγRIIIb (CD16) low-affinity Fc-γ receptor | FCGR3B | GPI-anchored |\n| **HNA-2** | 2a | NB1 glycoprotein (CD177) | CD177 | GPI-anchored |\n| **HNA-3** | 3a, 3b | choline transporter-like protein 2 (CTL2) | SLC44A2 | ทะลุเยื่อหลายรอบ |\n| **HNA-4** | 4a, 4b | αM (CD11b) ของ β2-integrin CD11b/CD18 | ITGAM | transmembrane |\n| **HNA-5** | 5a, 5b | αL (CD11a) ของ β2-integrin CD11a/CD18 (LFA-1) | ITGAL | transmembrane |\n\n[[fig:membrane]]\n\n### รายละเอียดทีละระบบ\n#### HNA-1 system\n1. เป็นไกลโคโปรตีนบน **neutrophil low-affinity Fc-γ-IIIb receptor (CD16)**\n2. ควบคุมโดยยีน **FCGR3B** ซึ่งมีอัลลีล FCGR3B∗1, FCGR3B∗2 และ FCGR3B∗3\n3. อัลลีลทั้งสามสร้างแอนติเจน **HNA-1a, HNA-1b และ HNA-1c** ตามลำดับ\n\n> เสริมนอกสไลด์: บางคนมียีน FCGR3B หลายชุด (copy number variation) จึงตรวจพบได้ถึง 3 อัลลีลในคนเดียว เช่น 1a1b1c ส่วนคนที่ไม่มี FcγRIIIb เลยสามารถสร้างแอนติบอดีต่อ FcγRIIIb ทั้งโมเลกุลได้\n\n#### HNA-2 system\n1. **HNA-2a** อยู่บน **NB1 glycoprotein** ซึ่งจัดอยู่ในกลุ่ม **CD177**\n2. เสริมนอกสไลด์: CD177 แสดงออกเพียงบางส่วนของ neutrophil ในแต่ละคน คนที่ไม่มี CD177 เลย (HNA-2 null) สร้าง anti-HNA-2 ได้ เอกสาร ISBT รุ่นหลังเรียกแอนติเจนนี้ว่า HNA-2 โดยไม่มีตัว a\n\n#### HNA-3 system\n1. อยู่บน **choline transporter-like protein 2 (CTL2)** ควบคุมด้วยยีน **SLC44A2**\n2. มี 2 แอนติเจนคือ **HNA-3a และ HNA-3b**\n3. เกิดจาก SNP (NCBI dbSNP **rs2288904**) สไลด์ระบุว่าเบสตำแหน่ง 541 เปลี่ยนจาก **guanine (G) เป็น adenine (A)** ทำให้กรดอะมิโนของ CTL2 เปลี่ยนจาก **arginine เป็น glutamine (Arg154Gln)**\n\n[[fig:snp]]\n\n> เสริมนอกสไลด์: เอกสารหลายฉบับเขียนตำแหน่งเบสต่างกันตามระบบนับ ให้ยึด **Arg154Gln** เป็นหลัก HNA-3a คือรูปแบบ Arg154 ส่วน HNA-3b คือ Gln154\n\n#### HNA-4 system\n1. อยู่บน **β2-integrin** ในกลุ่ม Leu-CAM family และ integrin superfamily ซึ่งมี β subunit ร่วมกันคือ **β2 หรือ CD18**\n2. **HNA-4a และ HNA-4b** เป็น polymorphic variants ของ **αM (CD11b)**\n3. การสร้าง CD11b ควบคุมด้วยยีน **ITGAM**\n\n#### HNA-5 system\n1. อยู่บน **αL subunit (CD11a)** ของ αLβ2-integrin (CD11a/CD18, **LFA-1**) ซึ่งเป็น leukocyte-specific adhesion molecule\n2. มี **HNA-5a และ HNA-5b** เกิดจาก SNP ที่นิวคลีโอไทด์ **G2466C** ทำให้กรดอะมิโนเปลี่ยนจาก **arginine เป็น threonine (Arg766Thr)**\n3. ยีนที่ควบคุม CD11a คือ ITGAL (เสริมนอกสไลด์)",
+    "pearls": [
+     "HNA-1 = FcγRIIIb (CD16) ยีน FCGR3B อัลลีล ∗1/∗2/∗3 → 1a/1b/1c",
+     "HNA-2a = NB1 glycoprotein (CD177)",
+     "HNA-3 = CTL2 ยีน SLC44A2 SNP rs2288904 → Arg154Gln",
+     "HNA-4 = CD11b (ITGAM) และ HNA-5 = CD11a (LFA-1) ใช้ β2 (CD18) ร่วมกัน",
+     "HNA-5a/5b เกิดจาก G2466C → Arg766Thr"
+    ],
+    "mnem": [
+     {
+      "name": "16 · 177 · CTL2 · 11b · 11a",
+      "what": "glycoprotein ของ HNA-1 ถึง HNA-5 ตามลำดับ",
+      "lines": [
+       [
+        "1",
+        "FcγRIIIb **CD16** (GPI)"
+       ],
+       [
+        "2",
+        "NB1 **CD177** (GPI)"
+       ],
+       [
+        "3",
+        "**CTL2** ยีน SLC44A2"
+       ],
+       [
+        "4",
+        "**CD11b**/CD18"
+       ],
+       [
+        "5",
+        "**CD11a**/CD18 = LFA-1"
+       ]
+      ],
+      "note": "4 กับ 5 เป็นคู่ integrin: เลขมากขึ้น ตัวอักษรถอยหลัง (4 → 11b, 5 → 11a)"
+     }
+    ],
+    "figs": {
+     "membrane": {
+      "title": "ตำแหน่ง HNA ทั้ง 5 ระบบบนเยื่อหุ้ม neutrophil",
+      "cap": "**HNA-1** (FcγRIIIb/CD16) และ **HNA-2** (CD177) ยึดเยื่อหุ้มด้วย GPI anchor ไม่ทะลุเยื่อ **HNA-3** อยู่บน CTL2 ที่ทะลุเยื่อหลายรอบ จุดแดงคือตำแหน่ง 154 ที่แยก 3a/3b ส่วน **HNA-4** (CD11b) และ **HNA-5** (CD11a) เป็น α-chain ของ β2-integrin ที่จับคู่กับ **CD18** ตัวเดียวกัน",
+      "svg": "<svg viewBox=\"0 0 420 244\" role=\"img\" aria-label=\"ตำแหน่งของแอนติเจน HNA-1 ถึง HNA-5 บนเยื่อหุ้ม neutrophil\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\"><tspan x=\"10\" dy=\"0\">ผิว neutrophil: ตำแหน่งของ HNA ทั้ง 5 ระบบ</tspan></text><text x=\"70\" y=\"34\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"70\" dy=\"0\">HNA-1</tspan><tspan x=\"70\" dy=\"1.25em\" class=\"i2\" style=\"font-size:10.5px\">FcγRIIIb</tspan><tspan x=\"70\" dy=\"1.25em\" class=\"mu\" style=\"font-size:10.5px\">CD16</tspan></text><text x=\"145\" y=\"34\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"145\" dy=\"0\">HNA-2</tspan><tspan x=\"145\" dy=\"1.25em\" class=\"i2\" style=\"font-size:10.5px\">CD177</tspan><tspan x=\"145\" dy=\"1.25em\" class=\"mu\" style=\"font-size:10.5px\">NB1 gp</tspan></text><text x=\"220\" y=\"34\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"220\" dy=\"0\">HNA-3</tspan><tspan x=\"220\" dy=\"1.25em\" class=\"i2\" style=\"font-size:10.5px\">CTL2</tspan><tspan x=\"220\" dy=\"1.25em\" class=\"mu\" style=\"font-size:10.5px\">SLC44A2</tspan></text><text x=\"295\" y=\"34\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"295\" dy=\"0\">HNA-4</tspan><tspan x=\"295\" dy=\"1.25em\" class=\"i2\" style=\"font-size:10.5px\">CD11b (αM)</tspan><tspan x=\"295\" dy=\"1.25em\" class=\"mu\" style=\"font-size:10.5px\">ITGAM</tspan></text><text x=\"370\" y=\"34\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"370\" dy=\"0\">HNA-5</tspan><tspan x=\"370\" dy=\"1.25em\" class=\"i2\" style=\"font-size:10.5px\">CD11a (αL)</tspan><tspan x=\"370\" dy=\"1.25em\" class=\"mu\" style=\"font-size:10.5px\">ITGAL</tspan></text><rect x=\"10\" y=\"150\" width=\"400\" height=\"18\" rx=\"4\" class=\"sk\"/><line x1=\"70\" y1=\"150\" x2=\"70\" y2=\"129\" class=\"lmu w2\"/><ellipse cx=\"70\" cy=\"117\" rx=\"13\" ry=\"11\" class=\"ac\"/><ellipse cx=\"70\" cy=\"94\" rx=\"13\" ry=\"11\" class=\"ac\"/><circle cx=\"70\" cy=\"150\" r=\"3\" class=\"muf\"/><line x1=\"145\" y1=\"150\" x2=\"145\" y2=\"132\" class=\"lmu w2\"/><ellipse cx=\"145\" cy=\"122\" rx=\"11\" ry=\"9\" class=\"wa\"/><ellipse cx=\"145\" cy=\"103\" rx=\"11\" ry=\"9\" class=\"wa\"/><ellipse cx=\"145\" cy=\"84\" rx=\"11\" ry=\"9\" class=\"wa\"/><circle cx=\"145\" cy=\"150\" r=\"3\" class=\"muf\"/><polyline points=\"196,182 202,136 208,182 214,136 220,182 226,136 232,182 238,136 244,182\" class=\"lms w2\"/><circle cx=\"214\" cy=\"136\" r=\"3.5\" class=\"badf\"/><text x=\"214\" y=\"127\" class=\"mid xs tbad\"><tspan x=\"214\" dy=\"0\">R154Q</tspan></text><rect x=\"284\" y=\"82\" width=\"12\" height=\"96\" rx=\"6\" class=\"ok\"/><rect x=\"299\" y=\"96\" width=\"10\" height=\"82\" rx=\"5\" class=\"sk\"/><text x=\"290\" y=\"76\" class=\"mid xs\"><tspan x=\"290\" dy=\"0\">αM</tspan></text><text x=\"304\" y=\"91\" class=\"mid xs mu\"><tspan x=\"304\" dy=\"0\">β2</tspan></text><rect x=\"359\" y=\"82\" width=\"12\" height=\"96\" rx=\"6\" class=\"ms\"/><rect x=\"374\" y=\"96\" width=\"10\" height=\"82\" rx=\"5\" class=\"sk\"/><text x=\"365\" y=\"76\" class=\"mid xs\"><tspan x=\"365\" dy=\"0\">αL</tspan></text><text x=\"379\" y=\"91\" class=\"mid xs mu\"><tspan x=\"379\" dy=\"0\">β2</tspan></text><rect x=\"40\" y=\"196\" width=\"140\" height=\"38\" rx=\"6\" class=\"bx\"/><text x=\"110.0\" y=\"212.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"110.0\" dy=\"0\">GPI anchor</tspan><tspan x=\"110.0\" dy=\"1.25em\">ไม่ทะลุเยื่อ</tspan></text><rect x=\"188\" y=\"196\" width=\"66\" height=\"38\" rx=\"6\" class=\"bx\"/><text x=\"221.0\" y=\"212.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"221.0\" dy=\"0\">ทะลุเยื่อ</tspan><tspan x=\"221.0\" dy=\"1.25em\">หลายรอบ</tspan></text><rect x=\"262\" y=\"196\" width=\"148\" height=\"38\" rx=\"6\" class=\"bx\"/><text x=\"336.0\" y=\"212.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"336.0\" dy=\"0\">β2-integrin</tspan><tspan x=\"336.0\" dy=\"1.25em\">ใช้ CD18 ร่วมกัน</tspan></text></svg>"
+     },
+     "snp": {
+      "title": "จาก SNP ถึงแอนติเจน: ตัวอย่าง HNA-3",
+      "cap": "เบสต่างกันหนึ่งตำแหน่งใน **SLC44A2** ทำให้กรดอะมิโนที่ 154 ของ **CTL2** เป็น Arg หรือ Gln รูปร่าง epitope จึงต่างกันเป็น **HNA-3a** กับ **HNA-3b** คนที่ไม่มีแอนติเจนใดเมื่อสัมผัสเซลล์ที่มีแอนติเจนนั้นจากการตั้งครรภ์หรือการให้เลือด จะสร้าง alloantibody ได้ หลักเดียวกันนี้ใช้กับ HNA ระบบอื่นและ HPA",
+      "svg": "<svg viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"SNP ใน SLC44A2 ทำให้กรดอะมิโน 154 ของ CTL2 ต่างกันเป็น HNA-3a และ HNA-3b\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\"><tspan x=\"10\" dy=\"0\">SNP ตำแหน่งเดียว → กรดอะมิโนเปลี่ยน → แอนติเจนต่างกัน</tspan></text><text x=\"210\" y=\"30\" class=\"mid xs mu\"><tspan x=\"210\" dy=\"0\">SNP rs2288904 ของ SLC44A2 (สไลด์ระบุ 541 G&gt;A)</tspan></text><rect x=\"20\" y=\"36\" width=\"180\" height=\"42\" rx=\"6\" class=\"sk\"/><text x=\"110.0\" y=\"54.1\" class=\"mid\" style=\"font-size:11px\"><tspan x=\"110.0\" dy=\"0\">SLC44A2</tspan><tspan x=\"110.0\" dy=\"1.25em\">เบส = G</tspan></text><rect x=\"220\" y=\"36\" width=\"180\" height=\"42\" rx=\"6\" class=\"sk\"/><text x=\"310.0\" y=\"54.1\" class=\"mid\" style=\"font-size:11px\"><tspan x=\"310.0\" dy=\"0\">SLC44A2</tspan><tspan x=\"310.0\" dy=\"1.25em\">เบส = A</tspan></text><rect x=\"20\" y=\"98\" width=\"180\" height=\"42\" rx=\"6\" class=\"wa\"/><text x=\"110.0\" y=\"116.1\" class=\"mid\" style=\"font-size:11px\"><tspan x=\"110.0\" dy=\"0\">CTL2 ตำแหน่ง 154</tspan><tspan x=\"110.0\" dy=\"1.25em\">Arginine (Arg)</tspan></text><rect x=\"220\" y=\"98\" width=\"180\" height=\"42\" rx=\"6\" class=\"wa\"/><text x=\"310.0\" y=\"116.1\" class=\"mid\" style=\"font-size:11px\"><tspan x=\"310.0\" dy=\"0\">CTL2 ตำแหน่ง 154</tspan><tspan x=\"310.0\" dy=\"1.25em\">Glutamine (Gln)</tspan></text><rect x=\"20\" y=\"160\" width=\"180\" height=\"42\" rx=\"6\" class=\"ac\"/><text x=\"110.0\" y=\"178.1\" class=\"mid\" style=\"font-size:11px\"><tspan x=\"110.0\" dy=\"0\">HNA-3a</tspan><tspan x=\"110.0\" dy=\"1.25em\">epitope แบบ Arg154</tspan></text><rect x=\"220\" y=\"160\" width=\"180\" height=\"42\" rx=\"6\" class=\"ms\"/><text x=\"310.0\" y=\"178.1\" class=\"mid\" style=\"font-size:11px\"><tspan x=\"310.0\" dy=\"0\">HNA-3b</tspan><tspan x=\"310.0\" dy=\"1.25em\">epitope แบบ Gln154</tspan></text><line x1=\"110\" y1=\"78\" x2=\"110\" y2=\"96\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"310\" y1=\"78\" x2=\"310\" y2=\"96\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"110\" y1=\"140\" x2=\"110\" y2=\"158\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"310\" y1=\"140\" x2=\"310\" y2=\"158\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"20\" y=\"214\" width=\"380\" height=\"30\" rx=\"6\" class=\"bad\"/><text x=\"210.0\" y=\"232.8\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210.0\" dy=\"0\">คน 3b/3b ได้รับเซลล์ 3a (ตั้งครรภ์/ให้เลือด) → สร้าง anti-HNA-3a</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "N01-1",
+      "kind": "mcq",
+      "stem": "แอนติเจน HNA-1a, HNA-1b และ HNA-1c อยู่บนโมเลกุลใด",
+      "choices": [
+       "NB1 glycoprotein (CD177)",
+       "choline transporter-like protein 2 (CTL2)",
+       "FcγRIIIb (CD16) ที่ยึดเยื่อหุ้มด้วย GPI anchor",
+       "αM subunit (CD11b) ของ β2-integrin",
+       "αL subunit (CD11a) ของ LFA-1"
+      ],
+      "answer": 2,
+      "explain": "HNA-1 อยู่บน **neutrophil low-affinity Fc-γ-IIIb receptor (CD16)** ควบคุมด้วยยีน **FCGR3B** และยึดเยื่อหุ้มด้วย GPI anchor\n- CD177 คือที่อยู่ของ **HNA-2**\n- CTL2 คือ **HNA-3**\n- CD11b คือ **HNA-4**\n- CD11a ของ LFA-1 คือ **HNA-5**",
+      "pearl": "HNA-1 = FcγRIIIb = CD16",
+      "topic": "HNA-1 glycoprotein",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.1"
+      ]
+     },
+     {
+      "id": "N01-2",
+      "kind": "mcq",
+      "stem": "ยีนใดควบคุมการสร้างโปรตีนที่เป็นที่อยู่ของแอนติเจน HNA-3a และ HNA-3b",
+      "choices": [
+       "FCGR3B",
+       "ITGAM",
+       "ITGAL",
+       "CD177",
+       "SLC44A2"
+      ],
+      "answer": 4,
+      "explain": "HNA-3 อยู่บน **CTL2** ซึ่งสร้างจากยีน **SLC44A2** SNP rs2288904 ทำให้ Arg154Gln\n- FCGR3B → HNA-1\n- ITGAM → CD11b (HNA-4)\n- ITGAL → CD11a (HNA-5)\n- CD177 → HNA-2",
+      "pearl": "HNA-3 = CTL2 = SLC44A2",
+      "topic": "HNA-3 gene",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.1"
+      ]
+     },
+     {
+      "id": "N01-3",
+      "kind": "mcq",
+      "stem": "การเปลี่ยนกรดอะมิโน Arg154Gln ของ CTL2 ทำให้เกิดแอนติเจนคู่ใด",
+      "choices": [
+       "HNA-1a และ HNA-1b",
+       "HNA-3a และ HNA-3b",
+       "HNA-4a และ HNA-4b",
+       "HNA-5a และ HNA-5b",
+       "HNA-2a และ HNA-2 null"
+      ],
+      "answer": 1,
+      "explain": "SNP ใน **SLC44A2** ทำให้กรดอะมิโนที่ 154 ของ **CTL2** เป็น arginine หรือ glutamine จึงได้ **HNA-3a/3b**\n- HNA-1a/1b เกิดจากอัลลีลต่างกันของ FCGR3B\n- HNA-4a/4b เป็น variant ของ CD11b\n- HNA-5a/5b เกิดจาก Arg766Thr ของ CD11a\n- HNA-2 null คือไม่มีการแสดงออกของ CD177 ไม่ได้เกิดจาก Arg154Gln",
+      "pearl": "Arg154Gln = HNA-3",
+      "topic": "Arg154Gln",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.1"
+      ]
+     },
+     {
+      "id": "N01-4",
+      "kind": "mcq",
+      "stem": "ระบบ HNA คู่ใดอยู่บน α-chain ที่จับคู่กับ β2-integrin (CD18) ตัวเดียวกัน",
+      "choices": [
+       "HNA-1 และ HNA-2",
+       "HNA-2 และ HNA-3",
+       "HNA-1 และ HNA-4",
+       "HNA-4 และ HNA-5",
+       "HNA-3 และ HNA-5"
+      ],
+      "answer": 3,
+      "explain": "**HNA-4** อยู่บน αM (CD11b) และ **HNA-5** อยู่บน αL (CD11a) ทั้งคู่จับกับ **β2 (CD18)** เป็น CD11b/CD18 และ CD11a/CD18 (LFA-1)\n- HNA-1 และ HNA-2 เป็นโปรตีน GPI-anchored ไม่ใช่ integrin\n- HNA-3 อยู่บน CTL2 ซึ่งเป็น transporter",
+      "pearl": "4 = CD11b, 5 = CD11a ใช้ CD18 ร่วมกัน",
+      "topic": "β2-integrin",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.1"
+      ]
+     },
+     {
+      "id": "N01-5",
+      "kind": "mcq",
+      "stem": "ตามหลักการตั้งชื่อของ ISBT อักษร a, b และ c ใน HNA-1a, HNA-1b และ HNA-1c หมายถึงอะไร",
+      "choices": [
+       "แอนติเจนต่างชนิดในระบบเดียวกัน ที่สร้างจากอัลลีลต่างกันของยีน FCGR3B",
+       "glycoprotein คนละชนิดที่อยู่บน neutrophil",
+       "ระดับการแสดงออกของแอนติเจนจากมากไปน้อย",
+       "ชนิดของอิมมูโนโกลบูลินที่จับกับแอนติเจน",
+       "ลำดับการค้นพบระบบ HNA บนเซลล์ต่างชนิด"
+      ],
+      "answer": 0,
+      "explain": "ตัวเลขหลัง HNA คือ **ระบบ** (glycoprotein หนึ่งชนิด) ส่วน **ตัวอักษร** คือ **แอนติเจนต่างชนิดในระบบเดียวกัน** ซึ่งมาจากอัลลีลต่างกัน เช่น FCGR3B∗1, ∗2, ∗3 → 1a, 1b, 1c\n- glycoprotein คนละชนิดใช้ตัวเลขต่างกัน ไม่ใช่ตัวอักษร\n- ระดับการแสดงออกและชนิด Ig ไม่ได้อยู่ในชื่อ\n- ทุกระบบเป็นแอนติเจนบน neutrophil ไม่ได้แบ่งตามชนิดเซลล์",
+      "pearl": "เลข = ระบบ (GP), อักษร = อัลลีล",
+      "topic": "ISBT nomenclature",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.1"
+      ]
+     },
+     {
+      "id": "N01-6",
+      "kind": "mcq",
+      "stem": "ข้อใดอธิบายระบบ HNA-5 ถูกต้อง",
+      "choices": [
+       "อยู่บน CD16 และเกิดจากอัลลีล FCGR3B∗3",
+       "อยู่บน CD177 ซึ่งยึดเยื่อหุ้มด้วย GPI anchor",
+       "อยู่บน CTL2 และเกิดจาก SNP rs2288904",
+       "อยู่บน CD11a ของ LFA-1 และเกิดจาก SNP G2466C ที่ทำให้ Arg766Thr",
+       "อยู่บน CD11b และควบคุมโดยยีน ITGAM"
+      ],
+      "answer": 3,
+      "explain": "**HNA-5** อยู่บน **αL (CD11a)** ของ αLβ2-integrin (LFA-1) SNP **G2466C** ทำให้ arginine เปลี่ยนเป็น threonine (**Arg766Thr**) ได้ HNA-5a/5b\n- CD16 กับ FCGR3B∗3 คือ HNA-1c\n- CD177 คือ HNA-2\n- CTL2/rs2288904 คือ HNA-3\n- CD11b/ITGAM คือ HNA-4",
+      "pearl": "HNA-5 = CD11a (LFA-1), Arg766Thr",
+      "topic": "HNA-5 SNP",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.1"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "n-02",
+    "title": "ความสำคัญทางคลินิกของ HNA: NAIN, autoimmune neutropenia และภาวะแทรกซ้อนจากการให้เลือด",
+    "summary": "แอนติบอดีต่อ HNA ทำให้เกิด NAIN, autoimmune neutropenia, FNHTR, TRAIN, TRALI และปัญหาในการปลูกถ่าย แยกให้ออกว่าแอนติบอดีมาจากใครและไปจับเซลล์ของใคร",
+    "minutes": 10,
+    "source": "สไลด์ HNA & plasma protein หน้า 5–6",
+    "nl": [
+     "2.2"
+    ],
+    "md": "### ทำไม granulocyte จึงสำคัญ\nแอนติบอดีต่อ HNA ทำให้เกิดปัญหาทางคลินิก 4 กลุ่ม\n1. **Neonatal alloimmune neutropenia (NAIN)**\n2. **Autoimmune neutropenia**\n3. **ภาวะแทรกซ้อนจากการให้เลือด** จากแอนติบอดีต่อ HNA ในส่วนประกอบพลาสมา\n4. **ภาวะแทรกซ้อนในการปลูกถ่าย (transplantation)**\n\nภาวะแทรกซ้อนจากการให้เลือดที่เกี่ยวข้องมี 3 ภาวะ\n1. **Febrile non-haemolytic transfusion reaction (FNHTR)**\n2. **Transfusion-related alloimmune neutropenia (TRAIN)**\n3. **Transfusion-related acute lung injury (TRALI)**\n\n| ภาวะ | แอนติบอดีมาจาก | เป้าหมาย | ผลที่เกิด |\n|---|---|---|---|\n| **NAIN** | แม่ (IgG alloantibody ผ่านรก) | neutrophil ทารกที่มีแอนติเจนจากพ่อ | neutropenia ในทารกแรกเกิด |\n| **Autoimmune neutropenia** | ผู้ป่วยเอง (autoantibody) | neutrophil ของตนเอง | neutropenia |\n| **FNHTR** | ผู้รับเลือด | เม็ดเลือดขาวในถุงเลือด | ไข้ หนาวสั่น |\n| **TRAIN** | ผู้บริจาค (ในพลาสมา) | neutrophil ของผู้รับ | neutropenia ชั่วคราว |\n| **TRALI** | ผู้บริจาค (ในพลาสมา) | neutrophil ของผู้รับในปอด | ปอดบวมน้ำเฉียบพลัน |\n\n### NAIN\nหลักคิดเหมือน hemolytic disease of the fetus and newborn แต่เป้าหมายเป็น neutrophil\n\n[[anim:nain]]\n\n> เสริมนอกสไลด์: แอนติบอดีที่พบบ่อยใน NAIN คือต่อ HNA-1a, HNA-1b และ HNA-2 ทารกมักมาด้วยการติดเชื้อผิวหนังหรือสะดือ และภาวะนี้หายเองเมื่อ IgG ของแม่ถูกกำจัดหมด\n\n### FNHTR และ TRAIN\n1. **FNHTR** เกิดเมื่อแอนติบอดีของ **ผู้รับ** (ต่อ HLA หรือ HNA) จับเม็ดเลือดขาวที่ปนมาในถุงเลือด แล้วปล่อย cytokine ทำให้มีไข้\n2. **TRAIN** กลับทิศ: แอนติบอดีต่อ HNA ใน **พลาสมาผู้บริจาค** ไปทำลาย neutrophil ของผู้รับ เกิด neutropenia ชั่วคราว\n\n### TRALI\nแอนติบอดีต่อ HNA หรือ HLA ใน **พลาสมาผู้บริจาค** กระตุ้น neutrophil ของผู้รับที่ค้างอยู่ในหลอดเลือดฝอยปอด\n\n[[anim:trali]]\n\n> เสริมนอกสไลด์: แนวคิด **two-hit model** อธิบายว่าต้องมีทั้งภาวะของผู้ป่วยและแอนติบอดีในถุงเลือด แอนติบอดี **anti-HNA-3a** สัมพันธ์กับ TRALI ที่รุนแรงถึงเสียชีวิต การลดความเสี่ยงที่ใช้กันคือเลือกพลาสมาจากผู้บริจาคชาย หรือผู้บริจาคหญิงที่ตรวจไม่พบแอนติบอดีต่อ HLA/HNA\n\n### Transplantation\nสไลด์ระบุภาวะแทรกซ้อนในการปลูกถ่ายไว้เป็นหนึ่งในความสำคัญทางคลินิก เช่นแอนติบอดีต่อ HNA ในผู้ป่วยปลูกถ่ายเซลล์ต้นกำเนิดอาจทำให้ neutrophil ฟื้นช้าหรือ neutropenia หลังปลูกถ่าย (เสริมนอกสไลด์)",
+    "pearls": [
+     "Clinical relevance ของ HNA: NAIN, autoimmune neutropenia, transfusion complications และ transplantation",
+     "Transfusion complications จาก anti-HNA: FNHTR, TRAIN, TRALI",
+     "NAIN: IgG ของแม่ต่อ HNA จากพ่อ ผ่านรก หายเองเมื่อแอนติบอดีหมด",
+     "TRAIN และ TRALI: แอนติบอดีอยู่ในพลาสมาผู้บริจาค ส่วน FNHTR: แอนติบอดีอยู่ในผู้รับ",
+     "เสริม: anti-HNA-3a สัมพันธ์กับ TRALI รุนแรง"
+    ],
+    "mnem": [
+     {
+      "name": "ใครมีแอนติบอดี",
+      "what": "แยกภาวะจากแหล่งของแอนติบอดี",
+      "lines": [
+       [
+        "แม่",
+        "**NAIN** — IgG ผ่านรก"
+       ],
+       [
+        "ตัวเอง",
+        "**Autoimmune** neutropenia"
+       ],
+       [
+        "ผู้รับ",
+        "**FNHTR** — ไข้"
+       ],
+       [
+        "ผู้บริจาค",
+        "**TRAIN** (neutropenia) และ **TRALI** (ปอด)"
+       ]
+      ],
+      "note": "ถามตัวเองก่อนเสมอว่า แอนติบอดีอยู่ในตัวใคร และเซลล์เป้าหมายเป็นของใคร"
+     }
+    ],
+    "anims": {
+     "nain": {
+      "title": "NAIN จากต้นจนจบ",
+      "svg": "<svg viewBox=\"0 0 420 248\" role=\"img\" aria-label=\"กลไกของ neonatal alloimmune neutropenia\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\"><tspan x=\"10\" dy=\"0\">NAIN: IgG ของแม่ผ่านรกไปทำลาย neutrophil ทารก</tspan></text><rect x=\"10\" y=\"28\" width=\"165\" height=\"160\" rx=\"12\" class=\"sk\"/><rect x=\"185\" y=\"28\" width=\"22\" height=\"160\" rx=\"6\" class=\"ms\"/><rect x=\"217\" y=\"28\" width=\"193\" height=\"160\" rx=\"12\" class=\"ac\"/><text x=\"92\" y=\"48\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"92\" dy=\"0\">แม่</tspan><tspan x=\"92\" dy=\"1.25em\">HNA-1b/1b</tspan></text><text x=\"313\" y=\"48\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"313\" dy=\"0\">ทารก</tspan><tspan x=\"313\" dy=\"1.25em\">HNA-1a/1b</tspan></text><text x=\"196\" y=\"202\" class=\"mid xs mu\"><tspan x=\"196\" dy=\"0\">รก</tspan></text><g data-s=\"1\"><circle cx=\"258\" cy=\"104\" r=\"11\" class=\"bx\"/><circle cx=\"300\" cy=\"128\" r=\"11\" class=\"bx\"/><circle cx=\"345\" cy=\"100\" r=\"11\" class=\"bx\"/><circle cx=\"380\" cy=\"140\" r=\"11\" class=\"bx\"/><text x=\"258\" y=\"108\" class=\"mid xs\"><tspan x=\"258\" dy=\"0\">1a</tspan></text><text x=\"300\" y=\"132\" class=\"mid xs\"><tspan x=\"300\" dy=\"0\">1a</tspan></text><text x=\"345\" y=\"104\" class=\"mid xs\"><tspan x=\"345\" dy=\"0\">1a</tspan></text><text x=\"380\" y=\"144\" class=\"mid xs\"><tspan x=\"380\" dy=\"0\">1a</tspan></text><text x=\"313\" y=\"178\" class=\"mid xs\"><tspan x=\"313\" dy=\"0\">ได้ HNA-1a มาจากพ่อ</tspan></text></g><g data-s=\"2\"><line x1=\"250\" y1=\"160\" x2=\"150\" y2=\"160\" class=\"lms da\" marker-end=\"url(#ah-ms)\"/><path d=\"M45 118 L45 111 M45 111 L40.1 105.4 M45 111 L49.9 105.4\" class=\"lbad w2\"/><path d=\"M75 102 L75 95 M75 95 L70.1 89.4 M75 95 L79.9 89.4\" class=\"lbad w2\"/><path d=\"M108 124 L108 117 M108 117 L103.1 111.4 M108 117 L112.9 111.4\" class=\"lbad w2\"/><path d=\"M140 106 L140 99 M140 99 L135.1 93.4 M140 99 L144.9 93.4\" class=\"lbad w2\"/><text x=\"92\" y=\"140\" class=\"mid xs tbad\"><tspan x=\"92\" dy=\"0\">IgG anti-HNA-1a</tspan></text><text x=\"92\" y=\"178\" class=\"mid xs\"><tspan x=\"92\" dy=\"0\">เซลล์ทารกเข้ากระแสเลือดแม่</tspan></text></g><g data-s=\"3\"><line x1=\"150\" y1=\"80\" x2=\"238\" y2=\"80\" class=\"lbad w2\" marker-end=\"url(#ah-bad)\"/><text x=\"150\" y=\"72\" class=\"xs tbad\"><tspan x=\"150\" dy=\"0\">IgG ผ่านรก</tspan></text><path d=\"M267 95 L267 90 M267 90 L263.5 86.0 M267 90 L270.5 86.0\" class=\"lbad w2\"/><path d=\"M309 119 L309 114 M309 114 L305.5 110.0 M309 114 L312.5 110.0\" class=\"lbad w2\"/><path d=\"M354 91 L354 86 M354 86 L350.5 82.0 M354 86 L357.5 82.0\" class=\"lbad w2\"/><path d=\"M389 131 L389 126 M389 126 L385.5 122.0 M389 126 L392.5 122.0\" class=\"lbad w2\"/></g><g data-s=\"4\"><path d=\"M250 96 L266 112 M250 112 L266 96\" class=\"lbad w2\"/><path d=\"M292 120 L308 136 M292 136 L308 120\" class=\"lbad w2\"/><path d=\"M337 92 L353 108 M337 108 L353 92\" class=\"lbad w2\"/><path d=\"M372 132 L388 148 M372 148 L388 132\" class=\"lbad w2\"/><rect x=\"10\" y=\"198\" width=\"400\" height=\"44\" rx=\"6\" class=\"bad\"/><text x=\"210.0\" y=\"217.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210.0\" dy=\"0\">ทารก: neutropenia → ติดเชื้อที่ผิวหนัง สะดือ</tspan><tspan x=\"210.0\" dy=\"1.25em\">หายเองเมื่อ IgG แม่หมด รักษาด้วย G-CSF หรือยาปฏิชีวนะป้องกัน</tspan></text></g></svg>",
+      "steps": [
+       {
+        "t": "ทารกได้แอนติเจนจากพ่อ",
+        "cap": "แม่เป็น **HNA-1b/1b** พ่อมี HNA-1a ทารกจึงเป็น **HNA-1a/1b** neutrophil ของทารกมีแอนติเจนที่แม่ไม่มี"
+       },
+       {
+        "t": "แม่ถูกกระตุ้น",
+        "cap": "neutrophil ของทารกหลุดเข้ากระแสเลือดแม่ แม่สร้าง **IgG anti-HNA-1a** (alloantibody) เกิดได้ตั้งแต่ครรภ์แรก (เสริมนอกสไลด์)"
+       },
+       {
+        "t": "IgG ผ่านรก",
+        "cap": "IgG ของแม่ผ่านรกไปเคลือบ neutrophil ของทารกที่มี HNA-1a"
+       },
+       {
+        "t": "ทารก neutropenia",
+        "cap": "neutrophil ที่ถูกเคลือบถูกทำลาย ทารกแรกเกิดมี **neutropenia** เสี่ยงติดเชื้อ ภาวะนี้ **หายเองเมื่อแอนติบอดีของแม่หมดไป** ระหว่างนั้นให้ G-CSF หรือยาปฏิชีวนะป้องกันในรายไม่รุนแรง"
+       }
+      ]
+     },
+     "trali": {
+      "title": "TRALI แบบ two-hit",
+      "svg": "<svg viewBox=\"0 0 420 248\" role=\"img\" aria-label=\"กลไก TRALI แบบ two-hit\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\"><tspan x=\"10\" dy=\"0\">TRALI แบบ two-hit (เสริมนอกสไลด์)</tspan></text><rect x=\"10\" y=\"26\" width=\"400\" height=\"56\" rx=\"14\" class=\"bx\"/><text x=\"20\" y=\"42\" class=\"xs mu\"><tspan x=\"20\" dy=\"0\">ถุงลม (alveolus)</tspan></text><rect x=\"10\" y=\"100\" width=\"400\" height=\"70\" rx=\"10\" class=\"sk\"/><text x=\"20\" y=\"116\" class=\"xs mu\"><tspan x=\"20\" dy=\"0\">หลอดเลือดฝอยในปอด</tspan></text><g data-s=\"1\"><circle cx=\"120\" cy=\"142\" r=\"12\" class=\"ms\"/><circle cx=\"205\" cy=\"150\" r=\"12\" class=\"ms\"/><circle cx=\"285\" cy=\"140\" r=\"12\" class=\"ms\"/><text x=\"318\" y=\"140\" class=\"xs b tms\"><tspan x=\"318\" dy=\"0\">Hit 1</tspan><tspan x=\"318\" dy=\"1.25em\">primed</tspan></text></g><g data-s=\"2\"><path d=\"M40 150 L40 144 M40 144 L35.8 139.2 M40 144 L44.2 139.2\" class=\"lbad w2\"/><path d=\"M62 128 L62 122 M62 122 L57.8 117.2 M62 122 L66.2 117.2\" class=\"lbad w2\"/><path d=\"M80 156 L80 150 M80 150 L75.8 145.2 M80 150 L84.2 145.2\" class=\"lbad w2\"/><line x1=\"90\" y1=\"140\" x2=\"104\" y2=\"140\" class=\"lbad\" marker-end=\"url(#ah-bad)\"/><text x=\"10\" y=\"188\" class=\"xs tbad\"><tspan x=\"10\" dy=\"0\">Hit 2: anti-HNA / anti-HLA จากพลาสมาผู้บริจาค</tspan></text></g><g data-s=\"3\"><path d=\"M114 130 L114 126 M114 126 L111.2 122.8 M114 126 L116.8 122.8\" class=\"lbad w2\"/><line x1=\"133\" y1=\"132\" x2=\"139\" y2=\"126\" class=\"lbad\"/><line x1=\"135\" y1=\"142\" x2=\"143\" y2=\"142\" class=\"lbad\"/><line x1=\"133\" y1=\"152\" x2=\"139\" y2=\"158\" class=\"lbad\"/><path d=\"M199 138 L199 134 M199 134 L196.2 130.8 M199 134 L201.8 130.8\" class=\"lbad w2\"/><line x1=\"218\" y1=\"140\" x2=\"224\" y2=\"134\" class=\"lbad\"/><line x1=\"220\" y1=\"150\" x2=\"228\" y2=\"150\" class=\"lbad\"/><line x1=\"218\" y1=\"160\" x2=\"224\" y2=\"166\" class=\"lbad\"/><path d=\"M279 128 L279 124 M279 124 L276.2 120.8 M279 124 L281.8 120.8\" class=\"lbad w2\"/><line x1=\"298\" y1=\"130\" x2=\"304\" y2=\"124\" class=\"lbad\"/><line x1=\"300\" y1=\"140\" x2=\"308\" y2=\"140\" class=\"lbad\"/><line x1=\"298\" y1=\"150\" x2=\"304\" y2=\"156\" class=\"lbad\"/><text x=\"10\" y=\"204\" class=\"xs\"><tspan x=\"10\" dy=\"0\">neutrophil ถูกกระตุ้น ปล่อย ROS, protease → ผนังหลอดเลือดเสียหาย</tspan></text></g><g data-s=\"4\"><line x1=\"150\" y1=\"100\" x2=\"150\" y2=\"72\" class=\"lwa w2\" marker-end=\"url(#ah-wa)\"/><line x1=\"240\" y1=\"100\" x2=\"240\" y2=\"72\" class=\"lwa w2\" marker-end=\"url(#ah-wa)\"/><line x1=\"330\" y1=\"100\" x2=\"330\" y2=\"72\" class=\"lwa w2\" marker-end=\"url(#ah-wa)\"/><circle cx=\"170\" cy=\"62\" r=\"3\" class=\"waf\"/><circle cx=\"262\" cy=\"56\" r=\"3\" class=\"waf\"/><circle cx=\"352\" cy=\"64\" r=\"3\" class=\"waf\"/><circle cx=\"200\" cy=\"50\" r=\"3\" class=\"waf\"/><rect x=\"10\" y=\"212\" width=\"400\" height=\"30\" rx=\"6\" class=\"bad\"/><text x=\"210.0\" y=\"230.8\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210.0\" dy=\"0\">น้ำรั่วเข้าถุงลม → pulmonary edema ที่ไม่ได้มาจากหัวใจ ภายใน 6 ชม.</tspan></text></g></svg>",
+      "steps": [
+       {
+        "t": "Hit 1 จากตัวผู้ป่วย",
+        "cap": "ภาวะพื้นฐานของผู้ป่วย เช่น sepsis หรือการผ่าตัดใหญ่ ทำให้ neutrophil อยู่ในสภาพ **primed** และไปเกาะค้างในหลอดเลือดฝอยปอด (เสริมนอกสไลด์)"
+       },
+       {
+        "t": "Hit 2 จากถุงเลือด",
+        "cap": "พลาสมาของผู้บริจาคมี **anti-HNA** หรือ **anti-HLA** (มักจากผู้บริจาคหญิงที่เคยตั้งครรภ์ — เสริม) ไหลเข้ามา"
+       },
+       {
+        "t": "neutrophil ถูกกระตุ้น",
+        "cap": "แอนติบอดีจับ neutrophil ของผู้รับ เซลล์ปล่อย reactive oxygen species และ protease ทำลาย endothelium"
+       },
+       {
+        "t": "ปอดบวมน้ำ",
+        "cap": "หลอดเลือดรั่ว น้ำเข้าถุงลม เกิด **non-cardiogenic pulmonary edema** ภายใน 6 ชั่วโมงหลังให้เลือด (เสริม: anti-HNA-3a สัมพันธ์กับ TRALI รุนแรงถึงเสียชีวิต)"
+       }
+      ]
+     }
+    },
+    "items": [
+     {
+      "id": "N02-1",
+      "kind": "mcq",
+      "stem": "ข้อใดอธิบายกลไกของ neonatal alloimmune neutropenia (NAIN) ได้ถูกต้องที่สุด",
+      "choices": [
+       "แม่สร้าง IgM ต่อ HNA ของทารก แล้ว IgM ผ่านรกไปทำลาย neutrophil",
+       "แม่สร้าง IgG ต่อ HNA ที่ทารกได้รับจากพ่อ แล้ว IgG ผ่านรกไปทำลาย neutrophil ทารก",
+       "ทารกสร้าง autoantibody ต่อ neutrophil ของตนเองตั้งแต่ในครรภ์",
+       "แอนติบอดีต่อ HNA ในพลาสมาผู้บริจาคทำลาย neutrophil ของทารก",
+       "ทารกขาด complement จึงสร้าง neutrophil ได้น้อย"
+      ],
+      "answer": 1,
+      "explain": "NAIN เป็น **alloimmune**: แม่ไม่มีแอนติเจนที่ทารกได้จากพ่อ จึงสร้าง **IgG** ซึ่งผ่านรกได้ไปเคลือบและทำลาย neutrophil ทารก\n- IgM ผ่านรกไม่ได้\n- autoantibody ของตนเองคือ autoimmune neutropenia\n- แอนติบอดีจากพลาสมาผู้บริจาคคือ TRAIN\n- การขาด complement ไม่ใช่กลไกนี้",
+      "pearl": "NAIN = IgG แม่ต่อ HNA จากพ่อ ผ่านรก",
+      "topic": "NAIN mechanism",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.2"
+      ]
+     },
+     {
+      "id": "N02-2",
+      "kind": "mcq",
+      "stem": "ผู้ป่วยมี neutropenia ชั่วคราวหลังได้รับ FFP พบว่าพลาสมาผู้บริจาคมี anti-HNA-1b และผู้ป่วยเป็น HNA-1b บวก ภาวะนี้คืออะไร",
+      "choices": [
+       "Neonatal alloimmune neutropenia",
+       "Autoimmune neutropenia",
+       "Febrile non-haemolytic transfusion reaction",
+       "Post-transfusion purpura",
+       "Transfusion-related alloimmune neutropenia (TRAIN)"
+      ],
+      "answer": 4,
+      "explain": "**TRAIN** เกิดเมื่อแอนติบอดีต่อ HNA ใน **พลาสมาผู้บริจาค** ไปจับและทำลาย neutrophil ของผู้รับที่มีแอนติเจนนั้น เกิด neutropenia ชั่วคราว\n- NAIN เกิดในทารกจาก IgG ของแม่\n- autoimmune neutropenia เป็นแอนติบอดีของผู้ป่วยเอง\n- FNHTR เป็นแอนติบอดีของผู้รับต่อเม็ดเลือดขาวผู้บริจาค อาการเด่นคือไข้\n- PTP เป็นเรื่องเกล็ดเลือด (HPA)",
+      "pearl": "แอนติบอดีอยู่ในพลาสมาผู้บริจาค → TRAIN / TRALI",
+      "topic": "TRAIN",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.2"
+      ]
+     },
+     {
+      "id": "N02-3",
+      "kind": "mcq",
+      "stem": "ผู้ป่วยหลังผ่าตัดใหญ่หายใจลำบาก ออกซิเจนต่ำ ภาพรังสีปอดมี infiltrate ทั้งสองข้างภายใน 2 ชั่วโมงหลังได้ FFP จากผู้บริจาคหญิงที่ตั้งครรภ์หลายครั้ง ไม่มีภาวะน้ำเกิน ภาวะที่น่าจะเป็นที่สุดคืออะไร",
+      "choices": [
+       "TACO จากปริมาณน้ำที่ได้รับมากเกินไป",
+       "FNHTR จากแอนติบอดีของผู้รับต่อเม็ดเลือดขาว",
+       "TRALI จากแอนติบอดีต่อ HNA หรือ HLA ในพลาสมาผู้บริจาค",
+       "Anaphylaxis จาก anti-IgA ของผู้รับ",
+       "TRAIN จาก anti-HNA ในพลาสมาผู้บริจาค"
+      ],
+      "answer": 2,
+      "explain": "อาการปอดบวมน้ำเฉียบพลันใน 6 ชั่วโมงโดย **ไม่มีภาวะน้ำเกิน** หลังได้พลาสมาจาก **ผู้บริจาคหญิงที่ตั้งครรภ์หลายครั้ง** (มีโอกาสมี anti-HLA/anti-HNA) เข้ากับ **TRALI** และการผ่าตัดใหญ่เป็น first hit\n- TACO ต้องมีภาวะน้ำเกิน\n- FNHTR อาการเด่นคือไข้ ไม่ใช่ปอดบวมน้ำ\n- anaphylaxis มีผื่น บวม ความดันต่ำ หลอดลมตีบ\n- TRAIN ทำให้ neutropenia ไม่ใช่ปอดบวมน้ำ",
+      "pearl": "ปอดบวมน้ำใน 6 ชม. ไม่มีน้ำเกิน + พลาสมาหญิงตั้งครรภ์หลายครั้ง = TRALI",
+      "topic": "TRALI",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.2"
+      ]
+     },
+     {
+      "id": "N02-4",
+      "kind": "mcq",
+      "stem": "แอนติบอดีที่เกี่ยวข้องกับ febrile non-haemolytic transfusion reaction (FNHTR) ตามกลไกคลาสสิกมาจากใครและไปทำปฏิกิริยากับอะไร",
+      "choices": [
+       "แอนติบอดีของผู้รับ ทำปฏิกิริยากับเม็ดเลือดขาวที่ปนมาในถุงเลือด",
+       "แอนติบอดีของผู้บริจาค ทำปฏิกิริยากับ neutrophil ของผู้รับในปอด",
+       "แอนติบอดีของแม่ ทำปฏิกิริยากับ neutrophil ทารก",
+       "แอนติบอดีของผู้รับ ทำปฏิกิริยากับ IgA ในพลาสมาผู้บริจาค",
+       "แอนติบอดีของผู้บริจาค ทำปฏิกิริยากับเกล็ดเลือดของผู้รับ"
+      ],
+      "answer": 0,
+      "explain": "ใน **FNHTR** ผู้รับที่เคยถูกกระตุ้น (ตั้งครรภ์ ให้เลือดซ้ำ) มีแอนติบอดีต่อ HLA หรือ HNA ไปจับ **เม็ดเลือดขาวของผู้บริจาค** ทำให้ปล่อย cytokine และมีไข้\n- แอนติบอดีผู้บริจาคต่อ neutrophil ผู้รับในปอด = TRALI\n- แอนติบอดีแม่ต่อ neutrophil ทารก = NAIN\n- ผู้รับต่อ IgA = anaphylaxis\n- ผู้บริจาคต่อเกล็ดเลือดผู้รับเป็นเรื่องของ HPA",
+      "pearl": "FNHTR: Ab ผู้รับ → WBC ผู้บริจาค → ไข้",
+      "topic": "FNHTR",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.2"
+      ]
+     },
+     {
+      "id": "N02-5",
+      "kind": "mcq",
+      "stem": "ในแนวคิด two-hit model ของ TRALI (เสริมนอกสไลด์) ข้อใดจัดเป็น second hit",
+      "choices": [
+       "sepsis ที่ผู้ป่วยเป็นอยู่ก่อนให้เลือด",
+       "การผ่าตัดใหญ่ที่ทำให้ neutrophil อยู่ในสภาพ primed",
+       "แอนติบอดีต่อ HNA หรือ HLA ในพลาสมาของผู้บริจาค",
+       "การเกาะของ neutrophil ในหลอดเลือดฝอยปอดก่อนได้เลือด",
+       "ภาวะหัวใจล้มเหลวที่ทำให้ปอดคั่งน้ำ"
+      ],
+      "answer": 2,
+      "explain": "**First hit** คือภาวะของผู้ป่วยเอง (sepsis ผ่าตัด) ที่ทำให้ neutrophil primed และค้างในปอด **second hit** คือสิ่งที่มากับถุงเลือด โดยเฉพาะ **anti-HNA/anti-HLA** ในพลาสมาผู้บริจาค\n- sepsis การผ่าตัด และ neutrophil ที่เกาะผนังหลอดเลือดอยู่แล้ว เป็นส่วนของ first hit\n- หัวใจล้มเหลวเป็น cardiogenic edema ไม่ใช่ TRALI",
+      "pearl": "Hit 1 = ผู้ป่วย, Hit 2 = ถุงเลือด",
+      "topic": "Two-hit",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.2"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "n-03",
+    "title": "วิธีตรวจแอนติบอดีและแอนติเจนของ granulocyte: GAT, GIFT, MAIGA, MPHA",
+    "summary": "ISBT GIWP แนะนำคัดกรองด้วย GAT ร่วมกับ GIFT และหาชนิดด้วย MAIGA ส่วน MPHA ใช้แอนติเจนที่สกัดจากผู้บริจาคหลายรายเคลือบหลุม แต่ละวิธีอ่านผลต่างกัน",
+    "minutes": 12,
+    "source": "สไลด์ HNA & plasma protein หน้า 7–14",
+    "nl": [
+     "2.3"
+    ],
+    "md": "### ปัญหาของการตรวจ HNA phenotype\n1. การตรวจ phenotyping ของ HNA ใช้ **alloantibody** ที่ทราบความจำเพาะมาทดสอบด้วยวิธี **granulocyte agglutination test (GAT)** หรือ **granulocyte immunofluorescence test (GIFT)**\n2. ปัญหาหลักคือ **ขาดแอนติบอดีที่จำเพาะต่อ HNA** บางชนิด เช่น anti-HNA-4a หรือ anti-HNA-5a\n3. ทางแก้ในปัจจุบันคือผลิต **monoclonal antibody** ต่อ **HNA-1a, HNA-1b และ HNA-2a** เพื่อตรวจด้วย **flow cytometry**\n\n### คำแนะนำของ ISBT Granulocyte Immunobiology Working Party (GIWP)\n1. **คัดกรอง** แอนติบอดีต่อเม็ดเลือดขาวด้วย **GAT ร่วมกับ GIFT**\n2. **หาชนิด (specificity)** ของแอนติบอดีด้วย **MAIGA** (monoclonal antibody-specific immobilization of granulocyte antigen)\n\n### 4 วิธีตรวจแอนติบอดีต่อ granulocyte\n| วิธี | ส่วนประกอบ | อ่านผล | จุดเด่น |\n|---|---|---|---|\n| **GAT** | known granulocytes + serum ที่จะทดสอบ | เซลล์จับกลุ่มกันใต้กล้อง | ตรวจแอนติบอดีที่ทำให้เกิด agglutination |\n| **GIFT** | known granulocytes + serum + **anti-Ig-FITC** | เรืองแสงด้วยกล้องฟลูออเรสเซนต์หรือ flow cytometry | ไว ตรวจแอนติบอดีที่จับผิวเซลล์ได้ทั่วไป |\n| **MAIGA** | granulocyte + serum + mouse mAb ต่อ glycoprotein → lysate → หลุมเคลือบ goat anti-mouse → anti-human IgG ติดเอนไซม์ | สีแบบ ELISA | บอกได้ว่าแอนติบอดีจับ glycoprotein ใด แยกจาก anti-HLA ได้ |\n| **MPHA** | หลุมเคลือบแอนติเจนที่สกัดจาก granulocyte + serum + indicator RBC | RBC แผ่ = บวก กองเป็นจุด = ลบ | อ่านด้วยตา ทดสอบกับแผงผู้บริจาคหลายรายพร้อมกัน |\n\n[[fig:methods]]\n\n### MAIGA ทีละขั้น\n[[anim:maiga]]\n\n### ข้อควรระวังในการแปลผล (เสริมนอกสไลด์)\n1. granulocyte มี **HLA class I** บนผิวด้วย ผลบวกใน GAT หรือ GIFT จึงอาจมาจาก **anti-HLA** ไม่ใช่ anti-HNA\n2. วิธีแยกคือใช้ **MAIGA** หรือ **ดูดซับ anti-HLA ออกก่อน** (HLA antibody-adsorbed serum) แล้วทดสอบซ้ำ\n3. GAT ต้องใช้ granulocyte สดที่แยกในวันทดสอบ ส่วน GIFT มักใช้เซลล์ที่ fix ด้วย paraformaldehyde",
+    "pearls": [
+     "Phenotyping ขาด antisera (anti-HNA-4a, -5a) → ใช้ mAb ต่อ HNA-1a, 1b, 2a ด้วย flow cytometry",
+     "ISBT GIWP: คัดกรอง GAT + GIFT, หาชนิด MAIGA",
+     "GAT = known granulocytes + serum ดู agglutination",
+     "GIFT = known granulocytes + serum + anti-Ig-FITC",
+     "MPHA: RBC แผ่ = บวก, กองเป็นกระดุม = ลบ"
+    ],
+    "mnem": [
+     {
+      "name": "GG-M",
+      "what": "ลำดับการตรวจแอนติบอดีต่อ granulocyte",
+      "lines": [
+       [
+        "G",
+        "**GAT** คัดกรอง — ดูการจับกลุ่ม"
+       ],
+       [
+        "G",
+        "**GIFT** คัดกรอง — ดูการเรืองแสง"
+       ],
+       [
+        "M",
+        "**MAIGA** หาชนิด — จับเฉพาะ glycoprotein"
+       ]
+      ],
+      "note": "สอง G คัดกรองคู่กัน แล้ว M บอกชื่อแอนติบอดี"
+     }
+    ],
+    "figs": {
+     "methods": {
+      "title": "ชั้นปฏิกิริยาของ 4 วิธีตรวจ",
+      "cap": "อ่านจากล่างขึ้นบน: **GAT** ใช้เพียงเซลล์กับซีรัม ดูการจับกลุ่ม **GIFT** เพิ่ม anti-Ig-FITC **MAIGA** สร้าง sandwich 5 ชั้นที่ล็อกไว้กับ glycoprotein ชนิดเดียว จึงบอกความจำเพาะได้ **MPHA** เคลือบแอนติเจนที่สกัดไว้ในหลุม แล้วใช้ sheep RBC ที่เคลือบ anti-human IgG เป็นตัวบอกผล",
+      "svg": "<svg viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"เปรียบเทียบชั้นปฏิกิริยาของ GAT GIFT MAIGA และ MPHA\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"56\" y=\"22\" class=\"mid b\" style=\"font-size:13px\"><tspan x=\"56\" dy=\"0\">GAT</tspan></text><text x=\"56\" y=\"38\" class=\"mid xs mu\"><tspan x=\"56\" dy=\"0\">คัดกรอง</tspan></text><rect x=\"10\" y=\"170\" width=\"92\" height=\"28\" rx=\"6\" class=\"sk\"/><text x=\"56.0\" y=\"181.3\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"56.0\" dy=\"0\">granulocyte</tspan><tspan x=\"56.0\" dy=\"1.25em\">ทราบชนิด</tspan></text><rect x=\"10\" y=\"140\" width=\"92\" height=\"28\" rx=\"6\" class=\"bad\"/><text x=\"56.0\" y=\"157.6\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"56.0\" dy=\"0\">ซีรัมผู้ป่วย</tspan></text><rect x=\"10\" y=\"208\" width=\"92\" height=\"36\" rx=\"6\" class=\"ok\"/><text x=\"56.0\" y=\"223.3\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"56.0\" dy=\"0\">อ่าน: เซลล์</tspan><tspan x=\"56.0\" dy=\"1.25em\">จับกลุ่ม</tspan></text><text x=\"159\" y=\"22\" class=\"mid b\" style=\"font-size:13px\"><tspan x=\"159\" dy=\"0\">GIFT</tspan></text><text x=\"159\" y=\"38\" class=\"mid xs mu\"><tspan x=\"159\" dy=\"0\">คัดกรอง</tspan></text><rect x=\"113\" y=\"170\" width=\"92\" height=\"28\" rx=\"6\" class=\"sk\"/><text x=\"159.0\" y=\"181.3\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"159.0\" dy=\"0\">granulocyte</tspan><tspan x=\"159.0\" dy=\"1.25em\">(fix)</tspan></text><rect x=\"113\" y=\"140\" width=\"92\" height=\"28\" rx=\"6\" class=\"bad\"/><text x=\"159.0\" y=\"157.6\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"159.0\" dy=\"0\">ซีรัมผู้ป่วย</tspan></text><rect x=\"113\" y=\"110\" width=\"92\" height=\"28\" rx=\"6\" class=\"ac\"/><text x=\"159.0\" y=\"121.3\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"159.0\" dy=\"0\">anti-Ig</tspan><tspan x=\"159.0\" dy=\"1.25em\">-FITC</tspan></text><rect x=\"113\" y=\"208\" width=\"92\" height=\"36\" rx=\"6\" class=\"ok\"/><text x=\"159.0\" y=\"223.3\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"159.0\" dy=\"0\">อ่าน: เรืองแสง</tspan><tspan x=\"159.0\" dy=\"1.25em\">กล้อง / flow</tspan></text><text x=\"262\" y=\"22\" class=\"mid b\" style=\"font-size:13px\"><tspan x=\"262\" dy=\"0\">MAIGA</tspan></text><text x=\"262\" y=\"38\" class=\"mid xs mu\"><tspan x=\"262\" dy=\"0\">ระบุชนิด</tspan></text><rect x=\"216\" y=\"170\" width=\"92\" height=\"28\" rx=\"6\" class=\"wa\"/><text x=\"262.0\" y=\"181.3\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"262.0\" dy=\"0\">goat</tspan><tspan x=\"262.0\" dy=\"1.25em\">anti-mouse</tspan></text><rect x=\"216\" y=\"140\" width=\"92\" height=\"28\" rx=\"6\" class=\"wa\"/><text x=\"262.0\" y=\"151.3\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"262.0\" dy=\"0\">mAb หนู</tspan><tspan x=\"262.0\" dy=\"1.25em\">ต่อ GP</tspan></text><rect x=\"216\" y=\"110\" width=\"92\" height=\"28\" rx=\"6\" class=\"ok\"/><text x=\"262.0\" y=\"127.6\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"262.0\" dy=\"0\">glycoprotein</tspan></text><rect x=\"216\" y=\"80\" width=\"92\" height=\"28\" rx=\"6\" class=\"bad\"/><text x=\"262.0\" y=\"97.6\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"262.0\" dy=\"0\">Ab ผู้ป่วย</tspan></text><rect x=\"216\" y=\"50\" width=\"92\" height=\"28\" rx=\"6\" class=\"ac\"/><text x=\"262.0\" y=\"61.4\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"262.0\" dy=\"0\">anti-human</tspan><tspan x=\"262.0\" dy=\"1.25em\">IgG-HRP</tspan></text><rect x=\"216\" y=\"208\" width=\"92\" height=\"36\" rx=\"6\" class=\"ok\"/><text x=\"262.0\" y=\"223.3\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"262.0\" dy=\"0\">อ่าน: สี ELISA</tspan><tspan x=\"262.0\" dy=\"1.25em\">แยก GP ได้</tspan></text><text x=\"365\" y=\"22\" class=\"mid b\" style=\"font-size:13px\"><tspan x=\"365\" dy=\"0\">MPHA</tspan></text><text x=\"365\" y=\"38\" class=\"mid xs mu\"><tspan x=\"365\" dy=\"0\">แผงผู้บริจาค</tspan></text><rect x=\"319\" y=\"170\" width=\"92\" height=\"28\" rx=\"6\" class=\"sk\"/><text x=\"365.0\" y=\"181.3\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"365.0\" dy=\"0\">หลุม + แอนติเจน</tspan><tspan x=\"365.0\" dy=\"1.25em\">ที่สกัด</tspan></text><rect x=\"319\" y=\"140\" width=\"92\" height=\"28\" rx=\"6\" class=\"bad\"/><text x=\"365.0\" y=\"157.6\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"365.0\" dy=\"0\">ซีรัมผู้ป่วย</tspan></text><rect x=\"319\" y=\"110\" width=\"92\" height=\"28\" rx=\"6\" class=\"ac\"/><text x=\"365.0\" y=\"121.3\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"365.0\" dy=\"0\">sheep RBC</tspan><tspan x=\"365.0\" dy=\"1.25em\">+ anti-IgG</tspan></text><rect x=\"319\" y=\"208\" width=\"92\" height=\"36\" rx=\"6\" class=\"ok\"/><text x=\"365.0\" y=\"223.3\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"365.0\" dy=\"0\">อ่าน: RBC แผ่</tspan><tspan x=\"365.0\" dy=\"1.25em\">= บวก</tspan></text><text x=\"210\" y=\"202\" class=\"mid xs mu\"><tspan x=\"210\" dy=\"0\">ชั้นปฏิกิริยา เรียงจากล่างขึ้นบน</tspan></text></svg>"
+     }
+    },
+    "anims": {
+     "maiga": {
+      "title": "MAIGA: ทำไมจึงแยก anti-HLA ออกได้",
+      "svg": "<svg viewBox=\"0 0 420 248\" role=\"img\" aria-label=\"ขั้นตอนของ MAIGA\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\"><tspan x=\"10\" dy=\"0\">MAIGA: ตรวจเฉพาะ glycoprotein ที่ mAb เลือก</tspan></text><circle cx=\"95\" cy=\"122\" r=\"58\" class=\"sk\"/><text x=\"95\" y=\"170\" class=\"mid xs mu\"><tspan x=\"95\" dy=\"0\">granulocyte</tspan></text><rect x=\"91\" y=\"40\" width=\"8\" height=\"24\" rx=\"3\" class=\"ok\"/><rect x=\"122\" y=\"70\" width=\"8\" height=\"16\" rx=\"3\" class=\"ms\"/><text x=\"150\" y=\"72\" class=\"xs tms\"><tspan x=\"150\" dy=\"0\">HLA</tspan></text><text x=\"60\" y=\"44\" class=\"mid xs tok\"><tspan x=\"60\" dy=\"0\">GP</tspan></text><g data-s=\"1\"><path d=\"M95 40 L95 33 M95 33 L90.1 27.4 M95 33 L99.9 27.4\" class=\"lbad w2\"/><path d=\"M126 70 L126 64 M126 64 L121.8 59.2 M126 64 L130.2 59.2\" class=\"lbad w2\"/><text x=\"95\" y=\"196\" class=\"mid xs\"><tspan x=\"95\" dy=\"0\">1 ซีรัม: Ab จับ GP และ HLA</tspan></text></g><g data-s=\"2\"><path d=\"M91 54 L85 54 M85 54 L80.2 49.8 M85 54 L80.2 58.2\" class=\"lwa w2\"/><text x=\"60\" y=\"60\" class=\"mid xs twa\"><tspan x=\"60\" dy=\"0\">mAb</tspan></text><text x=\"95\" y=\"212\" class=\"mid xs twa\"><tspan x=\"95\" dy=\"0\">2 เติม mAb หนูต่อ GP</tspan></text></g><g data-s=\"3\"><line x1=\"160\" y1=\"122\" x2=\"226\" y2=\"122\" class=\"ln\" marker-end=\"url(#ah)\"/><text x=\"193\" y=\"114\" class=\"mid xs\"><tspan x=\"193\" dy=\"0\">ล้าง → lyse</tspan></text></g><path d=\"M240 60 L240 200 Q240 216 256 216 L374 216 Q390 216 390 200 L390 60\" class=\"ln w2\"/><text x=\"315\" y=\"52\" class=\"mid xs mu\"><tspan x=\"315\" dy=\"0\">หลุม microplate</tspan></text><g data-s=\"4\"><rect x=\"260\" y=\"188\" width=\"110\" height=\"22\" rx=\"6\" class=\"wa\"/><text x=\"315.0\" y=\"202.6\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"315.0\" dy=\"0\">goat anti-mouse</tspan></text><rect x=\"260\" y=\"164\" width=\"110\" height=\"22\" rx=\"6\" class=\"wa\"/><text x=\"315.0\" y=\"178.6\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"315.0\" dy=\"0\">mAb หนู</tspan></text><rect x=\"260\" y=\"140\" width=\"110\" height=\"22\" rx=\"6\" class=\"ok\"/><text x=\"315.0\" y=\"154.6\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"315.0\" dy=\"0\">GP (เช่น CD16)</tspan></text><rect x=\"260\" y=\"116\" width=\"110\" height=\"22\" rx=\"6\" class=\"bad\"/><text x=\"315.0\" y=\"130.6\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"315.0\" dy=\"0\">anti-HNA ผู้ป่วย</tspan></text><text x=\"315\" y=\"236\" class=\"mid xs tms\"><tspan x=\"315\" dy=\"0\">HLA ไม่มี mAb จับ → ถูกล้างทิ้ง</tspan></text></g><g data-s=\"5\"><rect x=\"260\" y=\"88\" width=\"110\" height=\"24\" rx=\"6\" class=\"ac\"/><text x=\"315.0\" y=\"103.6\" class=\"mid\" style=\"font-size:10px\"><tspan x=\"315.0\" dy=\"0\">anti-human IgG-HRP</tspan></text><text x=\"315\" y=\"78\" class=\"mid xs b tac\"><tspan x=\"315\" dy=\"0\">เกิดสี = บวก</tspan></text></g></svg>",
+      "steps": [
+       {
+        "t": "บ่ม granulocyte กับซีรัม",
+        "cap": "นำ granulocyte ที่ **ทราบชนิดแอนติเจน** มาบ่มกับซีรัมผู้ป่วย แอนติบอดีจะจับทั้ง glycoprotein ที่มี HNA และ **HLA class I** บนผิวเซลล์"
+       },
+       {
+        "t": "เติม monoclonal antibody",
+        "cap": "ล้างแล้วเติม **mouse mAb** ที่จำเพาะต่อ glycoprotein เป้าหมาย เช่น anti-CD16 (HNA-1) เกิด **trimolecular complex**: mAb–GP–Ab ผู้ป่วย"
+       },
+       {
+        "t": "ละลายเซลล์",
+        "cap": "ล้างส่วนเกินออกแล้ว **lyse** เซลล์ให้ complex หลุดออกมาอยู่ในสารละลาย"
+       },
+       {
+        "t": "จับด้วยหลุมเคลือบ",
+        "cap": "ใส่ lysate ลงหลุมที่เคลือบ **goat anti-mouse IgG** หลุมจะดึงเฉพาะ complex ที่มี mAb หนู ส่วน HLA ที่ไม่มี mAb จับจะถูกล้างทิ้ง"
+       },
+       {
+        "t": "ตรวจด้วยเอนไซม์",
+        "cap": "เติม **HRP-labeled anti-human IgG** และ substrate ถ้าเกิดสี แปลว่าผู้ป่วยมีแอนติบอดีต่อ **glycoprotein นั้นจริง** จึงระบุชนิดได้และไม่ถูก anti-HLA รบกวน"
+       }
+      ]
+     }
+    },
+    "items": [
+     {
+      "id": "N03-1",
+      "kind": "mcq",
+      "stem": "ISBT Granulocyte Immunobiology Working Party แนะนำให้ใช้วิธีใดคัดกรอง และวิธีใดหาชนิดของแอนติบอดีต่อ granulocyte",
+      "choices": [
+       "คัดกรองด้วย MAIGA แล้วหาชนิดด้วย GAT",
+       "คัดกรองด้วย PCR-SSP แล้วหาชนิดด้วย GIFT",
+       "คัดกรองด้วย MPHA อย่างเดียว ไม่ต้องหาชนิด",
+       "คัดกรองด้วย GIFT แล้วหาชนิดด้วย PCR-RFLP",
+       "คัดกรองด้วย GAT ร่วมกับ GIFT แล้วหาชนิดด้วย MAIGA"
+      ],
+      "answer": 4,
+      "explain": "GIWP แนะนำ **GAT + GIFT** สำหรับคัดกรอง เพราะเสริมกัน (GAT ดีกับแอนติบอดีที่ agglutinate, GIFT ไวกับแอนติบอดีที่จับผิวเซลล์) แล้วใช้ **MAIGA** เพื่อบอกว่าแอนติบอดีจับ glycoprotein ใด\n- MAIGA ไม่ใช่วิธีคัดกรอง และ GAT บอกชนิดไม่ได้ชัด\n- PCR-SSP และ PCR-RFLP ตรวจ **แอนติเจน (genotype)** ไม่ใช่แอนติบอดี\n- MPHA ใช้ได้แต่ไม่ใช่ข้อแนะนำหลักของ GIWP",
+      "pearl": "คัดกรอง GAT + GIFT → ระบุ MAIGA",
+      "topic": "ISBT GIWP",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     },
+     {
+      "id": "N03-2",
+      "kind": "mcq",
+      "stem": "ใน granulocyte immunofluorescence test (GIFT) สารที่ใช้ตรวจจับแอนติบอดีที่จับบน granulocyte คืออะไร",
+      "choices": [
+       "sheep RBC ที่เคลือบ rabbit F(ab')2 anti-human IgG",
+       "anti-human Ig ที่ติดฉลาก FITC",
+       "goat anti-mouse IgG ที่เคลือบบนหลุม",
+       "complement ของกระต่ายและสีย้อม eosin",
+       "primer ที่จำเพาะต่ออัลลีล"
+      ],
+      "answer": 1,
+      "explain": "GIFT = known granulocytes + serum + **anti-Ig-FITC** แล้วอ่านการเรืองแสงด้วยกล้องฟลูออเรสเซนต์หรือ flow cytometry\n- sheep RBC เคลือบ anti-IgG เป็น indicator ของ **MPHA**\n- goat anti-mouse IgG คือหลุมจับของ **MAIGA**\n- complement + eosin เป็นหลักของ cytotoxicity test\n- primer จำเพาะอัลลีลคือ **PCR-SSP**",
+      "pearl": "GIFT = FITC เรืองแสง",
+      "topic": "GIFT",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     },
+     {
+      "id": "N03-3",
+      "kind": "mcq",
+      "stem": "ในการทดสอบ mixed passive hemagglutination (MPHA) ผลบวกมีลักษณะอย่างไร",
+      "choices": [
+       "indicator RBC กองเป็นจุดกระดุมที่ก้นหลุม",
+       "granulocyte จับกลุ่มกันเห็นใต้กล้อง",
+       "เกิดการเรืองแสงสีเขียวบนผิวเซลล์",
+       "indicator RBC แผ่กระจายเต็มก้นหลุม",
+       "เกิดสีเหลืองส้มจาก OPD substrate"
+      ],
+      "answer": 3,
+      "explain": "ใน MPHA ถ้ามีแอนติบอดีจับแอนติเจนที่เคลือบหลุม indicator RBC ที่เคลือบ anti-human IgG จะจับแอนติบอดีนั้นและ **แผ่เต็มหลุม** ถ้าไม่มีแอนติบอดี RBC จะ **ไหลลงกองเป็นจุดกลางหลุม** (ผลลบ)\n- เซลล์จับกลุ่มใต้กล้องคือ GAT\n- การเรืองแสงคือ GIFT\n- สีจาก substrate คือวิธีแบบ ELISA เช่น MAIGA",
+      "pearl": "MPHA: แผ่ = บวก, กระดุม = ลบ",
+      "topic": "MPHA reading",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     },
+     {
+      "id": "N03-4",
+      "kind": "mcq",
+      "stem": "เหตุใด MAIGA จึงแยกแอนติบอดีต่อ HNA ออกจาก anti-HLA ได้ดีกว่า GIFT",
+      "choices": [
+       "หลุมดึงเฉพาะ complex ที่มี mouse mAb ต่อ glycoprotein เป้าหมาย แอนติบอดีที่จับ HLA จึงถูกล้างทิ้ง",
+       "MAIGA ใช้ granulocyte ที่ไม่มี HLA class I บนผิว",
+       "MAIGA ใช้ complement ทำลายเซลล์ที่มี HLA ก่อน",
+       "MAIGA ตรวจระดับ DNA จึงไม่ถูก HLA รบกวน",
+       "MAIGA ใช้ IgM แทน IgG จึงไม่จับ HLA"
+      ],
+      "answer": 0,
+      "explain": "ใน MAIGA mouse mAb จับ glycoprotein ที่เลือก (เช่น CD16) เกิด complex mAb–GP–Ab ผู้ป่วย หลัง lyse เซลล์ หลุมที่เคลือบ **goat anti-mouse IgG** จะดึงเฉพาะ complex นี้ แอนติบอดีที่จับ HLA ซึ่งไม่มี mAb ติดอยู่จึงไม่ถูกดึงไว้\n- granulocyte ยังมี HLA class I ตามปกติ\n- MAIGA ไม่ได้ใช้ complement และไม่ได้ตรวจ DNA\n- การตรวจจับใช้ anti-human **IgG**",
+      "pearl": "MAIGA = จับเฉพาะ GP ที่ mAb เลือก",
+      "topic": "MAIGA principle",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     },
+     {
+      "id": "N03-5",
+      "kind": "mcq",
+      "stem": "ข้อใดคือปัญหาหลักของการตรวจ HNA phenotype ด้วย alloantibody และทางแก้ที่ใช้ในปัจจุบัน",
+      "choices": [
+       "granulocyte ไม่มีแอนติเจน HNA จึงต้องใช้เกล็ดเลือดแทน",
+       "แอนติบอดีทุกชนิดทำปฏิกิริยาข้ามกัน จึงต้องใช้ MPHA เท่านั้น",
+       "วิธี GAT ไวเกินไป จึงต้องเจือจางซีรัม 1:1000 ก่อน",
+       "ขาดแอนติบอดีจำเพาะ เช่น anti-HNA-4a, -5a จึงผลิต monoclonal antibody ต่อ HNA-1a, 1b, 2a เพื่อตรวจด้วย flow cytometry",
+       "แอนติเจน HNA เปลี่ยนไปตามอายุ จึงต้องตรวจซ้ำทุกปี"
+      ],
+      "answer": 3,
+      "explain": "สไลด์ระบุว่าปัญหาหลักคือ **ขาดแอนติบอดีที่จำเพาะต่อ HNA** บางชนิด เช่น anti-HNA-4a หรือ 5a ทางแก้คือใช้ **monoclonal antibody ต่อ HNA-1a, 1b, 2a** ตรวจด้วย **flow cytometry**\n- HNA อยู่บน granulocyte จริง\n- ตัวเลือกอื่นไม่ได้อยู่ในบทเรียนและไม่ถูกต้อง",
+      "pearl": "ขาด antisera → ใช้ mAb + flow",
+      "topic": "Phenotyping limits",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "n-04",
+    "title": "อ่านผล GAT/GIFT: Neonatal immune neutropenia เทียบ Kostmann's syndrome",
+    "summary": "ตรวจพลาสมาแม่และเด็กด้วย GAT และ GIFT ถ้าบวกและจับเซลล์พ่อคือ NIN ถ้าลบคิดถึงสาเหตุที่ไม่ใช่ภูมิคุ้มกัน เช่น Kostmann การรักษาคือ G-CSF หรือยาปฏิชีวนะป้องกัน",
+    "minutes": 8,
+    "source": "สไลด์ HNA & plasma protein หน้า 15–18",
+    "nl": [
+     "2.2",
+     "2.3"
+    ],
+    "md": "### โจทย์ในสไลด์\nสไลด์ยกตัวอย่างการอ่านผล **Kostmann's syndrome** และ **Neonatal Immune Neutropenia (NIN)** โดยตรวจพลาสมาของแม่และเด็กด้วย **GAT** และ **GIFT** เพื่อหาแอนติบอดีต่อ granulocyte\n\nหัวใจของการแปลผลคือ แยก neutropenia ที่ **เกิดจากแอนติบอดี** ออกจาก neutropenia ที่ **ไม่ได้เกิดจากแอนติบอดี**\n1. **NIN (alloimmune)** พบแอนติบอดีต่อ granulocyte ในพลาสมาแม่และทารก และทำปฏิกิริยากับเซลล์ของพ่อ\n2. **Kostmann's syndrome** (severe congenital neutropenia) เป็นโรคทางพันธุกรรมของการสร้าง neutrophil ไม่มีแอนติบอดี (เสริมนอกสไลด์) จึงคาดว่าผลตรวจแอนติบอดีเป็นลบ\n\n[[fig:nincase]]\n\n### ตัวอย่างฝึกแปลผล\nตารางผลในสไลด์เป็นภาพ ตัวอย่างข้างล่างสร้างขึ้นตามหลักการเพื่อฝึกอ่าน\n\n| ตัวอย่างที่ตรวจ | GAT | GIFT | ความหมาย |\n|---|---|---|---|\n| พลาสมาแม่ กับ panel granulocyte | บวก | บวก | แม่มีแอนติบอดีต่อ granulocyte |\n| พลาสมาแม่ กับ granulocyte ของพ่อ | บวก | บวก | แอนติบอดีจำเพาะต่อแอนติเจนที่มาจากพ่อ |\n| พลาสมาทารก กับ panel granulocyte | บวก | บวก | IgG ของแม่ผ่านรกมาอยู่ในทารก |\n| เด็กอีกรายที่ neutropenia รุนแรงตั้งแต่เกิด | ลบ | ลบ | ไม่พบแอนติบอดี คิดถึงสาเหตุที่ไม่ใช่ภูมิคุ้มกัน เช่น Kostmann |\n\nขั้นต่อไปเมื่อผลคัดกรองบวก\n1. หาความจำเพาะด้วย **MAIGA** หรือแผงผู้บริจาคที่ทราบชนิด\n2. ตัด **anti-HLA** ออกด้วย MAIGA หรือดูดซับ HLA\n3. ตรวจ **genotype** ของพ่อ แม่ และทารก เพื่อยืนยันว่าทารกได้แอนติเจนที่แม่ไม่มีจากพ่อ\n\n### การรักษาที่สไลด์แนะนำ\n1. ให้ **G-CSF** เพื่อเพิ่มการสร้าง granulocyte ในเด็ก ซึ่งจะช่วยเร่งการกำจัดแอนติบอดีของแม่\n2. รายที่ไม่รุนแรง ให้ **ยาปฏิชีวนะป้องกัน (prophylactic antibiotics)** ก็เพียงพอ",
+    "pearls": [
+     "ตรวจพลาสมาแม่และเด็กด้วย GAT + GIFT เพื่อหาแอนติบอดีต่อ granulocyte",
+     "NIN: แม่และทารกบวก และแม่ทำปฏิกิริยากับเซลล์พ่อ",
+     "Kostmann's syndrome: ไม่มีแอนติบอดี (โรคพันธุกรรม)",
+     "การรักษา: G-CSF เพิ่มการสร้าง granulocyte, รายเบาให้ยาปฏิชีวนะป้องกัน"
+    ],
+    "figs": {
+     "nincase": {
+      "title": "แนวทางสืบค้นทารกแรกเกิดที่มี neutropenia",
+      "cap": "เริ่มจากคัดกรองพลาสมาแม่และทารกด้วย **GAT + GIFT** ถ้า **บวก** และจับเซลล์พ่อ คือ **NIN** แล้วหาชนิดต่อด้วย MAIGA หรือ PCR รักษาด้วย **G-CSF** หรือยาปฏิชีวนะป้องกัน ถ้า **ลบ** ให้คิดถึงสาเหตุอื่น เช่น Kostmann's syndrome",
+      "svg": "<svg viewBox=\"0 0 420 278\" role=\"img\" aria-label=\"แนวทางสืบค้นทารกแรกเกิด neutropenia ด้วย GAT และ GIFT\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"110\" y=\"10\" width=\"200\" height=\"28\" rx=\"6\" class=\"ac\"/><text x=\"210.0\" y=\"28.1\" class=\"mid b\" style=\"font-size:11.5px\"><tspan x=\"210.0\" dy=\"0\">ทารกแรกเกิด neutropenia</tspan></text><line x1=\"210\" y1=\"38\" x2=\"210\" y2=\"52\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"30\" y=\"54\" width=\"360\" height=\"40\" rx=\"6\" class=\"sk\"/><text x=\"210.0\" y=\"71.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210.0\" dy=\"0\">ตรวจพลาสมาแม่และทารกด้วย GAT + GIFT</tspan><tspan x=\"210.0\" dy=\"1.25em\">กับ panel granulocyte ที่ทราบชนิด และเซลล์พ่อ</tspan></text><line x1=\"150\" y1=\"94\" x2=\"110\" y2=\"116\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"270\" y1=\"94\" x2=\"310\" y2=\"116\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"20\" y=\"118\" width=\"180\" height=\"40\" rx=\"6\" class=\"bad\"/><text x=\"110.0\" y=\"135.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"110.0\" dy=\"0\">บวกทั้งแม่และทารก</tspan><tspan x=\"110.0\" dy=\"1.25em\">และทำปฏิกิริยากับเซลล์พ่อ</tspan></text><rect x=\"220\" y=\"118\" width=\"180\" height=\"40\" rx=\"6\" class=\"bx\"/><text x=\"310.0\" y=\"135.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"310.0\" dy=\"0\">ลบทั้งแม่และทารก</tspan><tspan x=\"310.0\" dy=\"1.25em\">ไม่มี anti-granulocyte</tspan></text><line x1=\"110\" y1=\"158\" x2=\"110\" y2=\"172\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"310\" y1=\"158\" x2=\"310\" y2=\"172\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"20\" y=\"174\" width=\"180\" height=\"40\" rx=\"6\" class=\"ms\"/><text x=\"110.0\" y=\"191.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"110.0\" dy=\"0\">NIN (alloimmune)</tspan><tspan x=\"110.0\" dy=\"1.25em\">ระบุชนิด: MAIGA / PCR</tspan></text><rect x=\"220\" y=\"174\" width=\"180\" height=\"40\" rx=\"6\" class=\"sk\"/><text x=\"310.0\" y=\"191.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"310.0\" dy=\"0\">คิดถึงสาเหตุอื่น</tspan><tspan x=\"310.0\" dy=\"1.25em\">เช่น Kostmann syndrome</tspan></text><line x1=\"110\" y1=\"214\" x2=\"110\" y2=\"228\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"20\" y=\"230\" width=\"180\" height=\"40\" rx=\"6\" class=\"ok\"/><text x=\"110.0\" y=\"247.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"110.0\" dy=\"0\">G-CSF เพิ่มการสร้าง</tspan><tspan x=\"110.0\" dy=\"1.25em\">รายเบา: ยาปฏิชีวนะป้องกัน</tspan></text><rect x=\"220\" y=\"230\" width=\"180\" height=\"40\" rx=\"6\" class=\"bx\"/><text x=\"310.0\" y=\"247.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"310.0\" dy=\"0\">Kostmann = พันธุกรรม</tspan><tspan x=\"310.0\" dy=\"1.25em\">ไม่ใช่แอนติบอดี (เสริม)</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "N04-1",
+      "kind": "mcq",
+      "stem": "ทารกแรกเกิดมี neutropenia พลาสมาแม่และพลาสมาทารกให้ผลบวกทั้ง GAT และ GIFT และพลาสมาแม่ทำปฏิกิริยากับ granulocyte ของพ่อ การวินิจฉัยที่เหมาะที่สุดคืออะไร",
+      "choices": [
+       "Kostmann's syndrome",
+       "Neonatal immune (alloimmune) neutropenia",
+       "Autoimmune neutropenia ของทารกเอง",
+       "Neutropenia จากการติดเชื้อไวรัส",
+       "Transfusion-related alloimmune neutropenia"
+      ],
+      "answer": 1,
+      "explain": "พบแอนติบอดีต่อ granulocyte ทั้งในแม่และทารก และแอนติบอดีของแม่จับ **เซลล์ของพ่อ** แปลว่าแม่สร้าง alloantibody ต่อแอนติเจนที่ทารกได้จากพ่อ = **NIN/NAIN**\n- Kostmann เป็นโรคพันธุกรรม ไม่มีแอนติบอดี\n- autoimmune neutropenia ไม่ต้องสัมพันธ์กับเซลล์พ่อและแม่ไม่จำเป็นต้องมีแอนติบอดี\n- neutropenia จากไวรัสไม่ทำให้พลาสมาแม่บวก\n- TRAIN ต้องมีประวัติได้รับเลือด",
+      "pearl": "แม่ + ทารกบวก และแม่จับเซลล์พ่อ = NIN",
+      "topic": "NIN interpretation",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.2",
+       "2.3"
+      ]
+     },
+     {
+      "id": "N04-2",
+      "kind": "mcq",
+      "stem": "เด็กที่มี neutropenia รุนแรงตั้งแต่เกิด ตรวจพลาสมาเด็กและแม่ด้วย GAT และ GIFT ได้ผลลบทั้งหมด ข้อสรุปใดเหมาะสมที่สุด",
+      "choices": [
+       "ยืนยัน NIN จาก anti-HNA-1a",
+       "ยืนยัน TRALI จากแอนติบอดีในพลาสมาแม่",
+       "แอนติบอดีน่าจะเป็น anti-HLA ที่ถูกดูดซับไปแล้ว",
+       "ต้องให้ IVIG ทันทีเพราะเป็น autoimmune neutropenia",
+       "ไม่พบหลักฐานของ immune neutropenia ควรคิดถึงสาเหตุที่ไม่ใช่ภูมิคุ้มกัน เช่น Kostmann's syndrome"
+      ],
+      "answer": 4,
+      "explain": "ผลลบทั้ง GAT และ GIFT ทั้งแม่และเด็ก แปลว่า **ไม่พบแอนติบอดีต่อ granulocyte** เหมาะกับ neutropenia ที่ไม่ได้เกิดจากภูมิคุ้มกัน เช่น **Kostmann's syndrome** (severe congenital neutropenia)\n- NIN และ autoimmune neutropenia ต้องพบแอนติบอดี\n- TRALI เป็นภาวะของปอดหลังให้เลือด\n- ผลลบไม่ได้แปลว่ามี anti-HLA ที่ถูกดูดซับ",
+      "pearl": "ไม่มีแอนติบอดี → คิดถึงสาเหตุไม่ใช่ภูมิคุ้มกัน",
+      "topic": "Kostmann",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.2",
+       "2.3"
+      ]
+     },
+     {
+      "id": "N04-3",
+      "kind": "mcq",
+      "stem": "ตามสไลด์ การรักษาทารกที่เป็น neonatal immune neutropenia ข้อใดถูกต้อง",
+      "choices": [
+       "ถ่ายเลือดแม่ให้ทารกเพื่อเพิ่ม neutrophil",
+       "ให้ granulocyte transfusion จากแม่ทุกราย",
+       "ให้ G-CSF เพิ่มการสร้าง granulocyte และในรายไม่รุนแรงให้ยาปฏิชีวนะป้องกันก็เพียงพอ",
+       "ให้ยากดภูมิคุ้มกันแก่ทารกเพื่อหยุดสร้างแอนติบอดี",
+       "ผ่าตัดม้ามทารกเพื่อลดการทำลาย neutrophil"
+      ],
+      "answer": 2,
+      "explain": "สไลด์แนะนำ **G-CSF** เพื่อเพิ่มการสร้าง granulocyte ซึ่งช่วยเร่งการกำจัดแอนติบอดีของแม่ ส่วนรายไม่รุนแรงให้ **prophylactic antibiotics**\n- เลือดหรือ granulocyte ของแม่มีแอนติบอดีอยู่แล้ว จะทำให้แย่ลง และเซลล์ของแม่ไม่ใช่เป้าหมาย\n- แอนติบอดีสร้างโดยแม่ การกดภูมิทารกจึงไม่ช่วย\n- การผ่าตัดม้ามไม่ใช่การรักษาภาวะที่หายเองนี้",
+      "pearl": "NIN: G-CSF ± ยาปฏิชีวนะป้องกัน",
+      "topic": "Therapy",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.2"
+      ]
+     },
+     {
+      "id": "N04-4",
+      "kind": "mcq",
+      "stem": "หลังผลคัดกรอง GAT/GIFT ของแม่ให้ผลบวก ขั้นตอนใดช่วยยืนยันว่าแอนติบอดีเป็น anti-HNA ไม่ใช่ anti-HLA",
+      "choices": [
+       "ทดสอบด้วย MAIGA หรือดูดซับ anti-HLA ออกก่อนแล้วทดสอบซ้ำ",
+       "ทดสอบซ้ำด้วย GAT ที่อุณหภูมิห้อง",
+       "ตรวจ Coombs test ของทารก",
+       "เพิ่มความเข้มข้นของ anti-Ig-FITC",
+       "ตรวจ CBC ของพ่อ"
+      ],
+      "answer": 0,
+      "explain": "granulocyte มี HLA class I ผลบวกใน GAT/GIFT จึงอาจเป็น anti-HLA **MAIGA** จับเฉพาะ glycoprotein ที่ mAb เลือก หรือใช้ซีรัมที่ **ดูดซับ HLA แล้ว** ถ้ายังบวกแสดงว่าเป็น anti-HNA\n- ทำ GAT ซ้ำหรือเพิ่ม FITC ไม่ได้แยก HLA\n- Coombs test ใช้กับเม็ดเลือดแดง\n- CBC ของพ่อไม่บอกความจำเพาะ",
+      "pearl": "ผลคัดกรองบวก → แยก HLA ด้วย MAIGA หรือดูดซับ",
+      "topic": "Next step",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "n-05",
+    "title": "เคส MPHA: อ่านแผงผู้บริจาค 6 ราย และแยก anti-HLA ด้วยการดูดซับ",
+    "summary": "ใช้แอนติเจนจากผู้บริจาค 6 รายที่ทราบชนิดเคลือบหลุม แปลผลด้วยหลักบวก/ลบตาม antigram และเทียบซีรัมเดิมกับซีรัมที่ดูดซับ HLA เพื่อแยก anti-HNA ออกจาก anti-HLA",
+    "minutes": 10,
+    "source": "สไลด์ HNA & plasma protein หน้า 19–22",
+    "nl": [
+     "2.3"
+    ],
+    "md": "### ที่มาของโจทย์\nคัดผู้บริจาค **6 ราย จากอาสาสมัคร 32 ราย** ที่ทราบชนิด HNA มาสกัดแอนติเจนของ granulocyte เคลือบ microplate แล้วทดสอบซีรัมของทารกแรกเกิด (N) และแม่ (M) 3 คู่\n\n1. Solid phase = **microplate ที่เคลือบแอนติเจน granulocyte ที่สกัดจากผู้บริจาค 6 ราย**\n2. Indicator cell = **sheep RBC ที่เคลือบ rabbit F(ab′)2 anti-human IgG**\n3. เพื่อแยก anti-HNA ออกจาก anti-HLA ซีรัมที่ให้ผลบวกจะทดสอบเทียบกัน 2 ซีก: **ซีกซ้ายเป็นซีรัมเดิม** ซีกขวาเป็น **ซีรัมที่ดูดซับ HLA antibody ออกแล้ว**\n4. มี positive control (P) และ negative control (N)\n\n### Antigram ของผู้บริจาค 6 ราย\n| ผู้บริจาค | HNA-1a | HNA-1b | HNA-2a | HNA-4a | HNA-5a |\n|---|---|---|---|---|---|\n| 1 | + | + | + | + | + |\n| 2 | + | + | 0 | + | + |\n| 3 | + | 0 | + | + | + |\n| 4 | 0 | + | + | + | + |\n| 5 | + | 0 | + | + | + |\n| 6 | 0 | + | 0 | + | + |\n\n> สังเกต: ผู้บริจาคทั้ง 6 รายเป็น HNA-4a+ และ HNA-5a+ ทั้งหมด แผงนี้จึง **แยก anti-HNA-4a หรือ -5a ไม่ได้** เพราะจะบวกกับทุกหลุมเหมือน anti-HLA ที่กว้าง\n\n### วิธีคิดแบบเดียวกับการหาชนิดแอนติบอดีต่อเม็ดเลือดแดง\n1. ดูว่า **หลุมใดบวก** และ **หลุมใดลบ**\n2. แอนติเจนที่ \"บวกทุกหลุมที่มีแอนติเจน และลบทุกหลุมที่ไม่มี\" คือคำตอบ\n3. รูปแบบที่ควรจำ\n    1. anti-HNA-1a → บวกกับผู้บริจาค **1, 2, 3, 5** ลบกับ 4, 6\n    2. anti-HNA-1b → บวกกับผู้บริจาค **1, 2, 4, 6** ลบกับ 3, 5\n    3. anti-HNA-2a → บวกกับผู้บริจาค 1, 3, 4, 5 ลบกับ 2, 6\n4. ถ้าซีรัมเดิมบวกทุกหลุม แต่หลังดูดซับ HLA เหลือรูปแบบของแอนติเจนหนึ่ง แปลว่ามี **anti-HLA ร่วมกับ anti-HNA**\n\n[[fig:mpha]]\n\n### ผลในสไลด์\n1. ทารก 1 (N1) และแม่ (M1) → **anti-HNA-1a**\n2. ทารก 2 (N2) และแม่ (M2) → **anti-HNA-1b**\n3. ทารก 3 (N3) และแม่ (M3) → **anti-HNA-1b ร่วมกับ anti-HLA**",
+    "pearls": [
+     "MPHA: solid phase = แอนติเจน granulocyte ที่สกัดจากผู้บริจาคเคลือบหลุม",
+     "Indicator = sheep RBC เคลือบ rabbit F(ab′)2 anti-human IgG",
+     "ซีกซ้ายซีรัมเดิม ซีกขวาซีรัมที่ดูดซับ HLA: ส่วนที่หายไปคือ anti-HLA",
+     "สไลด์: N1/M1 anti-HNA-1a, N2/M2 anti-HNA-1b, N3/M3 anti-HNA-1b + anti-HLA"
+    ],
+    "figs": {
+     "mpha": {
+      "title": "จำลองแผ่น MPHA ของ 3 คู่แม่และทารก",
+      "cap": "แต่ละแถวคือซีรัมหนึ่งราย แต่ละคอลัมน์คือผู้บริจาค 1–6 ซีกซ้ายเป็นซีรัมเดิม ซีกขวาเป็นซีรัมที่ดูดซับ HLA แล้ว **N1/M1** บวกกับ 1, 2, 3, 5 = **anti-HNA-1a** **N2/M2** บวกกับ 1, 2, 4, 6 = **anti-HNA-1b** **N3/M3** บวกทุกหลุมก่อนดูดซับ แต่หลังดูดซับเหลือรูปแบบ 1b = **anti-HNA-1b + anti-HLA** (สมมติว่า anti-HLA ของคู่นี้ทำปฏิกิริยากับผู้บริจาคทุกราย)",
+      "svg": "<svg viewBox=\"0 0 420 250\" role=\"img\" aria-label=\"ผล MPHA ของซีรัมแม่และทารก 3 คู่ ก่อนและหลังดูดซับ HLA\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\"><tspan x=\"10\" dy=\"0\">MPHA: ซีรัมแม่ (M) และทารก (N) กับแอนติเจนจากผู้บริจาค 1–6</tspan></text><text x=\"125\" y=\"34\" class=\"mid sm b\"><tspan x=\"125\" dy=\"0\">ซีรัมเดิม</tspan></text><text x=\"305\" y=\"34\" class=\"mid sm b\"><tspan x=\"305\" dy=\"0\">ดูดซับ HLA แล้ว</tspan></text><text x=\"60\" y=\"50\" class=\"mid xs mu\"><tspan x=\"60\" dy=\"0\">1</tspan></text><text x=\"86\" y=\"50\" class=\"mid xs mu\"><tspan x=\"86\" dy=\"0\">2</tspan></text><text x=\"112\" y=\"50\" class=\"mid xs mu\"><tspan x=\"112\" dy=\"0\">3</tspan></text><text x=\"138\" y=\"50\" class=\"mid xs mu\"><tspan x=\"138\" dy=\"0\">4</tspan></text><text x=\"164\" y=\"50\" class=\"mid xs mu\"><tspan x=\"164\" dy=\"0\">5</tspan></text><text x=\"190\" y=\"50\" class=\"mid xs mu\"><tspan x=\"190\" dy=\"0\">6</tspan></text><text x=\"240\" y=\"50\" class=\"mid xs mu\"><tspan x=\"240\" dy=\"0\">1</tspan></text><text x=\"266\" y=\"50\" class=\"mid xs mu\"><tspan x=\"266\" dy=\"0\">2</tspan></text><text x=\"292\" y=\"50\" class=\"mid xs mu\"><tspan x=\"292\" dy=\"0\">3</tspan></text><text x=\"318\" y=\"50\" class=\"mid xs mu\"><tspan x=\"318\" dy=\"0\">4</tspan></text><text x=\"344\" y=\"50\" class=\"mid xs mu\"><tspan x=\"344\" dy=\"0\">5</tspan></text><text x=\"370\" y=\"50\" class=\"mid xs mu\"><tspan x=\"370\" dy=\"0\">6</tspan></text><text x=\"26\" y=\"70\" class=\"mid sm b\"><tspan x=\"26\" dy=\"0\">N1</tspan></text><circle cx=\"60\" cy=\"66\" r=\"10\" class=\"ac\"/><circle cx=\"86\" cy=\"66\" r=\"10\" class=\"ac\"/><circle cx=\"112\" cy=\"66\" r=\"10\" class=\"ac\"/><circle cx=\"138\" cy=\"66\" r=\"10\" class=\"bx\"/><circle cx=\"138\" cy=\"66\" r=\"3.5\" class=\"inkf\"/><circle cx=\"164\" cy=\"66\" r=\"10\" class=\"ac\"/><circle cx=\"190\" cy=\"66\" r=\"10\" class=\"bx\"/><circle cx=\"190\" cy=\"66\" r=\"3.5\" class=\"inkf\"/><circle cx=\"240\" cy=\"66\" r=\"10\" class=\"ac\"/><circle cx=\"266\" cy=\"66\" r=\"10\" class=\"ac\"/><circle cx=\"292\" cy=\"66\" r=\"10\" class=\"ac\"/><circle cx=\"318\" cy=\"66\" r=\"10\" class=\"bx\"/><circle cx=\"318\" cy=\"66\" r=\"3.5\" class=\"inkf\"/><circle cx=\"344\" cy=\"66\" r=\"10\" class=\"ac\"/><circle cx=\"370\" cy=\"66\" r=\"10\" class=\"bx\"/><circle cx=\"370\" cy=\"66\" r=\"3.5\" class=\"inkf\"/><text x=\"26\" y=\"96\" class=\"mid sm b\"><tspan x=\"26\" dy=\"0\">M1</tspan></text><circle cx=\"60\" cy=\"92\" r=\"10\" class=\"ac\"/><circle cx=\"86\" cy=\"92\" r=\"10\" class=\"ac\"/><circle cx=\"112\" cy=\"92\" r=\"10\" class=\"ac\"/><circle cx=\"138\" cy=\"92\" r=\"10\" class=\"bx\"/><circle cx=\"138\" cy=\"92\" r=\"3.5\" class=\"inkf\"/><circle cx=\"164\" cy=\"92\" r=\"10\" class=\"ac\"/><circle cx=\"190\" cy=\"92\" r=\"10\" class=\"bx\"/><circle cx=\"190\" cy=\"92\" r=\"3.5\" class=\"inkf\"/><circle cx=\"240\" cy=\"92\" r=\"10\" class=\"ac\"/><circle cx=\"266\" cy=\"92\" r=\"10\" class=\"ac\"/><circle cx=\"292\" cy=\"92\" r=\"10\" class=\"ac\"/><circle cx=\"318\" cy=\"92\" r=\"10\" class=\"bx\"/><circle cx=\"318\" cy=\"92\" r=\"3.5\" class=\"inkf\"/><circle cx=\"344\" cy=\"92\" r=\"10\" class=\"ac\"/><circle cx=\"370\" cy=\"92\" r=\"10\" class=\"bx\"/><circle cx=\"370\" cy=\"92\" r=\"3.5\" class=\"inkf\"/><text x=\"26\" y=\"122\" class=\"mid sm b\"><tspan x=\"26\" dy=\"0\">N2</tspan></text><circle cx=\"60\" cy=\"118\" r=\"10\" class=\"ac\"/><circle cx=\"86\" cy=\"118\" r=\"10\" class=\"ac\"/><circle cx=\"112\" cy=\"118\" r=\"10\" class=\"bx\"/><circle cx=\"112\" cy=\"118\" r=\"3.5\" class=\"inkf\"/><circle cx=\"138\" cy=\"118\" r=\"10\" class=\"ac\"/><circle cx=\"164\" cy=\"118\" r=\"10\" class=\"bx\"/><circle cx=\"164\" cy=\"118\" r=\"3.5\" class=\"inkf\"/><circle cx=\"190\" cy=\"118\" r=\"10\" class=\"ac\"/><circle cx=\"240\" cy=\"118\" r=\"10\" class=\"ac\"/><circle cx=\"266\" cy=\"118\" r=\"10\" class=\"ac\"/><circle cx=\"292\" cy=\"118\" r=\"10\" class=\"bx\"/><circle cx=\"292\" cy=\"118\" r=\"3.5\" class=\"inkf\"/><circle cx=\"318\" cy=\"118\" r=\"10\" class=\"ac\"/><circle cx=\"344\" cy=\"118\" r=\"10\" class=\"bx\"/><circle cx=\"344\" cy=\"118\" r=\"3.5\" class=\"inkf\"/><circle cx=\"370\" cy=\"118\" r=\"10\" class=\"ac\"/><text x=\"26\" y=\"148\" class=\"mid sm b\"><tspan x=\"26\" dy=\"0\">M2</tspan></text><circle cx=\"60\" cy=\"144\" r=\"10\" class=\"ac\"/><circle cx=\"86\" cy=\"144\" r=\"10\" class=\"ac\"/><circle cx=\"112\" cy=\"144\" r=\"10\" class=\"bx\"/><circle cx=\"112\" cy=\"144\" r=\"3.5\" class=\"inkf\"/><circle cx=\"138\" cy=\"144\" r=\"10\" class=\"ac\"/><circle cx=\"164\" cy=\"144\" r=\"10\" class=\"bx\"/><circle cx=\"164\" cy=\"144\" r=\"3.5\" class=\"inkf\"/><circle cx=\"190\" cy=\"144\" r=\"10\" class=\"ac\"/><circle cx=\"240\" cy=\"144\" r=\"10\" class=\"ac\"/><circle cx=\"266\" cy=\"144\" r=\"10\" class=\"ac\"/><circle cx=\"292\" cy=\"144\" r=\"10\" class=\"bx\"/><circle cx=\"292\" cy=\"144\" r=\"3.5\" class=\"inkf\"/><circle cx=\"318\" cy=\"144\" r=\"10\" class=\"ac\"/><circle cx=\"344\" cy=\"144\" r=\"10\" class=\"bx\"/><circle cx=\"344\" cy=\"144\" r=\"3.5\" class=\"inkf\"/><circle cx=\"370\" cy=\"144\" r=\"10\" class=\"ac\"/><text x=\"26\" y=\"174\" class=\"mid sm b\"><tspan x=\"26\" dy=\"0\">N3</tspan></text><circle cx=\"60\" cy=\"170\" r=\"10\" class=\"ac\"/><circle cx=\"86\" cy=\"170\" r=\"10\" class=\"ac\"/><circle cx=\"112\" cy=\"170\" r=\"10\" class=\"ac\"/><circle cx=\"138\" cy=\"170\" r=\"10\" class=\"ac\"/><circle cx=\"164\" cy=\"170\" r=\"10\" class=\"ac\"/><circle cx=\"190\" cy=\"170\" r=\"10\" class=\"ac\"/><circle cx=\"240\" cy=\"170\" r=\"10\" class=\"ac\"/><circle cx=\"266\" cy=\"170\" r=\"10\" class=\"ac\"/><circle cx=\"292\" cy=\"170\" r=\"10\" class=\"bx\"/><circle cx=\"292\" cy=\"170\" r=\"3.5\" class=\"inkf\"/><circle cx=\"318\" cy=\"170\" r=\"10\" class=\"ac\"/><circle cx=\"344\" cy=\"170\" r=\"10\" class=\"bx\"/><circle cx=\"344\" cy=\"170\" r=\"3.5\" class=\"inkf\"/><circle cx=\"370\" cy=\"170\" r=\"10\" class=\"ac\"/><text x=\"26\" y=\"200\" class=\"mid sm b\"><tspan x=\"26\" dy=\"0\">M3</tspan></text><circle cx=\"60\" cy=\"196\" r=\"10\" class=\"ac\"/><circle cx=\"86\" cy=\"196\" r=\"10\" class=\"ac\"/><circle cx=\"112\" cy=\"196\" r=\"10\" class=\"ac\"/><circle cx=\"138\" cy=\"196\" r=\"10\" class=\"ac\"/><circle cx=\"164\" cy=\"196\" r=\"10\" class=\"ac\"/><circle cx=\"190\" cy=\"196\" r=\"10\" class=\"ac\"/><circle cx=\"240\" cy=\"196\" r=\"10\" class=\"ac\"/><circle cx=\"266\" cy=\"196\" r=\"10\" class=\"ac\"/><circle cx=\"292\" cy=\"196\" r=\"10\" class=\"bx\"/><circle cx=\"292\" cy=\"196\" r=\"3.5\" class=\"inkf\"/><circle cx=\"318\" cy=\"196\" r=\"10\" class=\"ac\"/><circle cx=\"344\" cy=\"196\" r=\"10\" class=\"bx\"/><circle cx=\"344\" cy=\"196\" r=\"3.5\" class=\"inkf\"/><circle cx=\"370\" cy=\"196\" r=\"10\" class=\"ac\"/><line x1=\"215\" y1=\"56\" x2=\"215\" y2=\"210\" class=\"lru da\"/><circle cx=\"30\" cy=\"232\" r=\"10\" class=\"ac\"/><text x=\"46\" y=\"236\" class=\"xs\"><tspan x=\"46\" dy=\"0\">บวก: RBC แผ่เต็มหลุม</tspan></text><circle cx=\"220\" cy=\"232\" r=\"10\" class=\"bx\"/><circle cx=\"220\" cy=\"232\" r=\"3.5\" class=\"inkf\"/><text x=\"236\" y=\"236\" class=\"xs\"><tspan x=\"236\" dy=\"0\">ลบ: RBC กองเป็นจุดกลางหลุม</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "N05-1",
+      "kind": "mcq",
+      "stem": "ซีรัมแม่ให้ผล MPHA บวกกับผู้บริจาค 1, 2, 3 และ 5 แต่ลบกับผู้บริจาค 4 และ 6 ทั้งก่อนและหลังดูดซับ HLA (ใช้ antigram ในบทเรียน) แอนติบอดีน่าจะเป็นชนิดใด",
+      "choices": [
+       "anti-HNA-1b",
+       "anti-HNA-2a",
+       "anti-HNA-1a",
+       "anti-HNA-4a",
+       "anti-HLA"
+      ],
+      "answer": 2,
+      "explain": "ผู้บริจาคที่เป็น **HNA-1a+** คือ 1, 2, 3, 5 และ HNA-1a− คือ 4, 6 ตรงกับรูปแบบบวก/ลบพอดี และไม่เปลี่ยนหลังดูดซับ HLA จึงเป็น **anti-HNA-1a**\n- anti-HNA-1b จะบวกกับ 1, 2, 4, 6\n- anti-HNA-2a จะบวกกับ 1, 3, 4, 5\n- ทุกรายเป็น HNA-4a+ anti-HNA-4a จึงจะบวกทุกหลุม\n- anti-HLA จะหายไปหลังดูดซับ",
+      "pearl": "1a+: ผู้บริจาค 1, 2, 3, 5",
+      "topic": "Pattern 1a",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     },
+     {
+      "id": "N05-2",
+      "kind": "mcq",
+      "stem": "ซีรัมทารกรายหนึ่งบวกกับผู้บริจาคทั้ง 6 ราย แต่หลังดูดซับ HLA เหลือบวกเฉพาะผู้บริจาค 1, 2, 4 และ 6 ควรรายงานอย่างไร",
+      "choices": [
+       "anti-HNA-1a อย่างเดียว",
+       "anti-HLA อย่างเดียว",
+       "anti-HNA-4a ร่วมกับ anti-HNA-5a",
+       "anti-HNA-2a ร่วมกับ anti-HLA",
+       "anti-HNA-1b ร่วมกับ anti-HLA"
+      ],
+      "answer": 4,
+      "explain": "ส่วนที่หายไปหลังดูดซับ HLA คือ **anti-HLA** ส่วนที่เหลือบวกกับ 1, 2, 4, 6 ตรงกับผู้บริจาคที่เป็น **HNA-1b+** จึงเป็น **anti-HNA-1b + anti-HLA** (ตรงกับคู่ N3/M3 ในสไลด์)\n- anti-HNA-1a จะเหลือ 1, 2, 3, 5\n- ถ้าเป็น anti-HLA อย่างเดียวควรลบทุกหลุมหลังดูดซับ\n- anti-HNA-4a/5a จะบวกทุกหลุมแม้ดูดซับแล้ว\n- anti-HNA-2a จะเหลือ 1, 3, 4, 5",
+      "pearl": "หายหลังดูดซับ = HLA, เหลือ = HNA",
+      "topic": "HLA adsorption",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     },
+     {
+      "id": "N05-3",
+      "kind": "mcq",
+      "stem": "ในการทดลอง MPHA ของสไลด์ indicator cell ที่ใช้คืออะไร",
+      "choices": [
+       "granulocyte สดจากผู้บริจาค 6 ราย",
+       "sheep RBC ที่เคลือบ rabbit F(ab′)2 anti-human IgG",
+       "human group O RBC ที่เคลือบ IgG",
+       "latex bead เคลือบ HLA class I",
+       "เกล็ดเลือดที่ผ่าน chloroquine"
+      ],
+      "answer": 1,
+      "explain": "สไลด์ระบุว่าใช้ microplate ที่เคลือบแอนติเจน granulocyte ที่สกัดจากผู้บริจาค 6 รายเป็น solid phase และใช้ **sheep RBC coated with rabbit F(ab′)2 anti-human IgG** เป็น indicator\n- granulocyte ของผู้บริจาคเป็นแหล่งแอนติเจนที่สกัดเคลือบหลุม ไม่ใช่ indicator\n- ตัวเลือกอื่นไม่ได้ใช้ในวิธีนี้",
+      "pearl": "MPHA indicator = sheep RBC + anti-human IgG",
+      "topic": "Indicator",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     },
+     {
+      "id": "N05-4",
+      "kind": "mcq",
+      "stem": "จาก antigram ผู้บริจาค 6 รายในบทเรียน ข้อจำกัดสำคัญของแผงนี้คืออะไร",
+      "choices": [
+       "ไม่มีผู้บริจาคที่เป็น HNA-1a+ เลย",
+       "ไม่มีผู้บริจาคที่เป็น HNA-1b+ เลย",
+       "ผู้บริจาคทุกรายเป็น HNA-2a− จึงตรวจ anti-HNA-2a ไม่ได้",
+       "ผู้บริจาคทุกรายเป็น HNA-4a+ และ HNA-5a+ จึงแยก anti-HNA-4a หรือ -5a ออกจากแอนติบอดีที่บวกทุกหลุมไม่ได้",
+       "แผงนี้ไม่มีแอนติเจน HLA จึงต้องดูดซับก่อนทุกครั้ง"
+      ],
+      "answer": 3,
+      "explain": "การหาความจำเพาะต้องมีทั้งหลุมที่ **มี** และ **ไม่มี** แอนติเจนนั้น ผู้บริจาคทั้ง 6 รายเป็น **HNA-4a+ และ 5a+** หมด จึงไม่มีหลุมลบให้ยืนยัน\n- มีผู้บริจาค 1a+ (1, 2, 3, 5) และ 1b+ (1, 2, 4, 6)\n- มีทั้ง 2a+ (1, 3, 4, 5) และ 2a− (2, 6)\n- แอนติเจนที่สกัดจาก granulocyte มี HLA จึงต้องเทียบกับซีรัมที่ดูดซับ HLA",
+      "pearl": "แอนติเจนที่บวกทุกราย = แยกไม่ได้",
+      "topic": "Panel limitation",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "n-06",
+    "title": "HNA genotyping ระดับโมเลกุล: PCR-SSP, PCR-RFLP และ multiplex PCR",
+    "summary": "เพราะ serology มีข้อจำกัด จึงตรวจ HNA ถึงระดับ genotype ด้วย PCR-SSP และ PCR-RFLP ชุดตรวจครอบคลุม HNA-1, 3, 4, 5 อ่านแถบ HNA-1 ที่ 141, 219, 191 bp",
+    "minutes": 8,
+    "source": "สไลด์ HNA & plasma protein หน้า 23–25",
+    "nl": [
+     "2.3"
+    ],
+    "md": "### ทำไมต้องตรวจระดับโมเลกุล\nเพราะ **ข้อจำกัดของ serology** (ขาด antisera ที่จำเพาะ ต้องใช้เซลล์สด และผู้ป่วย neutropenia มีเซลล์น้อยให้ตรวจ — สองข้อหลังเป็นเสริมนอกสไลด์) จึงพัฒนาการตรวจถึงระดับ **genotyping**\n\n1. ใช้หลักการ **PCR-SSP** และ **PCR-RFLP**\n2. มีชุดตรวจขายในต่างประเทศแล้วสำหรับ **HNA-1, 3, 4 และ 5**\n3. คณะสหเวชศาสตร์ มหาวิทยาลัยธรรมศาสตร์ ได้ทุนจากโครงการพัฒนามหาวิทยาลัยวิจัยแห่งชาติ (NRU) จัดตั้ง **ศูนย์วิจัยแอนติเจนของเม็ดเลือดขาวและไซโตไคน์ (Center for Leukocyte Antigen and Cytokine Research)** เพื่อศึกษาความถี่ยีน HNA ในคนไทยด้วย PCR-SSP แล้วพัฒนาเป็นชุดตรวจ **Multiplex PCR** ที่สะดวกและประหยัด\n\n### หลักของ PCR-SSP และ PCR-RFLP\n| วิธี | หลักการ | อ่านผล |\n|---|---|---|\n| **PCR-SSP** (sequence-specific primer) | primer ปลาย 3′ ตรงกับเบสของอัลลีลใดอัลลีลหนึ่งพอดี จึงขยายได้เฉพาะเมื่อมีอัลลีลนั้น | มีแถบ = มีอัลลีล |\n| **PCR-RFLP** | ขยายบริเวณ SNP แล้วตัดด้วย restriction enzyme ที่จดจำลำดับของอัลลีลหนึ่ง | รูปแบบชิ้นที่ถูกตัดบอกอัลลีล |\n| **Multiplex PCR** | ใส่ primer หลายคู่ในหลอดเดียว ให้ขนาดผลผลิตต่างกัน | ดูหลายแถบในเลนเดียว |\n\n### ตัวอย่างการตรวจ HNA-1 ด้วย PCR-SSP\nDNA ควบคุม 5 ตัวอย่าง\n1. Control 1: **1a1a**\n2. Control 2: **1a1b**\n3. Control 3: **1b1b**\n4. Control 4: **1b1c**\n5. Control 5: **1a1b1c**\n\nคนที่บวกต่อ HNA-1a, 1b และ 1c จะได้แถบขนาด **141, 219 และ 191 bp** ตามลำดับ\n\n[[fig:gel]]\n\n> เสริมนอกสไลด์: ในการตรวจจริงทุกปฏิกิริยาต้องมี **internal control** เพื่อยืนยันว่า PCR ทำงาน ถ้าไม่มีแถบเลยรวมทั้ง internal control ต้องรายงานว่าใช้ไม่ได้ ไม่ใช่ \"ไม่มีอัลลีล\" และยีน FCGR3B คล้าย FCGR3A มาก primer จึงต้องออกแบบให้จำเพาะ",
+    "pearls": [
+     "Molecular genotyping ใช้ PCR-SSP, PCR-RFLP — มีชุดตรวจ HNA-1, 3, 4, 5",
+     "PCR-SSP ของ HNA-1: 1a = 141 bp, 1b = 219 bp, 1c = 191 bp",
+     "ศูนย์วิจัยแอนติเจนของเม็ดเลือดขาวและไซโตไคน์ มธ. ศึกษาความถี่ยีน HNA ในคนไทยแล้วพัฒนา Multiplex PCR"
+    ],
+    "mnem": [
+     {
+      "name": "141 · 191 · 219",
+      "what": "ขนาดแถบ PCR-SSP ของ HNA-1 เรียงจากเล็กไปใหญ่",
+      "lines": [
+       [
+        "141",
+        "HNA-**1a**"
+       ],
+       [
+        "191",
+        "HNA-**1c**"
+       ],
+       [
+        "219",
+        "HNA-**1b**"
+       ]
+      ],
+      "note": "เรียงขนาดเล็กไปใหญ่ได้ a-c-b: แถบล่างสุดบนเจลคือ 1a"
+     }
+    ],
+    "figs": {
+     "gel": {
+      "title": "เจล PCR-SSP ของ HNA-1 ใน DNA ควบคุม",
+      "cap": "แถบเล็กวิ่งไกลอยู่ล่าง แถบใหญ่อยู่บน อ่านขนาดเทียบ marker (M): **141 bp = HNA-1a**, **191 bp = HNA-1c**, **219 bp = HNA-1b** เลน 1a1b1c มีครบ 3 แถบ (เสริม: เกิดได้เพราะบางคนมียีน FCGR3B หลายชุด) ตำแหน่งแถบในภาพวาดตามขนาดเพื่ออธิบายหลัก ไม่ใช่ภาพเจลจริง",
+      "svg": "<svg viewBox=\"0 0 420 256\" role=\"img\" aria-label=\"แถบ PCR-SSP ของ HNA-1 ใน DNA ควบคุม 5 ตัวอย่าง\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\"><tspan x=\"10\" dy=\"0\">PCR-SSP ของ HNA-1: อ่านแถบตามขนาด (bp)</tspan></text><rect x=\"40\" y=\"26\" width=\"370\" height=\"186\" rx=\"8\" class=\"sk\"/><rect x=\"65\" y=\"32\" width=\"30\" height=\"6\" rx=\"1\" class=\"ruf\"/><text x=\"80\" y=\"228\" class=\"mid xs b\"><tspan x=\"80\" dy=\"0\">M</tspan></text><rect x=\"65\" y=\"168.0\" width=\"30\" height=\"4\" rx=\"1\" class=\"muf\"/><text x=\"36\" y=\"174.0\" class=\"xs mu end\"><tspan x=\"36\" dy=\"0\">100</tspan></text><rect x=\"65\" y=\"130.5\" width=\"30\" height=\"4\" rx=\"1\" class=\"muf\"/><text x=\"36\" y=\"136.5\" class=\"xs mu end\"><tspan x=\"36\" dy=\"0\">150</tspan></text><rect x=\"65\" y=\"93.0\" width=\"30\" height=\"4\" rx=\"1\" class=\"muf\"/><text x=\"36\" y=\"99.0\" class=\"xs mu end\"><tspan x=\"36\" dy=\"0\">200</tspan></text><rect x=\"65\" y=\"55.5\" width=\"30\" height=\"4\" rx=\"1\" class=\"muf\"/><text x=\"36\" y=\"61.5\" class=\"xs mu end\"><tspan x=\"36\" dy=\"0\">250</tspan></text><rect x=\"125\" y=\"32\" width=\"30\" height=\"6\" rx=\"1\" class=\"ruf\"/><text x=\"140\" y=\"228\" class=\"mid xs b\"><tspan x=\"140\" dy=\"0\">1a1a</tspan></text><rect x=\"124\" y=\"136.2\" width=\"32\" height=\"6\" rx=\"1\" class=\"inkf\"/><rect x=\"185\" y=\"32\" width=\"30\" height=\"6\" rx=\"1\" class=\"ruf\"/><text x=\"200\" y=\"228\" class=\"mid xs b\"><tspan x=\"200\" dy=\"0\">1a1b</tspan></text><rect x=\"184\" y=\"136.2\" width=\"32\" height=\"6\" rx=\"1\" class=\"inkf\"/><rect x=\"184\" y=\"77.8\" width=\"32\" height=\"6\" rx=\"1\" class=\"inkf\"/><rect x=\"245\" y=\"32\" width=\"30\" height=\"6\" rx=\"1\" class=\"ruf\"/><text x=\"260\" y=\"228\" class=\"mid xs b\"><tspan x=\"260\" dy=\"0\">1b1b</tspan></text><rect x=\"244\" y=\"77.8\" width=\"32\" height=\"6\" rx=\"1\" class=\"inkf\"/><rect x=\"305\" y=\"32\" width=\"30\" height=\"6\" rx=\"1\" class=\"ruf\"/><text x=\"320\" y=\"228\" class=\"mid xs b\"><tspan x=\"320\" dy=\"0\">1b1c</tspan></text><rect x=\"304\" y=\"77.8\" width=\"32\" height=\"6\" rx=\"1\" class=\"inkf\"/><rect x=\"304\" y=\"98.8\" width=\"32\" height=\"6\" rx=\"1\" class=\"inkf\"/><rect x=\"365\" y=\"32\" width=\"30\" height=\"6\" rx=\"1\" class=\"ruf\"/><text x=\"380\" y=\"228\" class=\"mid xs b\"><tspan x=\"380\" dy=\"0\">1a1b1c</tspan></text><rect x=\"364\" y=\"136.2\" width=\"32\" height=\"6\" rx=\"1\" class=\"inkf\"/><rect x=\"364\" y=\"77.8\" width=\"32\" height=\"6\" rx=\"1\" class=\"inkf\"/><rect x=\"364\" y=\"98.8\" width=\"32\" height=\"6\" rx=\"1\" class=\"inkf\"/><text x=\"210\" y=\"248\" class=\"mid xs tac\"><tspan x=\"210\" dy=\"0\">141 bp = HNA-1a   219 bp = HNA-1b   191 bp = HNA-1c</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "N06-1",
+      "kind": "mcq",
+      "stem": "หลักการของ PCR-SSP ในการตรวจ HNA genotype คือข้อใด",
+      "choices": [
+       "primer ที่ปลาย 3′ จำเพาะกับเบสของอัลลีลหนึ่ง จึงขยายได้เฉพาะเมื่อมีอัลลีลนั้น",
+       "ขยาย DNA แล้วตัดด้วย restriction enzyme ดูรูปแบบชิ้น",
+       "ใช้ monoclonal antibody จับแอนติเจนบนเซลล์แล้วอ่านด้วย flow cytometry",
+       "ใช้ probe ติดฉลากจับกับ DNA บนเมมเบรน",
+       "หาลำดับเบสทั้งยีนด้วย Sanger sequencing"
+      ],
+      "answer": 0,
+      "explain": "**PCR-SSP** อาศัย **sequence-specific primer** ที่ปลาย 3′ ตรงกับเบสของอัลลีลพอดี ถ้าไม่ตรง polymerase ต่อสายไม่ได้ จึง **มีแถบ = มีอัลลีลนั้น**\n- ตัดด้วย restriction enzyme คือ **PCR-RFLP**\n- mAb + flow คือการตรวจ phenotype\n- probe จับ DNA คือ PCR-SSO\n- sequencing ไม่ใช่ SSP",
+      "pearl": "SSP = primer จำเพาะอัลลีล",
+      "topic": "PCR-SSP principle",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     },
+     {
+      "id": "N06-2",
+      "kind": "mcq",
+      "stem": "PCR-SSP ของ HNA-1 ตัวอย่างหนึ่งให้แถบที่ 141 bp และ 219 bp genotype ของตัวอย่างนี้คืออะไร",
+      "choices": [
+       "HNA-1a/1a",
+       "HNA-1b/1b",
+       "HNA-1b/1c",
+       "HNA-1a/1b",
+       "HNA-1a/1b/1c"
+      ],
+      "answer": 3,
+      "explain": "ตามสไลด์ **141 bp = HNA-1a**, **219 bp = HNA-1b**, **191 bp = HNA-1c** มี 141 และ 219 จึงเป็น **1a/1b**\n- 1a/1a มีเฉพาะ 141\n- 1b/1b มีเฉพาะ 219\n- 1b/1c มี 219 กับ 191\n- 1a/1b/1c มีครบทั้ง 3 แถบ",
+      "pearl": "141 = 1a, 219 = 1b, 191 = 1c",
+      "topic": "Read gel 1a1b",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     },
+     {
+      "id": "N06-3",
+      "kind": "mcq",
+      "stem": "ตัวอย่างที่ให้แถบ PCR-SSP ของ HNA-1 ที่ 219 bp และ 191 bp ตรงกับ DNA ควบคุมตัวใดในสไลด์",
+      "choices": [
+       "Control 1: 1a1a",
+       "Control 4: 1b1c",
+       "Control 2: 1a1b",
+       "Control 3: 1b1b",
+       "Control 5: 1a1b1c"
+      ],
+      "answer": 1,
+      "explain": "219 bp = 1b และ 191 bp = 1c จึงเป็น **1b1c** (Control 4)\n- 1a1a ให้ 141 อย่างเดียว\n- 1a1b ให้ 141 + 219\n- 1b1b ให้ 219 อย่างเดียว\n- 1a1b1c ให้ 141 + 219 + 191",
+      "pearl": "219 + 191 = 1b1c",
+      "topic": "Read gel 1b1c",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     },
+     {
+      "id": "N06-4",
+      "kind": "mcq",
+      "stem": "ตามสไลด์ ชุดตรวจ HNA ระดับโมเลกุลที่มีขายในต่างประเทศครอบคลุมระบบใด",
+      "choices": [
+       "HNA-1 และ 2 เท่านั้น",
+       "HNA-2, 3 และ 4",
+       "HNA-1 ถึง 5 ครบทุกระบบ",
+       "HNA-3 เท่านั้น",
+       "HNA-1, 3, 4 และ 5"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ระบุว่าการตรวจ genotyping ด้วย PCR-SSP, PCR-RFLP มีขายเป็นชุดตรวจในต่างประเทศแล้วสำหรับ **HNA-1, 3, 4 และ 5** ไม่รวม HNA-2\n- เสริมนอกสไลด์: HNA-2 ต่างจากระบบอื่นตรงที่ความต่างหลักคือมีหรือไม่มีการแสดงออกของ CD177 จึงมักตรวจด้วย flow cytometry ด้วย mAb",
+      "pearl": "Kit molecular: HNA-1, 3, 4, 5",
+      "topic": "Molecular kits",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     },
+     {
+      "id": "N06-5",
+      "kind": "mcq",
+      "stem": "เหตุผลหลักที่มีการพัฒนาการตรวจ HNA ระดับโมเลกุลตามสไลด์คืออะไร",
+      "choices": [
+       "ต้นทุนของ PCR ถูกกว่า serology ทุกกรณี",
+       "แอนติบอดีต่อ HNA ตรวจด้วย PCR ได้โดยตรง",
+       "ข้อจำกัดของการตรวจทาง serology",
+       "แอนติเจน HNA ไม่มีบน neutrophil จึงต้องดู DNA",
+       "serology ตรวจได้เฉพาะ HLA ไม่ได้ตรวจ HNA"
+      ],
+      "answer": 2,
+      "explain": "สไลด์ระบุว่า **เนื่องด้วยข้อจำกัดของการตรวจทาง serology** (เช่น ขาด antisera) จึงพัฒนาการตรวจระดับชีวโมเลกุลถึง genotyping\n- PCR ตรวจ **แอนติเจน (ยีน)** ไม่ได้ตรวจแอนติบอดี\n- HNA อยู่บน neutrophil จริง\n- serology ตรวจ HNA ได้แต่มีข้อจำกัด\n- เรื่องต้นทุนไม่ใช่เหตุผลหลักที่สไลด์กล่าว",
+      "pearl": "serology มีข้อจำกัด → genotyping",
+      "topic": "Why molecular",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.3"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "n-07",
+    "title": "แอนติบอดีต่อโปรตีนในพลาสมา: IgA deficiency, anti-IgA และ anaphylactic เทียบ anaphylactoid",
+    "summary": "ผู้ได้พลาสมาซ้ำ 20–30% มีแอนติบอดีต่อโปรตีนในพลาสมา ผู้ขาด IgA ราวครึ่งหนึ่งมี anti-IgA ซึ่งทำให้แพ้รุนแรง แยก anaphylactic (IgE, ไม่มี IgA) จาก anaphylactoid (ไม่ผ่าน IgE, IgA ปกติ)",
+    "minutes": 12,
+    "source": "สไลด์ HNA & plasma protein หน้า 26–30",
+    "nl": [
+     "2.4",
+     "2.5"
+    ],
+    "md": "### แอนติบอดีต่อโปรตีนในพลาสมาพบบ่อยแค่ไหน\n1. หลังได้รับส่วนประกอบของพลาสมาหลายครั้ง ประมาณ **20–30% ของผู้ป่วย** ตรวจพบแอนติบอดีต่อโปรตีนในพลาสมา\n2. แอนติบอดีเหล่านี้เกิด **immune complex** กับส่วนประกอบต่าง ๆ ได้ เช่น **albumin, complement หรือ fibrinogen**\n3. พบ **anti-IgA ชนิด class-specific** ในผู้ป่วย **IgA-deficient** ก่อให้เกิดการแพ้อย่างรุนแรง ภาวะนี้พบได้ประมาณ **1:800**\n4. รายงานของ American Red Cross ตรวจ anti-IgA ในผู้ป่วยที่มี severe allergic reaction **359 ราย** พบ anti-IgA **17.5%**\n5. แอนติบอดีต่อ serum protein อื่นที่เกี่ยวกับการให้เลือดพบไม่มาก เช่น **anti-Factor VIII** ซึ่งส่วนใหญ่เป็น **IgG4** ที่ **ไม่กระตุ้นระบบ complement**\n6. มีรายงานแอนติบอดีต่อ determinant บน Ig ซึ่งอาจ **รบกวนการอ่านผลปฏิกิริยา**\n7. ปฏิกิริยาแพ้โปรตีนจากพลาสมา เช่น **erythema และ urticaria** พบประมาณ **3%** ของการให้ส่วนประกอบของเลือด เกิดได้ตั้งแต่ได้รับพลาสมา **ครั้งแรก** และบ่อยครั้งผู้ป่วยมีประวัติแพ้อยู่แล้ว\n\n### IgA deficiency และชนิดของ anti-IgA\nประมาณ **50%** ของผู้ป่วยที่ขาด IgA ตรวจพบ anti-IgA ต่อหลายส่วนของ IgA\n1. **Class-specific (anti-α)** จับ IgA ทุกชนิด\n2. **Subclass-specific (anti-α1 หรือ anti-α2)**\n3. **Allotype-specific (anti-A2m(1))**\n\nบางกรณีพบ anti-IgA ในผู้ที่มีระดับ IgA ปกติ เรียกว่า **limited specificity** (subclass หรือ allotype specific) พบในผู้ที่เคยได้รับพลาสมา ได้รับการฉีด Ig หรือหญิงตั้งครรภ์ ชื่อนี้มาจากที่แอนติบอดีทำปฏิกิริยาเพียงบางส่วนกับโปรตีนจาก IgA myeloma\n\n[[fig:aiga]]\n\n### Anaphylactic เทียบ anaphylactoid\n**IgA anaphylactic transfusion reaction** ดูจากปฏิกิริยาที่เกิด **ภายใน 1 ชั่วโมง** หลังได้รับส่วนประกอบของพลาสมา ในผู้ป่วยที่ขาด IgA (**< 0.05 mg/dL**) และตรวจพบ anti-IgA ในพลาสมา นอกจากนี้ยังมีรายงานผู้ที่มี IgA ปกติหรือต่ำ แล้วเกิด transfusion-related **anaphylactoid** reaction\n\n| | Anaphylactic | Anaphylactoid |\n|---|---|---|\n| กลไก | **Type I hypersensitivity** ผ่าน IgE บน mast cell และ basophil ปล่อย histamine | อาการคล้ายกัน แต่ **ไม่ผ่าน IgE** |\n| ความรุนแรง | รุนแรง | ไม่รุนแรงเท่า |\n| anti-IgA | **class-specific** anti-Ig | **limited serologic reactivity** |\n| IgA ในพลาสมา | **ไม่พบ** | **ปกติ** |\n\n[[fig:anaph]]\n\n> เสริมนอกสไลด์: กลไกของ anti-IgA reaction ในงานวิจัยยังถกเถียงกัน บางรายงานเสนอว่า IgG anti-IgA กระตุ้น complement ได้ด้วย ผู้ป่วยที่มี anti-IgA และเคยแพ้รุนแรงควรได้ส่วนประกอบเม็ดเลือดที่ **ล้าง (washed)** หรือพลาสมาจาก **ผู้บริจาคที่ขาด IgA**",
+    "pearls": [
+     "20–30% ของผู้ได้พลาสมาหลายครั้งมีแอนติบอดีต่อโปรตีนในพลาสมา",
+     "ผู้ขาด IgA ~50% มี anti-IgA: class (anti-α), subclass (anti-α1/α2), allotype (anti-A2m(1))",
+     "IgA anaphylactic reaction: ภายใน 1 ชม. หลังได้พลาสมา, IgA < 0.05 mg/dL, มี anti-IgA",
+     "Anaphylactoid: ไม่ผ่าน IgE, อาการน้อยกว่า, limited specificity, IgA ปกติ",
+     "Urticaria/erythema จากโปรตีนในพลาสมา ~3% เกิดได้ตั้งแต่ครั้งแรก"
+    ],
+    "mnem": [
+     {
+      "name": "ไม่มี IgA = แพ้หนัก",
+      "what": "แยก anaphylactic กับ anaphylactoid",
+      "lines": [
+       [
+        "0",
+        "IgA **ไม่มี** (< 0.05) + class-specific → **anaphylactic** ผ่าน IgE"
+       ],
+       [
+        "N",
+        "IgA **ปกติ** + limited specificity → **anaphylactoid** ไม่ผ่าน IgE"
+       ]
+      ],
+      "note": "ระดับ IgA ในพลาสมาคือข้อแยกที่ตรวจได้ง่ายที่สุด"
+     }
+    ],
+    "figs": {
+     "aiga": {
+      "title": "ชนิดของ anti-IgA",
+      "cap": "anti-IgA แบ่งตามส่วนที่จับ: **class-specific (anti-α)** จับ IgA ทุกตัว พบในผู้ **ขาด IgA** และทำให้แพ้รุนแรง ส่วน **subclass (anti-α1/α2)** และ **allotype (anti-A2m(1))** รวมเรียกว่า **limited specificity** พบได้แม้ในคนที่ IgA ปกติซึ่งเคยได้พลาสมา ฉีด Ig หรือตั้งครรภ์",
+      "svg": "<svg viewBox=\"0 0 420 222\" role=\"img\" aria-label=\"ชนิดของ anti-IgA และกลุ่มผู้ที่ตรวจพบ\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"150\" y=\"12\" width=\"120\" height=\"30\" rx=\"6\" class=\"bad\"/><text x=\"210.0\" y=\"31.3\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"210.0\" dy=\"0\">anti-IgA</tspan></text><line x1=\"170\" y1=\"42\" x2=\"72\" y2=\"80\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"210\" y1=\"42\" x2=\"210\" y2=\"80\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"250\" y1=\"42\" x2=\"348\" y2=\"80\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"10\" y=\"82\" width=\"124\" height=\"46\" rx=\"6\" class=\"bad\"/><text x=\"72.0\" y=\"102.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"72.0\" dy=\"0\">Class-specific</tspan><tspan x=\"72.0\" dy=\"1.25em\">anti-α (ทุก IgA)</tspan></text><rect x=\"148\" y=\"82\" width=\"124\" height=\"46\" rx=\"6\" class=\"ms\"/><text x=\"210.0\" y=\"102.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210.0\" dy=\"0\">Subclass</tspan><tspan x=\"210.0\" dy=\"1.25em\">anti-α1 หรือ anti-α2</tspan></text><rect x=\"286\" y=\"82\" width=\"124\" height=\"46\" rx=\"6\" class=\"ms\"/><text x=\"348.0\" y=\"102.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"348.0\" dy=\"0\">Allotype</tspan><tspan x=\"348.0\" dy=\"1.25em\">anti-A2m(1)</tspan></text><line x1=\"72\" y1=\"128\" x2=\"72\" y2=\"156\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"210\" y1=\"128\" x2=\"250\" y2=\"156\" class=\"ln\" marker-end=\"url(#ah)\"/><line x1=\"348\" y1=\"128\" x2=\"320\" y2=\"156\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"10\" y=\"158\" width=\"124\" height=\"56\" rx=\"6\" class=\"bad\"/><text x=\"72.0\" y=\"176.7\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"72.0\" dy=\"0\">ผู้ขาด IgA</tspan><tspan x=\"72.0\" dy=\"1.25em\">พบ anti-IgA ~50%</tspan><tspan x=\"72.0\" dy=\"1.25em\">→ แพ้รุนแรง</tspan></text><rect x=\"148\" y=\"158\" width=\"262\" height=\"56\" rx=\"6\" class=\"ms\"/><text x=\"279.0\" y=\"176.7\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"279.0\" dy=\"0\">Limited specificity</tspan><tspan x=\"279.0\" dy=\"1.25em\">พบได้ในคนที่ IgA ปกติ</tspan><tspan x=\"279.0\" dy=\"1.25em\">เคยได้พลาสมา ฉีด Ig หรือตั้งครรภ์</tspan></text></svg>"
+     },
+     "anaph": {
+      "title": "Anaphylactic เทียบ anaphylactoid",
+      "cap": "สองภาวะอาการคล้ายกัน ต่างกันที่ **กลไก** (IgE หรือไม่) **ระดับ IgA** (ไม่มีหรือปกติ) **ชนิด anti-IgA** (class-specific หรือ limited) และ **ความรุนแรง**",
+      "svg": "<svg viewBox=\"0 0 420 222\" role=\"img\" aria-label=\"เปรียบเทียบ anaphylactic และ anaphylactoid reaction\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"118\" y=\"10\" width=\"142\" height=\"32\" rx=\"6\" class=\"bad\"/><text x=\"189.0\" y=\"30.3\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"189.0\" dy=\"0\">Anaphylactic</tspan></text><rect x=\"268\" y=\"10\" width=\"142\" height=\"32\" rx=\"6\" class=\"ms\"/><text x=\"339.0\" y=\"30.3\" class=\"mid b\" style=\"font-size:12px\"><tspan x=\"339.0\" dy=\"0\">Anaphylactoid</tspan></text><rect x=\"10\" y=\"50\" width=\"100\" height=\"36\" rx=\"6\" class=\"sk\"/><text x=\"60.0\" y=\"71.8\" class=\"mid b\" style=\"font-size:10.5px\"><tspan x=\"60.0\" dy=\"0\">กลไก</tspan></text><rect x=\"118\" y=\"50\" width=\"142\" height=\"36\" rx=\"6\" class=\"bx\"/><text x=\"189.0\" y=\"65.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"189.0\" dy=\"0\">Type I ผ่าน IgE</tspan><tspan x=\"189.0\" dy=\"1.25em\">mast cell → histamine</tspan></text><rect x=\"268\" y=\"50\" width=\"142\" height=\"36\" rx=\"6\" class=\"bx\"/><text x=\"339.0\" y=\"71.8\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"339.0\" dy=\"0\">ไม่ผ่าน IgE</tspan></text><rect x=\"10\" y=\"92\" width=\"100\" height=\"36\" rx=\"6\" class=\"sk\"/><text x=\"60.0\" y=\"113.8\" class=\"mid b\" style=\"font-size:10.5px\"><tspan x=\"60.0\" dy=\"0\">IgA ในพลาสมา</tspan></text><rect x=\"118\" y=\"92\" width=\"142\" height=\"36\" rx=\"6\" class=\"bx\"/><text x=\"189.0\" y=\"107.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"189.0\" dy=\"0\">ไม่พบ</tspan><tspan x=\"189.0\" dy=\"1.25em\">(&lt; 0.05 mg/dL)</tspan></text><rect x=\"268\" y=\"92\" width=\"142\" height=\"36\" rx=\"6\" class=\"bx\"/><text x=\"339.0\" y=\"113.8\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"339.0\" dy=\"0\">ปกติ</tspan></text><rect x=\"10\" y=\"134\" width=\"100\" height=\"36\" rx=\"6\" class=\"sk\"/><text x=\"60.0\" y=\"155.8\" class=\"mid b\" style=\"font-size:10.5px\"><tspan x=\"60.0\" dy=\"0\">anti-IgA</tspan></text><rect x=\"118\" y=\"134\" width=\"142\" height=\"36\" rx=\"6\" class=\"bx\"/><text x=\"189.0\" y=\"155.8\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"189.0\" dy=\"0\">class-specific</tspan></text><rect x=\"268\" y=\"134\" width=\"142\" height=\"36\" rx=\"6\" class=\"bx\"/><text x=\"339.0\" y=\"155.8\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"339.0\" dy=\"0\">limited specificity</tspan></text><rect x=\"10\" y=\"176\" width=\"100\" height=\"36\" rx=\"6\" class=\"sk\"/><text x=\"60.0\" y=\"197.8\" class=\"mid b\" style=\"font-size:10.5px\"><tspan x=\"60.0\" dy=\"0\">ความรุนแรง</tspan></text><rect x=\"118\" y=\"176\" width=\"142\" height=\"36\" rx=\"6\" class=\"bx\"/><text x=\"189.0\" y=\"197.8\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"189.0\" dy=\"0\">รุนแรง ช็อกได้</tspan></text><rect x=\"268\" y=\"176\" width=\"142\" height=\"36\" rx=\"6\" class=\"bx\"/><text x=\"339.0\" y=\"197.8\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"339.0\" dy=\"0\">น้อยกว่า</tspan></text></svg>"
+     }
+    },
+    "items": [
+     {
+      "id": "N07-1",
+      "kind": "mcq",
+      "stem": "ผู้ป่วยเกิดความดันต่ำ หลอดลมตีบ และผื่นภายใน 15 นาทีหลังเริ่มให้ FFP ตรวจพบ IgA < 0.05 mg/dL และ class-specific anti-IgA ภาวะนี้จัดเป็นแบบใด",
+      "choices": [
+       "Anaphylactic reaction ผ่าน IgE (type I hypersensitivity)",
+       "Anaphylactoid reaction ที่ไม่ผ่าน IgE",
+       "Febrile non-haemolytic transfusion reaction",
+       "Transfusion-related acute lung injury",
+       "Delayed haemolytic transfusion reaction"
+      ],
+      "answer": 0,
+      "explain": "เกิด **ภายใน 1 ชั่วโมง** หลังได้พลาสมา **IgA < 0.05 mg/dL** และมี **class-specific anti-IgA** ตรงกับ **IgA anaphylactic reaction** ซึ่งสไลด์อธิบายว่าเกิดผ่าน type I hypersensitivity (IgE บน mast cell และ basophil ปล่อย histamine)\n- anaphylactoid พบในคนที่ IgA ปกติและมี anti-IgA แบบ limited specificity อาการน้อยกว่า\n- FNHTR อาการเด่นคือไข้\n- TRALI คือปอดบวมน้ำ\n- DHTR เกิดหลายวันต่อมาและเป็นเรื่องเม็ดเลือดแดง",
+      "pearl": "IgA ไม่มี + class-specific anti-IgA = anaphylactic",
+      "topic": "Anaphylactic",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.4",
+       "2.5"
+      ]
+     },
+     {
+      "id": "N07-2",
+      "kind": "mcq",
+      "stem": "ข้อใดเป็นลักษณะของ transfusion-related anaphylactoid reaction ตามสไลด์",
+      "choices": [
+       "ผ่าน IgE รุนแรงมาก และไม่พบ IgA ในพลาสมา",
+       "เกิดจาก IgG anti-HNA-3a ในพลาสมาผู้บริจาค",
+       "อาการคล้าย anaphylaxis แต่ไม่ผ่าน IgE รุนแรงน้อยกว่า พบ anti-IgA แบบ limited specificity และ IgA ในพลาสมาปกติ",
+       "เกิดหลังให้เลือด 7–10 วันพร้อมเกล็ดเลือดต่ำ",
+       "พบเฉพาะผู้ที่ไม่เคยได้รับพลาสมาหรือตั้งครรภ์"
+      ],
+      "answer": 2,
+      "explain": "สไลด์อธิบาย **anaphylactoid** ว่าอาการทางคลินิกคล้าย anaphylactic แต่ **ไม่ได้เกิดผ่าน IgE** อาการไม่รุนแรง พบ **anti-IgA of limited serologic reactivity** และ **IgA ในพลาสมาปกติ**\n- ผ่าน IgE และไม่มี IgA คือ anaphylactic\n- anti-HNA-3a เกี่ยวกับ TRALI\n- เกล็ดเลือดต่ำหลัง 7–10 วันคือ PTP\n- limited specificity มักพบในผู้ที่เคยได้พลาสมา ฉีด Ig หรือตั้งครรภ์",
+      "pearl": "Anaphylactoid: ไม่ผ่าน IgE, IgA ปกติ",
+      "topic": "Anaphylactoid",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.4"
+      ]
+     },
+     {
+      "id": "N07-3",
+      "kind": "mcq",
+      "stem": "ผู้ป่วยที่ขาด IgA ตรวจพบ anti-IgA ประมาณร้อยละเท่าใดตามสไลด์",
+      "choices": [
+       "ประมาณ 3%",
+       "ประมาณ 17.5%",
+       "ประมาณ 20–30%",
+       "เกือบ 100%",
+       "ประมาณ 50%"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ระบุว่า **ประมาณ 50% ของผู้ป่วยที่ขาด IgA** ตรวจพบ anti-IgA ต่อหลายส่วนของ IgA\n- 3% คือความถี่ของปฏิกิริยา erythema/urticaria หลังให้ส่วนประกอบของเลือด\n- 17.5% คือสัดส่วนที่พบ anti-IgA ในผู้ป่วย severe allergic reaction 359 รายของ American Red Cross\n- 20–30% คือผู้ป่วยที่ได้พลาสมาหลายครั้งแล้วพบแอนติบอดีต่อโปรตีนในพลาสมา",
+      "pearl": "ขาด IgA → มี anti-IgA ~50%",
+      "topic": "Anti-IgA prevalence",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.4"
+      ]
+     },
+     {
+      "id": "N07-4",
+      "kind": "mcq",
+      "stem": "ตามสไลด์ แอนติบอดีต่อ Factor VIII ที่พบเกี่ยวกับการให้เลือดส่วนใหญ่มีลักษณะใด",
+      "choices": [
+       "เป็น IgE ที่ทำให้เกิด anaphylaxis",
+       "เป็น IgG4 ซึ่งไม่กระตุ้นระบบ complement",
+       "เป็น IgM ที่ทำให้เม็ดเลือดแดงแตก",
+       "เป็น IgA ที่ผ่านรกได้",
+       "เป็น IgG3 ที่กระตุ้น complement อย่างแรง"
+      ],
+      "answer": 1,
+      "explain": "สไลด์ระบุว่ามีรายงานแอนติบอดีต่อ serum protein ไม่มากที่เกี่ยวกับการให้เลือด เช่น **anti-Factor VIII** แต่ส่วนใหญ่เป็น **IgG4** ซึ่ง **ไม่กระตุ้น complement**\n- ตัวเลือกอื่นไม่ตรงกับคุณสมบัติที่สไลด์กล่าว (IgA ไม่ผ่านรก และ IgG3 เป็น subclass ที่กระตุ้น complement ได้ดี)",
+      "pearl": "anti-FVIII ส่วนใหญ่ = IgG4 ไม่กระตุ้น complement",
+      "topic": "Anti-FVIII",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.4"
+      ]
+     },
+     {
+      "id": "N07-5",
+      "kind": "mcq",
+      "stem": "หญิงที่มีระดับ IgA ปกติแต่ตรวจพบ anti-α1 หลังเคยตั้งครรภ์และได้รับพลาสมา แอนติบอดีนี้จัดเป็นแบบใด",
+      "choices": [
+       "class-specific anti-IgA ของผู้ขาด IgA",
+       "allotype-specific anti-A2m(1) ของผู้ขาด IgA เท่านั้น",
+       "autoantibody ต่อ IgA ของตนเอง",
+       "anti-IgA of limited specificity (subclass-specific)",
+       "anti-IgE ที่ทำให้เกิด type I reaction"
+      ],
+      "answer": 3,
+      "explain": "anti-IgA ที่พบในคน **IgA ปกติ** เรียกว่า **limited specificity** อาจเป็นแบบ subclass-specific (anti-α1 หรือ α2) หรือ allotype-specific (anti-A2m(1)) พบในผู้ที่เคยได้รับพลาสมา ฉีด Ig หรือตั้งครรภ์\n- class-specific (anti-α) จับ IgA ทุกชนิด คนที่มี IgA ปกติจึงไม่ควรมี\n- anti-A2m(1) เป็นอีกแบบของ limited specificity และพบได้ในคน IgA ปกติด้วย\n- แอนติบอดีนี้ไม่ได้จับ IgA ทุกตัวของตนเองและไม่ใช่ anti-IgE",
+      "pearl": "IgA ปกติ + anti-IgA = limited specificity",
+      "topic": "Limited specificity",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.4"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "n-08",
+    "title": "Haptoglobin deficiency, การตรวจ tryptase และเคสแพ้ถั่วลิสงผ่านพลาสมา",
+    "summary": "allergen ในพลาสมาที่สำคัญคือ IgA และ haptoglobin ในคนเอเชียตะวันออก ภาวะขาด Hp พบบ่อยกว่าขาด IgA tryptase ยืนยัน mast cell activation และเคสแพ้ถั่วลิสงแสดงว่า allergen จากอาหารผู้บริจาคผ่านพลาสมาได้",
+    "minutes": 10,
+    "source": "สไลด์ HNA & plasma protein หน้า 31–37",
+    "nl": [
+     "2.4",
+     "2.5"
+    ],
+    "md": "### Plasma proteins as allergens\nallergen ที่ทำให้เกิด allergic transfusion reaction คือโปรตีนในพลาสมา เช่น\n1. **IgA** (Vyas 1968, Schmidt 1969, Sandler 1995)\n2. **Haptoglobin (Hp)** (Koda 2000, Shimada 2002)\n\n### Haptoglobin deficiency สำคัญกับคนเอเชีย\n1. ความถี่ของอัลลีล **HPdel** ในประชากรเอเชียตะวันออกและเอเชียตะวันออกเฉียงใต้ประมาณ **1.5–3%**\n2. อุบัติการณ์ของภาวะขาด Hp จึงประมาณ **1/1,000 ถึง 1/4,000**\n3. **ไม่พบ** อัลลีลนี้ในประชากรแอฟริกา เอเชียตะวันตก เอเชียใต้ และยุโรป\n4. ในทางกลับกัน ภาวะขาด IgA ในคนญี่ปุ่นรายงานไว้ประมาณ **1/30,000** ต่ำกว่าคนยุโรป (**1/2,500**)\n\n[[fig:asia]]\n\n> ดังนั้นเมื่อคนเอเชียตะวันออกแพ้รุนแรงหลังได้พลาสมา ต้องคิดถึง **ภาวะขาด haptoglobin** ด้วย ไม่ใช่เฉพาะขาด IgA\n\n### Laboratory tests: tryptase\n1. **Tryptase** เป็น serine proteinase ที่พบมากที่สุดใน secretory granule ของ **mast cell**\n2. ระดับ tryptase ที่สูงขึ้นในซีรัม พลาสมา หรือสารน้ำอื่น เข้าได้กับ **mast cell activation** ใน systemic anaphylaxis และ immediate hypersensitivity (Schwartz 1987, 1995)\n3. เสริมนอกสไลด์: ควรเก็บตัวอย่างเร็วหลังเกิดอาการ เพราะระดับขึ้นแล้วลดลงภายในไม่กี่ชั่วโมง และเทียบกับค่าพื้นฐานของผู้ป่วยถ้ามี\n\n### แนวทางสืบค้นผู้ป่วยแพ้รุนแรงหลังให้เลือด (สรุปจากเนื้อหาคาบ)\n1. วัด **tryptase** เพื่อยืนยัน mast cell activation\n2. วัด **ระดับ IgA** และหา **anti-IgA**\n3. วัด **haptoglobin** (สำคัญในคนเอเชีย)\n4. ตัดสาเหตุอื่น เช่น แพ้ยา latex ภาวะขาด C4 anti-HLA และ TRALI\n\n### เคส: แพ้ถั่วลิสงผ่านเลือดผู้บริจาค\n[[anim:peanut]]\n\nบทเรียนของเคสนี้\n1. allergen จาก **อาหารของผู้บริจาค** ผ่านมาในพลาสมาได้ ถ้าทนการย่อย เช่น Ara h2\n2. ค่า **tryptase** ที่สูงช่วยยืนยันว่าเป็น type I reaction\n3. การสืบค้นต้องตัดภาวะขาดโปรตีน (IgA, C4, Hp) และสาเหตุอื่นออกให้ครบ",
+    "pearls": [
+     "Plasma protein allergens: IgA และ haptoglobin",
+     "HPdel ในเอเชียตะวันออก/ตะวันออกเฉียงใต้ 1.5–3% → ขาด Hp 1/1,000–1/4,000 (ไม่พบในแอฟริกา ยุโรป)",
+     "ขาด IgA: ญี่ปุ่น 1/30,000, ยุโรป 1/2,500",
+     "Tryptase = serine proteinase หลักของ mast cell ↑ ใน systemic anaphylaxis",
+     "เคสถั่วลิสง: tryptase 24 µg/L (ปกติ < 5), Ara h2 ทนการย่อย ผ่านพลาสมาผู้บริจาค"
+    ],
+    "figs": {
+     "asia": {
+      "title": "ความชุกของภาวะขาด haptoglobin เทียบขาด IgA",
+      "cap": "ความยาวแถบคือจำนวนผู้ที่มีภาวะนั้นต่อประชากร 100,000 คน แถบ Hp แสดงเป็นช่วง 25–100 คน (1/4,000–1/1,000) ในเอเชียตะวันออกและตะวันออกเฉียงใต้ ขณะที่ขาด IgA ในญี่ปุ่นมีเพียงราว 3 คน และในยุโรป 40 คน อัลลีล HPdel ไม่พบในแอฟริกาและยุโรป",
+      "svg": "<svg viewBox=\"0 0 420 212\" role=\"img\" aria-label=\"เปรียบเทียบความชุกของภาวะขาด haptoglobin และขาด IgA\" xmlns=\"http://www.w3.org/2000/svg\"><text x=\"10\" y=\"14\" class=\"sm b mu\"><tspan x=\"10\" dy=\"0\">ภาวะขาด haptoglobin เทียบกับขาด IgA (ต่อประชากร 100,000 คน)</tspan></text><text x=\"10\" y=\"46\" class=\"sm b\"><tspan x=\"10\" dy=\"0\">ขาด Hp</tspan><tspan x=\"10\" dy=\"1.25em\">เอเชียตะวันออก/ตอ.ใต้</tspan></text><rect x=\"150\" y=\"34\" width=\"60\" height=\"22\" rx=\"3\" class=\"acf\"/><rect x=\"210.0\" y=\"34\" width=\"180\" height=\"22\" rx=\"3\" class=\"ac\"/><text x=\"150\" y=\"72\" class=\"xs\"><tspan x=\"150\" dy=\"0\">1/4,000 ถึง 1/1,000 (25–100 คน)</tspan></text><text x=\"10\" y=\"106\" class=\"sm b\"><tspan x=\"10\" dy=\"0\">ขาด IgA</tspan><tspan x=\"10\" dy=\"1.25em\">ยุโรป</tspan></text><rect x=\"150\" y=\"94\" width=\"96\" height=\"22\" rx=\"3\" class=\"waf\"/><text x=\"252.0\" y=\"110\" class=\"xs\"><tspan x=\"252.0\" dy=\"0\">1/2,500 (40 คน)</tspan></text><text x=\"10\" y=\"156\" class=\"sm b\"><tspan x=\"10\" dy=\"0\">ขาด IgA</tspan><tspan x=\"10\" dy=\"1.25em\">ญี่ปุ่น</tspan></text><rect x=\"150\" y=\"144\" width=\"8\" height=\"22\" rx=\"3\" class=\"waf\"/><text x=\"164\" y=\"160\" class=\"xs\"><tspan x=\"164\" dy=\"0\">1/30,000 (~3 คน)</tspan></text><text x=\"210\" y=\"200\" class=\"mid xs b tac\"><tspan x=\"210\" dy=\"0\">ในคนเอเชียตะวันออก ขาด Hp พบบ่อยกว่าขาด IgA หลายเท่า</tspan></text></svg>"
+     }
+    },
+    "anims": {
+     "peanut": {
+      "title": "เคสแพ้ถั่วลิสงจากพลาสมาผู้บริจาค",
+      "svg": "<svg viewBox=\"0 0 420 246\" role=\"img\" aria-label=\"ลำดับเหตุการณ์เคสแพ้ถั่วลิสงจากพลาสมาผู้บริจาค\" xmlns=\"http://www.w3.org/2000/svg\"><g data-s=\"1\"><rect x=\"10\" y=\"8\" width=\"400\" height=\"38\" rx=\"6\" class=\"sk\"/><text x=\"210.0\" y=\"24.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210.0\" dy=\"0\">ผู้บริจาค 3 ใน 5 คนกินถั่วลิสงตอนเย็นก่อนบริจาค</tspan><tspan x=\"210.0\" dy=\"1.25em\">Ara h2 ทนการย่อย → อยู่ในพลาสมา</tspan></text></g><g data-s=\"2\"><line x1=\"210\" y1=\"46\" x2=\"210\" y2=\"55\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"10\" y=\"56\" width=\"400\" height=\"38\" rx=\"6\" class=\"wa\"/><text x=\"210.0\" y=\"72.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210.0\" dy=\"0\">pooled buffy-coat platelet (leukoreduced, ABO ตรง)</tspan><tspan x=\"210.0\" dy=\"1.25em\">ให้เด็กชาย 6 ปี ALL ที่เคยแพ้ถั่วลิสง</tspan></text></g><g data-s=\"3\"><line x1=\"210\" y1=\"94\" x2=\"210\" y2=\"103\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"10\" y=\"104\" width=\"400\" height=\"38\" rx=\"6\" class=\"bad\"/><text x=\"210.0\" y=\"120.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210.0\" dy=\"0\">ระหว่างให้: ผื่น angioedema</tspan><tspan x=\"210.0\" dy=\"1.25em\">ความดันต่ำ หายใจลำบาก</tspan></text></g><g data-s=\"4\"><line x1=\"210\" y1=\"142\" x2=\"210\" y2=\"151\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"10\" y=\"152\" width=\"400\" height=\"38\" rx=\"6\" class=\"ms\"/><text x=\"210.0\" y=\"168.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210.0\" dy=\"0\">tryptase 24 µg/L (ปกติ &lt; 5)</tspan><tspan x=\"210.0\" dy=\"1.25em\">→ mast cell activation = type I</tspan></text></g><g data-s=\"5\"><line x1=\"210\" y1=\"190\" x2=\"210\" y2=\"199\" class=\"ln\" marker-end=\"url(#ah)\"/><rect x=\"10\" y=\"200\" width=\"400\" height=\"38\" rx=\"6\" class=\"ok\"/><text x=\"210.0\" y=\"216.2\" class=\"mid\" style=\"font-size:10.5px\"><tspan x=\"210.0\" dy=\"0\">ตัดออก: ขาด IgA/C4/Hp, แพ้ยา/latex, anti-HLA, TRALI</tspan><tspan x=\"210.0\" dy=\"1.25em\">→ แพ้ allergen ที่ติดมากับพลาสมาผู้บริจาค</tspan></text></g></svg>",
+      "steps": [
+       {
+        "t": "ผู้บริจาค",
+        "cap": "ผู้บริจาค 3 ใน 5 คนที่ถูกติดต่อหลังเกิดเหตุ จำได้ว่า **กินถั่วลิสงหลายกำมือในคืนก่อนบริจาค** allergen หลัก **Ara h2 ทนต่อการย่อยมาก** จึงผ่านเข้ากระแสเลือดได้"
+       },
+       {
+        "t": "ผลิตภัณฑ์และผู้รับ",
+        "cap": "ผู้ป่วยเด็กชาย 6 ปี เป็น **ALL** ได้รับ leuko-reduced pooled buffy-coat platelet ที่ ABO ตรงกัน แม่เล่าว่าตอนอายุ 1 ปีเคยแพ้หลังกินถั่วลิสง"
+       },
+       {
+        "t": "อาการ",
+        "cap": "ระหว่างให้เกิด **ผื่น angioedema ความดันต่ำ และหายใจลำบาก** = anaphylaxis"
+       },
+       {
+        "t": "tryptase",
+        "cap": "วัด **mast-cell tryptase ทันทีหลังเกิดอาการ ได้ 24 µg/L** (ปกติ < 5) ยืนยันว่ามี mast cell activation แบบ **type I allergic reaction**"
+       },
+       {
+        "t": "ตัดสาเหตุอื่น",
+        "cap": "ตรวจละเอียดแล้วไม่พบภาวะขาด **IgA, C4 หรือ haptoglobin** ไม่แพ้ยาหรือ latex ไม่มี anti-HLA และไม่ใช่ TRALI สรุปว่าเกิดจาก **allergen ในอาหารของผู้บริจาคที่ส่งผ่านมากับพลาสมา**"
+       }
+      ]
+     }
+    },
+    "items": [
+     {
+      "id": "N08-1",
+      "kind": "mcq",
+      "stem": "เหตุใดในประชากรเอเชียตะวันออก ภาวะขาด haptoglobin จึงสำคัญต่อ allergic transfusion reaction มากกว่าภาวะขาด IgA",
+      "choices": [
+       "อัลลีล HPdel พบ 1.5–3% ทำให้ขาด Hp ราว 1/1,000–1/4,000 ขณะที่ขาด IgA ในคนญี่ปุ่นพบเพียงราว 1/30,000",
+       "haptoglobin เป็น IgE จึงทำให้แพ้รุนแรงกว่า IgA",
+       "คนเอเชียตะวันออกไม่มียีน IgA จึงไม่เกิด anti-IgA",
+       "อัลลีล HPdel พบบ่อยที่สุดในคนยุโรปและแอฟริกา",
+       "ภาวะขาด IgA พบบ่อยในคนญี่ปุ่นมากกว่าคนยุโรป"
+      ],
+      "answer": 0,
+      "explain": "ตามสไลด์ **HPdel** มีความถี่อัลลีล **1.5–3%** ในเอเชียตะวันออกและตะวันออกเฉียงใต้ ภาวะขาด Hp จึงพบ **1/1,000–1/4,000** ส่วนขาด IgA ในคนญี่ปุ่นพบเพียง **1/30,000** (ยุโรป 1/2,500)\n- haptoglobin ไม่ใช่ IgE\n- คนเอเชียมี IgA ตามปกติ เพียงภาวะขาดพบน้อย\n- HPdel ไม่พบในยุโรปและแอฟริกา\n- ขาด IgA ในญี่ปุ่นพบน้อยกว่ายุโรป",
+      "pearl": "เอเชียตะวันออก: ขาด Hp พบบ่อยกว่าขาด IgA",
+      "topic": "Hp deficiency in Asia",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.4"
+      ]
+     },
+     {
+      "id": "N08-2",
+      "kind": "mcq",
+      "stem": "การตรวจ tryptase ในซีรัมหลังเกิดปฏิกิริยาจากการให้เลือดมีประโยชน์อย่างไร",
+      "choices": [
+       "ยืนยันว่ามีเม็ดเลือดแดงแตกในหลอดเลือด",
+       "บอกชนิดของแอนติบอดีต่อ HNA",
+       "บอกระดับ IgA ในพลาสมาผู้ป่วย",
+       "ยืนยันว่ามี mast cell activation ซึ่งเข้าได้กับ systemic anaphylaxis",
+       "ยืนยันว่ามีการติดเชื้อแบคทีเรียในถุงเลือด"
+      ],
+      "answer": 3,
+      "explain": "**Tryptase** เป็น serine proteinase ที่มีมากที่สุดใน granule ของ **mast cell** ระดับที่สูงขึ้นบ่งว่ามี **mast cell activation** เช่นใน systemic anaphylaxis และ immediate hypersensitivity\n- เม็ดเลือดแดงแตกดูจาก hemolysis markers\n- ชนิด anti-HNA ใช้ MAIGA หรือแผงผู้บริจาค\n- ระดับ IgA ต้องวัดโดยตรง\n- การปนเปื้อนแบคทีเรียตรวจด้วยการเพาะเชื้อ",
+      "pearl": "tryptase ↑ = mast cell activation",
+      "topic": "Tryptase",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.5"
+      ]
+     },
+     {
+      "id": "N08-3",
+      "kind": "mcq",
+      "stem": "เด็ก ALL เกิด anaphylaxis ระหว่างได้ pooled buffy-coat platelet ระดับ tryptase 24 µg/L และตัดภาวะขาด IgA, C4, haptoglobin และ anti-HLA ออกแล้ว ผู้บริจาค 3 ใน 5 รายกินถั่วลิสงคืนก่อนบริจาค กลไกที่น่าจะเป็นคืออะไร",
+      "choices": [
+       "anti-IgA ในผู้ป่วยที่ขาด IgA",
+       "allergen จากถั่วลิสง (Ara h2) ที่ทนการย่อยผ่านมากับพลาสมาผู้บริจาค กระตุ้น type I reaction ในเด็กที่แพ้ถั่วลิสง",
+       "anti-HLA ในพลาสมาผู้บริจาคทำให้เกิด TRALI",
+       "anti-haptoglobin ในผู้ป่วยที่ขาด haptoglobin",
+       "แอนติบอดีต่อ HPA ทำให้เกล็ดเลือดถูกทำลาย"
+      ],
+      "answer": 1,
+      "explain": "tryptase **24 µg/L** (ปกติ < 5) ยืนยัน **type I** และตัดภาวะขาด IgA, C4, Hp รวมถึง anti-HLA และ TRALI แล้ว เด็กเคยแพ้ถั่วลิสง และผู้บริจาคหลายรายกินถั่วลิสง allergen หลัก **Ara h2 ทนการย่อยมาก** จึงผ่านมากับพลาสมา\n- ตัวเลือก anti-IgA, anti-Hp และ anti-HLA/TRALI ถูกตัดออกแล้วในเคส\n- anti-HPA ทำให้เกล็ดเลือดต่ำ ไม่ใช่ anaphylaxis",
+      "pearl": "allergen อาหารของผู้บริจาคผ่านพลาสมาได้",
+      "topic": "Peanut case",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.4",
+       "2.5"
+      ]
+     },
+     {
+      "id": "N08-4",
+      "kind": "mcq",
+      "stem": "โปรตีนในพลาสมาคู่ใดที่สไลด์ระบุว่าเป็น allergen สำคัญของ allergic transfusion reaction",
+      "choices": [
+       "albumin และ fibrinogen",
+       "Factor VIII และ von Willebrand factor",
+       "transferrin และ ferritin",
+       "C-reactive protein และ IgG",
+       "IgA และ haptoglobin"
+      ],
+      "answer": 4,
+      "explain": "สไลด์ “Plasma proteins as allergens” ระบุ **IgA** (Vyas 1968, Schmidt 1969, Sandler 1995) และ **haptoglobin** (Koda 2000, Shimada 2002)\n- albumin และ fibrinogen ถูกกล่าวว่าเกิด immune complex กับแอนติบอดีได้ แต่ไม่ใช่ allergen หลักที่สไลด์ยก\n- anti-FVIII ส่วนใหญ่เป็น IgG4\n- ตัวเลือกอื่นไม่อยู่ในบทเรียน",
+      "pearl": "Allergen หลัก: IgA และ Hp",
+      "topic": "Allergens",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.4"
+      ]
+     },
+     {
+      "id": "N08-5",
+      "kind": "mcq",
+      "stem": "ตามสไลด์ อุบัติการณ์ของภาวะขาด IgA ในคนญี่ปุ่นเทียบกับคนยุโรปเป็นอย่างไร",
+      "choices": [
+       "ญี่ปุ่นประมาณ 1/2,500 สูงกว่ายุโรปซึ่งประมาณ 1/30,000",
+       "เท่ากันที่ประมาณ 1/800",
+       "ญี่ปุ่นประมาณ 1/30,000 ต่ำกว่ายุโรปซึ่งประมาณ 1/2,500",
+       "ญี่ปุ่นประมาณ 1/1,000 และยุโรปไม่พบเลย",
+       "ญี่ปุ่นประมาณ 1/4,000 และยุโรปประมาณ 1/1,000"
+      ],
+      "answer": 2,
+      "explain": "สไลด์ระบุว่าภาวะขาด IgA ในคนญี่ปุ่นประมาณ **1/30,000** ซึ่งต่ำกว่าคนยุโรป (**1/2,500**)\n- 1/800 เป็นตัวเลขของภาวะขาด IgA ที่มี anti-IgA ในหน้าก่อน (ไม่ได้แยกเชื้อชาติ)\n- 1/1,000–1/4,000 คือภาวะขาด **haptoglobin** ในเอเชียตะวันออก",
+      "pearl": "ขาด IgA: ญี่ปุ่น 1/30,000 < ยุโรป 1/2,500",
+      "topic": "IgA def frequency",
+      "src": "สไลด์ MT440 HNA & plasma protein",
+      "ref": [],
+      "nl": [
+       "2.4"
+      ]
+     }
+    ]
+   }
+  ],
+  "meq": [
+   {
+    "id": "N-MEQ-01",
+    "part": "MEQ",
+    "lec": "2",
+    "lecture": "HNA & plasma protein",
+    "topic": "ทารกแรกเกิด neutropenia กับการสืบค้นแอนติบอดีต่อ granulocyte",
+    "vignette": "ทารกเพศหญิงอายุ 6 วัน คลอดครบกำหนด เป็นบุตรคนแรก มาด้วยสะดืออักเสบและตุ่มหนองที่ผิวหนัง CBC: Hb และเกล็ดเลือดปกติ absolute neutrophil count 150/µL แม่สุขภาพดี ไม่มีประวัติได้รับเลือด ไขกระดูกของทารกมีเซลล์ตั้งต้นของ granulocyte ครบ",
+    "questions": [
+     {
+      "q": "1. จงบอกการวินิจฉัยแยกโรคอย่างน้อย 3 ภาวะ และภาวะที่น่าจะเป็นที่สุด",
+      "a": "1. **Neonatal alloimmune neutropenia (NAIN/NIN)** — น่าจะเป็นที่สุด: ทารกแรกเกิด neutropenia แยกเดี่ยว ไขกระดูกสร้างได้ และเกิดได้ตั้งแต่ครรภ์แรก\n2. Autoimmune neutropenia (เช่นแม่มี autoimmune disease แล้ว IgG ผ่านรก)\n3. Severe congenital neutropenia เช่น **Kostmann's syndrome** (ไขกระดูกมักหยุดการเจริญที่ระยะ promyelocyte — เสริม)\n4. Neutropenia จากการติดเชื้อรุนแรง"
+     },
+     {
+      "q": "2. จงวางแผนการตรวจทางห้องปฏิบัติการเพื่อยืนยัน โดยระบุวิธีคัดกรองและวิธีหาความจำเพาะ",
+      "a": "1. **คัดกรอง** พลาสมาแม่และทารกด้วย **GAT + GIFT** กับ panel granulocyte ที่ทราบชนิด และ crossmatch ซีรัมแม่กับ **granulocyte ของพ่อ** (ตามคำแนะนำ ISBT GIWP)\n2. **หาความจำเพาะ** ด้วย **MAIGA** (ใช้ mAb ต่อ CD16, CD177, CD11b, CD11a) หรือ MPHA กับแผงผู้บริจาคที่ทราบชนิด\n3. **แยก anti-HLA** ด้วย MAIGA หรือซีรัมที่ดูดซับ HLA\n4. **Genotyping** พ่อ แม่ ทารก ด้วย PCR-SSP เพื่อยืนยันว่าทารกได้แอนติเจนจากพ่อที่แม่ไม่มี"
+     },
+     {
+      "q": "3. ผลพบว่าซีรัมแม่และทารกบวกกับ granulocyte ที่เป็น HNA-1a+ เท่านั้น PCR-SSP ของแม่มีแถบ 219 bp อย่างเดียว พ่อมี 141 และ 219 bp จงแปลผล",
+      "a": "1. แม่มีแถบ 219 bp อย่างเดียว = **HNA-1b/1b** (ไม่มี HNA-1a)\n2. พ่อมี 141 + 219 bp = **HNA-1a/1b**\n3. ทารกน่าจะได้ HNA-1a จากพ่อ (ควรตรวจยืนยัน genotype ของทารก)\n4. แอนติบอดีบวกเฉพาะเซลล์ HNA-1a+ = **anti-HNA-1a**\n\nสรุป: **NAIN จาก maternal anti-HNA-1a**"
+     },
+     {
+      "q": "4. จงให้คำแนะนำการรักษาและการพยากรณ์โรค รวมถึงความเสี่ยงในครรภ์ถัดไป",
+      "a": "1. รักษาการติดเชื้อ และให้ **G-CSF** เพื่อเพิ่มการสร้าง granulocyte (ช่วยเร่งการกำจัดแอนติบอดีของแม่) รายไม่รุนแรงให้ **ยาปฏิชีวนะป้องกัน** ก็พอ\n2. พยากรณ์ดี ภาวะนี้ **หายเองเมื่อ IgG ของแม่หมดไป**\n3. ครรภ์ถัดไป: พ่อเป็น 1a/1b โอกาสทารกเป็น HNA-1a+ คือ **50%** แม่ยังมี anti-HNA-1a อยู่ จึงควรเฝ้าระวังและตรวจ CBC ทารกหลังคลอดทุกครั้ง"
+     }
+    ],
+    "ref": [
+     "สไลด์ MT440 HNA & plasma protein"
+    ],
+    "nl": [
+     "2.2",
+     "2.3"
+    ],
+    "years": [],
+    "_kind": "meq",
+    "_set": "hna"
+   },
+   {
+    "id": "N-MEQ-02",
+    "part": "MEQ",
+    "lec": "2",
+    "lecture": "HNA & plasma protein",
+    "topic": "แพ้รุนแรงหลังได้ FFP ในผู้ป่วยไทย",
+    "vignette": "ผู้ป่วยชายไทยอายุ 45 ปี ตับแข็ง ได้รับ FFP ก่อนทำหัตถการ หลังเริ่มให้ 10 นาที มีผื่นลมพิษทั่วตัว หน้าบวม หายใจมีเสียงวี้ด ความดันลดลงเหลือ 70/40 mmHg ไม่มีไข้ แพทย์หยุดให้เลือดและให้ epinephrine อาการดีขึ้น ผู้ป่วยเคยได้ FFP มาแล้ว 2 ครั้ง",
+    "questions": [
+     {
+      "q": "1. ปฏิกิริยานี้คืออะไร และแยกจากภาวะใดบ้าง",
+      "a": "1. **Anaphylactic (severe allergic) transfusion reaction** — เกิดภายใน 1 ชั่วโมงหลังได้พลาสมา มีผื่น angioedema หลอดลมตีบ ความดันต่ำ ไม่มีไข้\n2. แยกจาก **TRALI** (ปอดบวมน้ำ hypoxemia), **TACO** (น้ำเกิน ความดันสูง), **AHTR** (ไข้ ปวดหลัง ปัสสาวะสีเข้ม), **septic reaction** (ไข้สูง) และ hypotensive transfusion reaction"
+     },
+     {
+      "q": "2. จงระบุการตรวจทางห้องปฏิบัติการที่ควรส่ง และเหตุผล",
+      "a": "1. **Serum tryptase** หลังเกิดอาการ — ยืนยัน mast cell activation\n2. **ระดับ IgA** (เทียบเกณฑ์ < 0.05 mg/dL) และ **anti-IgA**\n3. **ระดับ haptoglobin** และ anti-Hp — ในคนเอเชียตะวันออกและตะวันออกเฉียงใต้ ภาวะขาด Hp (1/1,000–1/4,000) พบบ่อยกว่าขาด IgA\n4. งานสืบค้นมาตรฐานเพื่อตัด hemolysis: ตรวจ ID ถุงเลือด DAT ดู hemolysis (เสริมนอกสไลด์)"
+     },
+     {
+      "q": "3. ผล: tryptase สูง IgA < 0.05 mg/dL ตรวจพบ class-specific anti-IgA ระดับ haptoglobin ปกติ จงแปลผล และบอกว่าเป็น anaphylactic หรือ anaphylactoid",
+      "a": "1. tryptase สูง = mast cell activation\n2. **IgA ไม่มี + class-specific anti-IgA** = **IgA anaphylactic transfusion reaction**\n3. Hp ปกติ ตัดภาวะขาด haptoglobin\n4. ไม่ใช่ anaphylactoid เพราะ anaphylactoid จะมี IgA ปกติและ anti-IgA แบบ limited specificity อาการน้อยกว่า\n5. การได้ FFP มาก่อน 2 ครั้งอธิบายการถูกกระตุ้นให้สร้าง anti-IgA"
+     },
+     {
+      "q": "4. ครั้งต่อไปถ้าผู้ป่วยต้องได้เลือดหรือพลาสมา ควรเลือกส่วนประกอบอย่างไร",
+      "a": "เสริมนอกสไลด์\n1. เม็ดเลือดแดงหรือเกล็ดเลือดชนิด **washed** เพื่อเอาพลาสมาที่มี IgA ออกให้มากที่สุด\n2. พลาสมาหรือเกล็ดเลือดจาก **ผู้บริจาคที่ขาด IgA** (ทะเบียนผู้บริจาคของศูนย์บริการโลหิต)\n3. บันทึกในเวชระเบียนและแจ้งธนาคารเลือดให้ติดธงเตือน\n4. เตรียมยารักษา anaphylaxis ทุกครั้งที่ให้เลือด"
+     }
+    ],
+    "ref": [
+     "สไลด์ MT440 HNA & plasma protein"
+    ],
+    "nl": [
+     "2.4",
+     "2.5"
+    ],
+    "years": [],
+    "_kind": "meq",
+    "_set": "hna"
+   }
+  ],
+  "osce": [
+   {
+    "id": "N-SAQ-01",
+    "topic": "อ่านผล MPHA ก่อนและหลังดูดซับ HLA",
+    "station": "SAQ · 5 นาที",
+    "instruction": "ใช้ antigram ผู้บริจาค 6 รายในบทเรียน (1a+: 1, 2, 3, 5 · 1b+: 1, 2, 4, 6 · 2a+: 1, 3, 4, 5 · ทุกรายเป็น 4a+ 5a+)\n\nผล MPHA ของซีรัม 3 ราย (+ = RBC แผ่, 0 = กระดุม)\n\n| ซีรัม | ผู้บริจาค 1–6 ซีรัมเดิม | ผู้บริจาค 1–6 หลังดูดซับ HLA |\n|---|---|---|\n| A | + + 0 + + 0 | + 0 + + + 0 |\n| B | + + + + + + | + 0 + + + 0 |\n| C | + + + + + + | 0 0 0 0 0 0 |\n\n1. ซีรัม A มีความผิดปกติอะไรในผลชุดซีรัมเดิม\n2. ซีรัม B มีแอนติบอดีอะไร\n3. ซีรัม C มีแอนติบอดีอะไร",
+    "answer": "1. **ซีรัม A**: หลังดูดซับ HLA ได้รูปแบบ 1, 3, 4, 5 = **anti-HNA-2a** แต่ซีรัมเดิมบวก 1, 2, 4, 5 ซึ่งไม่ตรงกับแอนติเจนใดและขัดกับหลังดูดซับ (หลุม 2 บวก หลุม 3 ลบ) แสดงว่า **ผลไม่สอดคล้อง ต้องทวนสอบ** เช่นสลับหลุมหรือตัวอย่าง แล้วทำซ้ำ\n2. **ซีรัม B**: ก่อนดูดซับบวกทุกหลุม หลังดูดซับเหลือ 1, 3, 4, 5 = **anti-HNA-2a ร่วมกับ anti-HLA**\n3. **ซีรัม C**: บวกทุกหลุมแล้วหายหมดหลังดูดซับ = **anti-HLA อย่างเดียว**\n\n**เกณฑ์ให้คะแนน**: ข้อละ 2 คะแนน (ระบุแอนติบอดี 1 + ให้เหตุผลจากรูปแบบ 1) ผ่านเมื่อได้ 4/6",
+    "nl": [
+     "2.3"
+    ],
+    "ref": [
+     "สไลด์ MT440 HNA & plasma protein"
+    ]
+   },
+   {
+    "id": "N-SAQ-02",
+    "topic": "อ่านแถบ PCR-SSP ของ HNA-1",
+    "station": "SAQ · 4 นาที",
+    "instruction": "ผล PCR-SSP ของ HNA-1 (ทุกปฏิกิริยามี internal control ขึ้นปกติ) จงรายงาน genotype\n\n| ตัวอย่าง | แถบที่พบ (bp) |\n|---|---|\n| 1 | 141 |\n| 2 | 219 |\n| 3 | 141, 219 |\n| 4 | 191, 219 |\n| 5 | 141, 191, 219 |\n\nข้อ 6: ถ้าหลอดหนึ่งไม่มีแถบเลยรวมทั้ง internal control ควรรายงานอย่างไร",
+    "answer": "1. HNA-1a/1a\n2. HNA-1b/1b\n3. HNA-1a/1b\n4. HNA-1b/1c\n5. HNA-1a/1b/1c (เสริม: มียีน FCGR3B หลายชุด)\n6. **ผลใช้ไม่ได้ (invalid)** — PCR ล้มเหลว ต้องทำซ้ำ ห้ามแปลว่าไม่มีอัลลีล\n\n**ยึดขนาด**: 141 = 1a, 219 = 1b, 191 = 1c\n\n**เกณฑ์**: ข้อละ 1 คะแนน ผ่านเมื่อได้ 5/6",
+    "nl": [
+     "2.3"
+    ],
+    "ref": [
+     "สไลด์ MT440 HNA & plasma protein"
+    ]
+   }
+  ]
+ }
+]
