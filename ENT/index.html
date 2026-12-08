@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="th" data-set="ear">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENT Drill</title>
+<meta name="claude:search" content="ENT Drill คือคลังข้อสอบโสต ศอ นาสิกวิทยาสำหรับนักศึกษาแพทย์ แบ่งเป็นหมวดหู จมูก คอ ศีรษะและคอ และ ENT ฉุกเฉิน ทำข้อสอบตัวเลือก MEQ และ OSCE ดูเฉลยภาษาไทย สุ่มชุดสอบ แล้วจดโน้ต ไฮไลท์ และเขียนมือบนแต่ละข้อพร้อมแผ่นโน้ตรายคาบ หน้าตาแบบการ์ดพาสเทลพร้อมแถบเมนูแบบแอป">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Serif+Thai:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="css/drill.css">
+<link rel="stylesheet" href="css/tr.css">
+<link rel="stylesheet" href="css/sys_colors.css">
+<link rel="stylesheet" href="css/aiw.css">
+<link rel="stylesheet" href="hl.css">
+<link rel="stylesheet" href="css/notes.css">
+
+<header class="mast">
+  <div class="wrap mast-in">
+    <div class="brand">
+      <span class="brand-mark">ENT</span>
+      <div>
+        <h1>ENT Drill</h1>
+        <p id="ent-sub">หู · จมูกและไซนัส · คอและกล่องเสียง · ศีรษะและคอ · ENT ฉุกเฉิน — ทำข้อสอบ ดูเฉลย แล้วจดโน้ต ไฮไลท์ และเขียนมือบนแต่ละข้อได้</p>
+        <span class="lsync" id="lsync" role="status"><i></i><span>บันทึกในเครื่องนี้</span></span>
+        <span class="thm" id="thm" role="group" aria-label="โหมดสี"><button type="button" data-t="auto">อัตโนมัติ</button><button type="button" data-t="light">สว่าง</button><button type="button" data-t="dark">มืด</button></span>
+        <script>
+        (function(){var K="ent-drill-theme",root=document.documentElement,box=document.getElementById("thm");
+          function get(){try{var v=localStorage.getItem(K);return v==="light"||v==="dark"?v:"auto";}catch(e){return "auto";}}
+          function apply(t){if(t==="auto"){root.removeAttribute("data-theme");root.style.colorScheme="light dark";}
+            else{root.setAttribute("data-theme",t);root.style.colorScheme=t;}
+            [].forEach.call(box.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-t")===t));});}
+          apply(get());
+          box.addEventListener("click",function(e){var b=e.target.closest("button[data-t]");if(!b)return;var t=b.getAttribute("data-t");
+            try{if(t==="auto")localStorage.removeItem(K);else localStorage.setItem(K,t);}catch(x){}apply(t);});
+        })();
+        </script>
+      </div>
+    </div>
+    <div class="scoreboard">
+      <div class="sc"><b id="sc-done">0</b><span>ทำแล้ว</span></div>
+      <div class="sc"><b id="sc-right">0</b><span>ถูก</span></div>
+      <div class="sc acc"><b id="sc-acc">—</b><span>ความแม่น</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="strip" aria-label="หมวด"><div class="wrap strip-in" id="setbar"></div></nav>
+<nav class="strip" aria-label="โหมด"><div class="wrap strip-in" id="modebar"></div></nav>
+
+<section class="wrap tr-homewrap" id="trHome" aria-label="หน้าแรก"></section>
+<div class="wrap shell">
+  <aside class="rail">
+    <div>
+      <h2>Lecture</h2>
+      <div class="lecs" id="lecbar"></div>
+    </div>
+    <div id="partblock">
+      <h2>Part</h2>
+      <div class="parts" id="partbar"></div>
+    </div>
+    <div id="quizblock" style="display:none">
+      <h2>สุ่มจาก</h2>
+      <div class="parts" id="qzscope"></div>
+      <h2 class="qzh">จำนวนข้อ</h2>
+      <div class="parts" id="qzn"></div>
+      <h2 class="qzh">เลือกข้อ</h2>
+      <div class="parts" id="qzpool"></div>
+      <h2 class="qzh">เลือกข้อจาก</h2>
+      <div class="parts" id="qzprio"></div>
+      <button class="ghost qzbtn" id="btn-qdraw" type="button">สุ่มชุดใหม่</button>
+      <p class="qzinfo" id="qzinfo"></p>
+    </div>
+    <div id="yablock" style="display:none">
+      <h2>ปีที่ออก</h2>
+      <div class="parts" id="yayear"></div>
+      <h2 class="qzh">Part</h2>
+      <div class="parts" id="yapart"></div>
+      <h2 class="qzh">ที่มา</h2>
+      <div class="parts" id="yasrc"></div>
+      <p class="qzinfo" id="yainfo"></p>
+    </div>
+    <div id="picblock" style="display:none">
+      <h2>แสดงข้อจาก</h2>
+      <div class="parts" id="picscope"></div>
+      <p class="qzinfo" id="picinfo"></p>
+    </div>
+    <div id="rvblock" style="display:none">
+      <h2>วันที่ทวน</h2>
+      <div class="parts" id="rvday"></div>
+      <h2 class="qzh">คาบที่ทวนแล้ว</h2>
+      <div class="lecs" id="rvlecs"></div>
+      <div id="rvfilters">
+        <h2 class="qzh">Part</h2>
+        <div class="parts" id="rvpart"></div>
+        <h2 class="qzh">ปีที่ออก</h2>
+        <div class="parts" id="rvyear"></div>
+      </div>
+      <p class="rvinfo" id="rvinfo"></p>
+    </div>
+    <div class="railacts">
+      <button class="ghost" id="btn-reveal" type="button">เฉลยทั้งหมด</button>
+      <button class="ghost" id="btn-reset" type="button">เริ่มใหม่</button>
+      <button class="ghost" id="btn-print" type="button">พิมพ์</button>
+    </div>
+        <p class="railnote" id="yearnote" style="display:none"></p>
+    <p class="railnote" id="railnote"></p>
+  </aside>
+  <main class="stream" id="stream" aria-live="polite"></main>
+</div>
+
+<footer class="wrap foot">
+  <p><b>ที่มาของข้อสอบ</b> — ข้อสอบเขียนใหม่ทั้งหมดตามแนวทางเวชปฏิบัติปัจจุบัน ทุกข้อมีบรรทัด <b>Ref</b> บอกแนวทาง/ตำราที่ใช้ และผูกรหัสเกณฑ์แพทยสภา พ.ศ. 2567 (NL) ไว้ ใช้ทบทวนคู่กับตำราและอาจารย์ประจำวิชา</p>
+</footer>
+
+<div class="ent-load" id="entLoad" role="status">กำลังโหลดข้อสอบ…</div>
+<script src="js/drill.js"></script>
+<script src="hl.js"></script>
+<script src="js/notes.js"></script>
+<script>
+(function(){var box=document.getElementById("entLoad");
+  fetch("data/ent.json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(d){
+    window.ENT_START(d);if(box)box.remove();
+  }).catch(function(e){if(box)box.textContent="โหลดข้อสอบไม่สำเร็จ ลองรีเฟรชหน้านี้อีกครั้ง";try{console.error(e);}catch(x){}});
+})();
+</script>
+<script src="js/aiw.js"></script>
+</body></html>

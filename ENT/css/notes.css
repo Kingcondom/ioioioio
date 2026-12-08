@@ -1,0 +1,87 @@
+/* ENT Drill — หน้าโน้ตต่อข้อ (js/notes.js) · ไฮไลท์/เขียนมือ/แผ่นโน้ตใช้ hl.css ของ MED421 learn
+   หน้าโน้ตเป็นชั้นเต็มจอ z 45 (ใต้ปุ่มเขียน/แถบเครื่องมือของ hl.js ที่ z 50–64) · ห้ามใส่ transform ที่ .ntv
+   เพราะโหมดเขียนทำให้การ์ดเป็น position:fixed เทียบกับจอ */
+.ent-load{position:fixed;left:50%;top:40%;translate:-50% -50%;padding:14px 22px;border-radius:999px;background:var(--surface);color:var(--ink-2);box-shadow:var(--shadow);font:600 15px/1.4 var(--sans);z-index:5}
+
+/* ปุ่มโน้ตบนหัวข้อ */
+.ntv-btn{cursor:pointer;border:1px solid var(--rule-strong);background:var(--surface);color:var(--ink-2);font:inherit;font-size:13px;font-weight:600;min-height:30px;padding:2px 12px;border-radius:999px;margin-inline-start:auto}
+.ntv-btn:hover{border-color:var(--accent);color:var(--accent-ink)}
+.ntv-btn.has{background:var(--accent-soft);border-color:transparent;color:var(--accent-ink)}
+.ntv-btn.has::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lime-3,var(--accent));margin-inline-start:6px;vertical-align:1px}
+.ntv-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+
+/* ชั้นหน้าโน้ต */
+html.ntv-on{overflow:hidden}
+html.ntv-on .tr-bnav,html.ntv-on .tr-side,html.ntv-on .tr-dock,html.ntv-on .tr-rail{display:none!important}
+.ntv{position:fixed;inset:0;z-index:45;overflow-y:auto;overscroll-behavior:contain;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-overflow-scrolling:touch;animation:ntvIn .22s ease-out}
+.ntv[hidden]{display:none}
+@keyframes ntvIn{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.ntv{animation:none}}
+.ntv-top{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:12px;padding:10px max(16px,env(safe-area-inset-left,0px));padding-top:calc(10px + env(safe-area-inset-top,0px));background:color-mix(in srgb,var(--paper) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+.ntv-back,.ntv-ib,.ntv-go,.ntv-row{font:inherit;color:inherit;cursor:pointer}
+.ntv-back{min-height:44px;padding:0 16px;border:0;border-radius:999px;background:var(--surface);font-weight:600;box-shadow:var(--shadow)}
+.ntv-ttl{flex:1;min-width:0;display:grid}
+.ntv-ttl b{font-size:16px;line-height:1.3}
+.ntv-ttl small{font-size:13px;color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ntv-nav{display:flex;gap:6px}
+.ntv-ib{width:44px;height:44px;border:0;border-radius:999px;background:var(--surface);font-size:22px;line-height:1;box-shadow:var(--shadow)}
+.ntv-ib.ntv-lst{font-size:17px}
+.ntv-ib:disabled{opacity:.35;cursor:default}
+.ntv-ib[hidden]{display:none}
+.ntv-back:focus-visible,.ntv-ib:focus-visible,.ntv-go:focus-visible,.ntv-row:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+
+.ntv-main{max-width:808px;margin:0 auto;padding:20px 16px calc(180px + env(safe-area-inset-bottom,0px))}
+.ntv-card{background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:22px 24px 28px;box-shadow:inset 0 6px 0 var(--lime-2,var(--accent)),var(--shadow)}
+.ntv-h{margin-bottom:6px}
+.ntv-h h2{font-size:24px;line-height:1.25;margin:10px 0 4px;text-wrap:balance}
+.ntv-h p{margin:0;color:var(--ink-3);font-size:14px}
+.ntv-chip{display:inline-block;margin-inline-end:6px;padding:2px 10px;border-radius:999px;background:var(--lime,var(--accent-soft));color:var(--on-lime,var(--accent-ink));font-size:13px;font-weight:600}
+.ntv .prose{font-size:calc(16px * var(--fz,1));line-height:1.7;color:var(--ink)}
+.ntv .prose h3{font-size:1.06em;margin:1.4em 0 .4em;color:var(--pen,var(--accent-ink))}
+.ntv .prose p{margin:.5em 0}
+.ntv .prose ul,.ntv .prose ol{padding-inline-start:1.4em;margin:.4em 0}
+.ntv .prose li{margin:.25em 0}
+.ntv .prose table{border-collapse:collapse;width:100%;font-size:.92em;margin:.6em 0}
+.ntv .prose th,.ntv .prose td{border:1px solid var(--rule);padding:6px 8px;text-align:start;vertical-align:top}
+.ntv .prose code{font-family:var(--mono);font-size:.9em}
+.ntv .prose ol.ntv-ch{list-style:none;padding:0}
+.ntv .prose ol.ntv-ch li{padding:8px 12px;border-radius:var(--r-sm);border:1px solid var(--rule);margin:6px 0}
+.ntv .prose ol.ntv-ch li b{display:inline-block;min-width:1.4em;color:var(--ink-3)}
+.ntv .prose ol.ntv-ch li.ok{border-color:var(--ok);background:var(--ok-soft)}
+.ntv-key{font-size:.85em;font-weight:700;color:var(--ok);white-space:nowrap}
+
+.ntv-tn{margin-top:16px;background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow);padding:18px 20px}
+.ntv-tn label{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:8px}
+.ntv-tn label small{color:var(--ink-3);font-size:13px}
+.ntv-tn textarea{display:block;width:100%;box-sizing:border-box;min-height:110px;resize:vertical;font:16px/1.6 var(--sans);color:var(--ink);background:var(--surface-sunk);border:1px solid var(--rule);border-radius:var(--r-md);padding:12px 14px}
+.ntv-tn textarea:focus{outline:2px solid var(--focus);outline-offset:1px}
+.ntv-tip{margin:10px 0 0;font-size:13px;color:var(--ink-3)}
+
+/* โน้ตของฉัน */
+.ntv-idx{display:grid;gap:10px}
+.ntv-sum{margin:0 0 6px;font-size:15px;color:var(--ink-2)}
+.ntv-ih{display:flex;align-items:center;gap:8px;margin:18px 0 2px;font-size:18px}
+.ntv-ih i{width:12px;height:12px;border-radius:50%;background:var(--lime-2,var(--accent))}
+.ntv-lec{background:var(--surface);border-radius:var(--r-md);box-shadow:inset 4px 0 0 var(--lime-2,var(--accent)),var(--shadow);padding:12px 14px}
+.ntv-lh{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.ntv-lh span{flex:1;min-width:12em;color:var(--ink-2)}
+.ntv-go{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:var(--lime,var(--accent-soft));color:var(--on-lime,var(--accent-ink));font-weight:600;font-size:14px}
+.ntv-lec ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.ntv-row{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;width:100%;text-align:start;border:1px solid var(--rule);border-radius:var(--r-sm);background:transparent;padding:8px 12px;min-height:44px}
+.ntv-row b{font-size:13px;color:var(--ink-3)}
+.ntv-row small{grid-column:2;color:var(--ink-3);font-size:13px}
+.ntv-row:hover{border-color:var(--accent)}
+
+/* แถบสีไฮไลท์ตอนลากคลุม */
+.ntv-sel{position:fixed;z-index:56;display:flex;align-items:center;gap:6px;padding:6px 8px 6px 12px;border-radius:999px;background:var(--surface);box-shadow:0 8px 24px -10px rgba(0,0,0,.45),0 0 0 1px var(--rule);font:600 13px/1 var(--sans);color:var(--ink-2)}
+.ntv-sel[hidden]{display:none}
+
+/* โหมดเขียน: ซ่อนหัวหน้าโน้ต · ปุ่มลอยของ hl.js ย้ายไปขวา (หน้านี้ไม่มีแถบซ้าย) เหนือปุ่มถาม AI */
+html.ink-focus .ntv-top{display:none}
+html.ink-focus .ntv{z-index:51;overflow:hidden;animation:none}   /* การ์ดบทเรียน z 51 อยู่ในชั้นนี้ ต้องอยู่เหนือพื้นหลังโหมดเขียน (.ink-back z 50) */
+html.ntv-on .ink-fab{left:auto;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+html.ntv-on .nb-fab{bottom:calc(140px + env(safe-area-inset-bottom,0px))}
+@media (min-width:1100px){
+  html.ntv-on .nb-sheet{width:min(440px,calc(100vw - 32px))}
+}
+@media print{.ntv-btn{display:none}}

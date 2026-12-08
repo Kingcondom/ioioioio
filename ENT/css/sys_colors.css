@@ -1,0 +1,42 @@
+/* ===================== สีประจำระบบ (ENT Drill 8 ธ.ค. 2569) — สร้างจาก make_sys_css.py ===================== */
+:root[data-set="ear"],.sys-ear{--lime:hsl(36 70% 89%);--lime-2:hsl(36 62% 62%);--lime-3:hsl(36 55% 47%);--on-lime:hsl(36 60% 16%);--pen:hsl(36 65% 30%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(36 50% 10%)}
+:root[data-set="nose"],.sys-nose{--lime:hsl(196 70% 89%);--lime-2:hsl(196 62% 62%);--lime-3:hsl(196 55% 47%);--on-lime:hsl(196 60% 16%);--pen:hsl(196 65% 30%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(196 50% 10%)}
+:root[data-set="throat"],.sys-throat{--lime:hsl(340 70% 89%);--lime-2:hsl(340 62% 62%);--lime-3:hsl(340 55% 47%);--on-lime:hsl(340 60% 16%);--pen:hsl(340 65% 30%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(340 50% 10%)}
+:root[data-set="hn"],.sys-hn{--lime:hsl(266 70% 89%);--lime-2:hsl(266 62% 62%);--lime-3:hsl(266 55% 47%);--on-lime:hsl(266 60% 16%);--pen:hsl(266 65% 30%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(266 50% 10%)}
+:root[data-set="emerg"],.sys-emerg{--lime:hsl(8 70% 89%);--lime-2:hsl(8 62% 62%);--lime-3:hsl(8 55% 47%);--on-lime:hsl(8 60% 16%);--pen:hsl(8 65% 30%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(8 50% 10%)}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"])[data-set="ear"],:root:not([data-theme="light"]) .sys-ear{--lime:hsl(36 32% 20%);--lime-2:hsl(36 55% 60%);--lime-3:hsl(36 60% 70%);--on-lime:hsl(36 70% 90%);--pen:hsl(36 70% 74%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(36 50% 10%)}
+  :root:not([data-theme="light"])[data-set="nose"],:root:not([data-theme="light"]) .sys-nose{--lime:hsl(196 32% 20%);--lime-2:hsl(196 55% 60%);--lime-3:hsl(196 60% 70%);--on-lime:hsl(196 70% 90%);--pen:hsl(196 70% 74%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(196 50% 10%)}
+  :root:not([data-theme="light"])[data-set="throat"],:root:not([data-theme="light"]) .sys-throat{--lime:hsl(340 32% 20%);--lime-2:hsl(340 55% 60%);--lime-3:hsl(340 60% 70%);--on-lime:hsl(340 70% 90%);--pen:hsl(340 70% 74%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(340 50% 10%)}
+  :root:not([data-theme="light"])[data-set="hn"],:root:not([data-theme="light"]) .sys-hn{--lime:hsl(266 32% 20%);--lime-2:hsl(266 55% 60%);--lime-3:hsl(266 60% 70%);--on-lime:hsl(266 70% 90%);--pen:hsl(266 70% 74%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(266 50% 10%)}
+  :root:not([data-theme="light"])[data-set="emerg"],:root:not([data-theme="light"]) .sys-emerg{--lime:hsl(8 32% 20%);--lime-2:hsl(8 55% 60%);--lime-3:hsl(8 60% 70%);--on-lime:hsl(8 70% 90%);--pen:hsl(8 70% 74%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(8 50% 10%)}
+}
+:root[data-theme="dark"][data-set="ear"],:root[data-theme="dark"] .sys-ear{--lime:hsl(36 32% 20%);--lime-2:hsl(36 55% 60%);--lime-3:hsl(36 60% 70%);--on-lime:hsl(36 70% 90%);--pen:hsl(36 70% 74%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(36 50% 10%)}
+:root[data-theme="dark"][data-set="nose"],:root[data-theme="dark"] .sys-nose{--lime:hsl(196 32% 20%);--lime-2:hsl(196 55% 60%);--lime-3:hsl(196 60% 70%);--on-lime:hsl(196 70% 90%);--pen:hsl(196 70% 74%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(196 50% 10%)}
+:root[data-theme="dark"][data-set="throat"],:root[data-theme="dark"] .sys-throat{--lime:hsl(340 32% 20%);--lime-2:hsl(340 55% 60%);--lime-3:hsl(340 60% 70%);--on-lime:hsl(340 70% 90%);--pen:hsl(340 70% 74%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(340 50% 10%)}
+:root[data-theme="dark"][data-set="hn"],:root[data-theme="dark"] .sys-hn{--lime:hsl(266 32% 20%);--lime-2:hsl(266 55% 60%);--lime-3:hsl(266 60% 70%);--on-lime:hsl(266 70% 90%);--pen:hsl(266 70% 74%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(266 50% 10%)}
+:root[data-theme="dark"][data-set="emerg"],:root[data-theme="dark"] .sys-emerg{--lime:hsl(8 32% 20%);--lime-2:hsl(8 55% 60%);--lime-3:hsl(8 60% 70%);--on-lime:hsl(8 70% 90%);--pen:hsl(8 70% 74%);--accent:var(--lime-2);--accent-soft:var(--lime);--accent-ink:var(--pen);--on-accent:hsl(8 50% 10%)}
+
+/* ข้อความสีเน้นบนพื้นขาว → ใช้สีเข้ม (--accent ตอนนี้เป็นสีกลาง อ่านไม่ชัดถ้าเป็นตัวหนังสือ) */
+.qno,.tag.yr,.tag.old,.tag.pic,.nlchip,.panel h4,.nllist i,.brand-mark,.rvsub h3,a{color:var(--accent-ink)}
+.qno,.tag.yr,.tag.old,.tag.pic,.nlchip{background:var(--accent-soft)}
+/* การ์ดระบบหน้าแรก: แถบสีด้านบน + ป้ายชื่อสีระบบ + แถบความคืบหน้า */
+.tr-card{box-shadow:inset 0 6px 0 var(--lime-2);padding-top:20px}
+.tr-card.done{box-shadow:inset 0 6px 0 var(--lime-3)}
+.tr-card.cur{box-shadow:inset 0 6px 0 var(--lime-2),0 0 0 2px var(--lime-3)}
+.tr-c-no{align-self:start;justify-self:start;background:var(--lime);color:var(--on-lime);border-radius:999px;padding:2px 12px;font-size:18px;line-height:1.45}
+.tr-c-day{background:var(--surface-sunk);color:var(--pen)}
+.tr-c-bar{background:color-mix(in srgb,var(--lime) 60%,var(--rule))}
+/* แถบเลือกระบบ: จุดสีหน้าชื่อ · ปุ่มที่เลือกเป็นพื้นสีระบบ */
+#setbar .tab::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--lime-2);margin-inline-end:8px;vertical-align:1px}
+#setbar .tab[aria-selected="true"]{background:var(--lime);color:var(--on-lime)}
+#setbar .tab[aria-selected="true"]::before{background:var(--lime-3)}
+/* แถบซ้ายบนคอม: วงความคืบหน้าเป็นสีระบบ */
+.tr-sd-c .mr{background:conic-gradient(var(--lime-3) calc(var(--p)*360deg),color-mix(in srgb,var(--lime-2) 45%,var(--rule)) 0)}
+/* มือถือ 2 คอลัมน์: ชื่อระบบห้ามโดนตัด — ป้าย "กำลังทำ" ขึ้นบรรทัดใหม่แทน */
+.tr-c-top{flex-wrap:wrap}.tr-c-no{flex:none;max-width:100%}
+/* ป้ายระบบในโหมดรวมหลายระบบ (ข้อสอบแยกปี / มีรูป / คาบที่ทวน) */
+.tag.sys[class*="sys-"]{background:var(--lime);color:var(--on-lime)}
+/* หน้าต่างรายคาบของระบบ: หัวสีระบบ */
+.tr-sheet[class*="sys-"] .tr-sh-head{box-shadow:inset 4px 0 0 var(--lime-2);padding-inline-start:12px}
+

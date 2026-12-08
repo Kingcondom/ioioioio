@@ -1,0 +1,528 @@
+{
+ "set": "nose",
+ "mcq": [
+  {
+   "id": "NOSE-MCQ-01",
+   "lec": "E05",
+   "lecture": "โรคจมูกอักเสบภูมิแพ้และไม่ใช่ภูมิแพ้ (Allergic & non-allergic rhinitis)",
+   "topic": "ARIA classification of allergic rhinitis",
+   "stem": "A 24-year-old female office worker in Bangkok presents with sneezing, itchy nose, itchy eyes and clear watery rhinorrhoea that started 3 weeks ago after she moved into an old apartment with carpets. She has symptoms about 5 days per week, and for the past week the nasal blockage has woken her up almost every night. She has no previous similar episodes. Anterior rhinoscopy shows pale, swollen inferior turbinates with clear mucus; there is no polyp. According to the ARIA classification, how should her rhinitis be classified?",
+   "choices": [
+    "Intermittent, moderate–severe allergic rhinitis",
+    "Persistent, moderate–severe allergic rhinitis",
+    "Persistent, mild allergic rhinitis",
+    "Intermittent, mild allergic rhinitis",
+    "Perennial allergic rhinitis, severe"
+   ],
+   "answer": 0,
+   "explain": "กลไก/หลักการ: ARIA (Allergic Rhinitis and its Impact on Asthma) จัดกลุ่มโรคตาม **ระยะเวลา (duration)** และ **ความรุนแรง (severity)** แทนการแบ่งแบบเดิม seasonal/perennial เพราะสะท้อนการรักษาได้ดีกว่า\n\n**1. ระยะเวลา**\n- **Intermittent**: มีอาการ **< 4 วัน/สัปดาห์ หรือ < 4 สัปดาห์ติดต่อกัน**\n- **Persistent**: มีอาการ **≥ 4 วัน/สัปดาห์ และ ≥ 4 สัปดาห์ติดต่อกัน** (ต้องครบ **ทั้งสองเงื่อนไข**)\n\nรายนี้มีอาการ 5 วัน/สัปดาห์ แต่ **เพิ่งเป็นมา 3 สัปดาห์** → ยังไม่ครบเงื่อนไข persistent → **Intermittent**\n\n**2. ความรุนแรง** — เป็น **moderate–severe** ถ้ามี **อย่างน้อย 1 ข้อ**\n- **นอนหลับผิดปกติ (sleep disturbance)**\n- กระทบกิจวัตรประจำวัน การพักผ่อน หรือกีฬา\n- กระทบการเรียน/การทำงาน\n- อาการรบกวนมาก (troublesome symptoms)\n\nรายนี้ **ตื่นกลางดึกจากคัดจมูกเกือบทุกคืน** → **moderate–severe**\n\nตรวจร่างกาย **pale, boggy inferior turbinate + clear mucus** เข้าได้กับ allergic rhinitis (น่าจะแพ้ไรฝุ่นจากพรม)\n\nทำไมข้ออื่นผิด\n- **Persistent, moderate–severe allergic rhinitis**: กับดักที่พบบ่อย — นักศึกษาเห็น \"5 วัน/สัปดาห์\" แล้วตอบ persistent ทันที ลืมว่าต้อง ≥ 4 สัปดาห์ติดต่อกันด้วย\n- **Persistent, mild allergic rhinitis**: ผิดทั้งระยะเวลาและความรุนแรง เพราะมีการนอนผิดปกติแล้ว\n- **Intermittent, mild allergic rhinitis**: ระยะเวลาถูก แต่การนอนผิดปกติทำให้เป็น moderate–severe\n- **Perennial allergic rhinitis, severe**: เป็นการแบ่งแบบเก่า (seasonal/perennial) ที่ ARIA ไม่ใช้เป็นหลักแล้ว และ ARIA ไม่มีคำว่า \"severe\" แยกจาก moderate",
+   "pearl": "ARIA: **persistent = ≥ 4 วัน/สัปดาห์ AND ≥ 4 สัปดาห์**; **moderate–severe = มีข้อใดข้อหนึ่ง** ใน 4 ข้อ (นอน, กิจวัตร, งาน/เรียน, อาการรบกวน) — อาการรบกวนการนอนข้อเดียวก็พอ",
+   "ref": [
+    "ARIA 2016 revision (Brożek JL et al., J Allergy Clin Immunol 2017)",
+    "ARIA 2019/2020 – Next-generation care pathways for rhinitis and asthma",
+    "AAO-HNS Clinical Practice Guideline: Allergic Rhinitis (2015)"
+   ],
+   "nl": [
+    "2.3.10(8)",
+    "2.1.29"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-02",
+   "lec": "E05",
+   "lecture": "โรคจมูกอักเสบภูมิแพ้และไม่ใช่ภูมิแพ้ (Allergic & non-allergic rhinitis)",
+   "topic": "Allergic rhinitis in pregnancy – first-line intranasal corticosteroid",
+   "stem": "A 29-year-old woman, G1P0 at 10 weeks of gestation, has had sneezing, nasal itching, watery rhinorrhoea and nasal congestion almost every day for the past 3 months. The symptoms disturb her sleep and her work. Skin prick testing done before pregnancy was positive to house dust mite. She has already started daily isotonic saline irrigation and avoidance measures, but symptoms persist. BP is 110/70 mmHg. Which is the most appropriate next step in pharmacological treatment?",
+   "choices": [
+    "Intranasal budesonide spray once daily",
+    "Oral pseudoephedrine 60 mg four times daily",
+    "Oral prednisolone 30 mg/day for 5 days, repeated monthly as needed",
+    "Start subcutaneous house dust mite immunotherapy now",
+    "Intranasal oxymetazoline twice daily until delivery"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Intranasal corticosteroid (INCS)** ออกฤทธิ์ที่ glucocorticoid receptor ในเยื่อบุจมูก → **ลดการ recruit ของ eosinophil, mast cell, Th2 cytokine (IL-4, IL-5, IL-13)** ทั้ง early และ late phase reaction จึงคุม **ทุกอาการรวมทั้งคัดจมูก** ได้ดีที่สุด และเป็น **first-line สำหรับ moderate–severe/persistent allergic rhinitis** ตาม ARIA และ AAO-HNS (เริ่มออกฤทธิ์ภายในไม่กี่ชั่วโมง แต่ได้ผลเต็มที่ภายใน **1–2 สัปดาห์** ต้องใช้สม่ำเสมอ)\n\n**ในหญิงตั้งครรภ์**\n- **Budesonide** เป็น INCS ที่มีข้อมูลความปลอดภัยในการตั้งครรภ์มากที่สุด (เดิม US FDA category B) — systemic bioavailability ต่ำ\n- เริ่มจาก **saline irrigation** และหลีกเลี่ยงสารก่อภูมิแพ้ แล้วเพิ่ม INCS ถ้าไม่คุม; antihistamine รุ่นที่ 2 (loratadine, cetirizine) ใช้ได้เป็นทางเลือกเสริม\n- เทคนิคพ่นที่ถูก: **ก้มหน้าเล็กน้อย, พ่นมือตรงข้ามกับรูจมูก เล็งออกด้านข้าง (หลีกเลี่ยงผนังกั้นจมูก)** เพื่อลด epistaxis/septal perforation\n\nทำไมข้ออื่นผิด\n- **Oral pseudoephedrine**: **หลีกเลี่ยงในไตรมาสแรก** เพราะมีรายงานสัมพันธ์กับ **gastroschisis** และ vasoconstriction ต่อ uteroplacental blood flow; ทั้งยังไม่ลดคันและจาม\n- **Oral prednisolone ซ้ำทุกเดือน**: systemic steroid ไม่ใช่ maintenance therapy; ในไตรมาสแรกสัมพันธ์กับ orofacial cleft และมีผลข้างเคียงทั้งแม่ (GDM, ความดัน) — ใช้เพียงระยะสั้นในรายรุนแรงจริง ๆ เท่านั้น\n- **เริ่ม subcutaneous immunotherapy ขณะตั้งครรภ์**: **ห้ามเริ่ม** ระหว่างตั้งครรภ์เพราะเสี่ยง anaphylaxis ต่อแม่และทารก (ถ้าได้ maintenance อยู่ก่อนแล้วให้ต่อได้โดยไม่เพิ่มขนาด)\n- **Oxymetazoline ใช้ต่อเนื่องจนคลอด**: ใช้นาน > 3–5 วันเกิด **rhinitis medicamentosa** และไม่รักษากลไกการอักเสบ",
+   "pearl": "**INCS = ยาเดี่ยวที่ดีที่สุดของ moderate–severe AR**; ในหญิงตั้งครรภ์เลือก **budesonide**, หลีกเลี่ยง oral decongestant ไตรมาสแรก และ **ห้ามเริ่ม** allergen immunotherapy ระหว่างตั้งครรภ์",
+   "ref": [
+    "ARIA 2019/2020 – Next-generation care pathways for rhinitis and asthma",
+    "AAO-HNS Clinical Practice Guideline: Allergic Rhinitis (2015)",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.3.10(8)",
+    "B6.4(5)",
+    "B6.2.2(1)"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-03",
+   "lec": "E05",
+   "lecture": "โรคจมูกอักเสบภูมิแพ้และไม่ใช่ภูมิแพ้ (Allergic & non-allergic rhinitis)",
+   "topic": "Rhinitis medicamentosa from topical decongestant overuse",
+   "stem": "A 38-year-old man complains of severe bilateral nasal obstruction for 2 months. He bought oxymetazoline nasal spray from a pharmacy for a common cold and has used it 4–5 times daily ever since, because his nose becomes blocked within 2 hours after each dose. He denies sneezing or itching. Anterior rhinoscopy shows beefy-red, swollen inferior turbinates with minimal discharge. Which is the most appropriate management?",
+   "choices": [
+    "Stop oxymetazoline and start an intranasal corticosteroid to cover the withdrawal period",
+    "Switch to xylometazoline spray, which does not cause rebound congestion",
+    "Continue oxymetazoline and add an oral second-generation antihistamine",
+    "Schedule inferior turbinate reduction as the first step",
+    "Prescribe oral amoxicillin–clavulanate for presumed bacterial rhinosinusitis"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Oxymetazoline/xylometazoline เป็น α-adrenergic agonist** ทำให้ **capacitance vessels (venous sinusoids) ในเยื่อบุ turbinate หดตัว** → โล่งเร็ว แต่เมื่อใช้ต่อเนื่อง (มักเกิน **3–5 วัน** ตามคำแนะนำ ไม่เกิน 7–10 วัน)\n- **α-receptor down-regulation/ tachyphylaxis** → ยาออกฤทธิ์สั้นลง\n- **rebound vasodilatation + ischemia ของเยื่อบุ** (และสาร preservative benzalkonium chloride) → **turbinate บวมแดง (beefy red)** → ต้องพ่นถี่ขึ้น = วงจรติดยา\n= **Rhinitis medicamentosa** (drug-induced rhinitis)\n\n**การรักษา**\n- **หยุด topical decongestant** (หยุดทันที หรือหยุดทีละข้าง)\n- ให้ **intranasal corticosteroid** เพื่อลดการบวมช่วงถอนยา ± **oral corticosteroid ระยะสั้น** ในรายที่อาการถอนยารุนแรง\n- อธิบายผู้ป่วยว่าจะคัดจมูกมากใน **1–2 สัปดาห์แรก** แล้วจะดีขึ้น\n- หาโรคเดิมที่ซ่อนอยู่ (allergic rhinitis, septal deviation) แล้วรักษา\n\nทำไมข้ออื่นผิด\n- **เปลี่ยนเป็น xylometazoline**: เป็นยากลุ่มเดียวกัน (imidazoline α-agonist) ทำให้ rebound เหมือนกัน\n- **ใช้ oxymetazoline ต่อ + เพิ่ม oral antihistamine**: ไม่ตัดสาเหตุ และ antihistamine ไม่ช่วยคัดจมูกจากกลไกนี้ (ผู้ป่วยไม่มีจาม/คัน)\n- **ผ่าตัดลดขนาด turbinate เป็นอันดับแรก**: เยื่อบุบวมจากยาซึ่งกลับคืนได้เมื่อหยุดยา — พิจารณาผ่าตัดเฉพาะที่ไม่ตอบสนองหลังหยุดยาและรักษาด้วยยาแล้ว\n- **Amoxicillin–clavulanate**: ไม่มีลักษณะของ bacterial rhinosinusitis (ไม่มีหนอง, ไข้, ปวดหน้า) — antibiotic ไม่ช่วย",
+   "pearl": "Topical decongestant ให้ใช้ **ไม่เกิน 3–5 วัน**; rhinitis medicamentosa รักษาโดย **หยุดยา + INCS (± oral steroid สั้น ๆ)** และอย่าเปลี่ยนเป็นยา α-agonist ตัวอื่น",
+   "ref": [
+    "ARIA 2016 revision (Brożek JL et al., J Allergy Clin Immunol 2017)",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.1.29",
+    "2.3.10(8)"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-04",
+   "lec": "E05",
+   "lecture": "โรคจมูกอักเสบภูมิแพ้และไม่ใช่ภูมิแพ้ (Allergic & non-allergic rhinitis)",
+   "topic": "Skin prick test interpretation – antihistamine suppression",
+   "stem": "An 8-year-old boy is brought for chronic nasal obstruction, sneezing and mouth breathing. He repeatedly rubs the tip of his nose upwards with his palm. Examination shows dark infra-orbital discolouration, a transverse crease across the lower nasal dorsum, and pale, bluish, swollen inferior turbinates. A skin prick test is performed: histamine positive control 0 mm, saline negative control 0 mm, Dermatophagoides pteronyssinus 0 mm, D. farinae 0 mm, cockroach 0 mm, cat 0 mm. His mother mentions he takes cetirizine syrup every night, last dose yesterday evening. What is the best interpretation and next step?",
+   "choices": [
+    "The test is invalid; repeat after stopping cetirizine for at least 5–7 days, or measure serum specific IgE",
+    "Allergic rhinitis is excluded; diagnose non-allergic rhinitis and stop further allergy work-up",
+    "The result indicates dermatographism; repeat the test using intradermal injection",
+    "The result confirms local allergic rhinitis; start house dust mite immunotherapy",
+    "The result suggests adenoid hypertrophy as the sole cause; refer for adenoidectomy"
+   ],
+   "answer": 0,
+   "explain": "กลไก: Skin prick test (SPT) ใส่สารก่อภูมิแพ้เข้าชั้น epidermis → ถ้ามี **allergen-specific IgE จับอยู่บน mast cell ผิวหนัง** → cross-linking → หลั่ง **histamine** → **wheal & flare** ภายใน 15–20 นาที\n\n**การอ่านผล**\n- **Positive control (histamine)** ต้อง **บวก (wheal ≥ 3 mm)** — ยืนยันว่าผิวหนังตอบสนองต่อ histamine ได้\n- **Negative control (saline)** ต้อง **ลบ** — ถ้าบวกแปลว่ามี **dermatographism** → false positive\n- Allergen **บวกเมื่อ wheal ≥ 3 mm มากกว่า negative control** และต้องแปลร่วมกับอาการ (**sensitisation ≠ allergy**)\n\nรายนี้ **histamine control = 0 mm** → ผิวหนังไม่ตอบสนอง เพราะ **H1-antihistamine (cetirizine) กดการตอบสนองต่อ histamine** → **ผลลบทั้งหมดอ่านไม่ได้ (false negative)** → ต้อง **หยุด antihistamine อย่างน้อย 5–7 วัน** (บางตำราให้ 3–7 วันสำหรับ cetirizine) แล้วทำซ้ำ หรือส่ง **serum specific IgE** ซึ่งไม่ถูกรบกวนโดยยา\n\nอาการแสดงในเด็ก: **allergic salute** (ถูจมูกขึ้น) → **transverse nasal crease**, **allergic shiners** (venous congestion ใต้ตา), Dennie–Morgan lines, **pale/bluish boggy turbinate** — เข้าได้กับ allergic rhinitis อย่างมาก\n\nทำไมข้ออื่นผิด\n- **ตัด allergic rhinitis ออก**: สรุปไม่ได้เมื่อ positive control เป็นลบ\n- **Dermatographism**: จะทำให้ **negative control บวก** ไม่ใช่ทุกอย่างเป็นลบ; การทำ intradermal test ไม่แก้ปัญหายากด\n- **Local allergic rhinitis + เริ่ม immunotherapy**: LAR วินิจฉัยด้วย nasal allergen provocation test ไม่ใช่จาก SPT ที่อ่านไม่ได้ และยังไม่มีข้อบ่งชี้ immunotherapy\n- **Adenoid hypertrophy เป็นสาเหตุเดียว**: อาจร่วมกันได้ แต่ลักษณะ allergic stigmata ชัดเจน และ SPT นี้ใช้ตัดสินอะไรไม่ได้",
+   "pearl": "อ่าน SPT ต้องดู **control ก่อนเสมอ**: histamine ลบ = ยากด (antihistamine, TCA) → test invalid; saline บวก = dermatographism → false positive. หยุด antihistamine **≥ 5–7 วัน** ก่อนทำ",
+   "ref": [
+    "ARIA 2019/2020 – Next-generation care pathways for rhinitis and asthma",
+    "AAO-HNS Clinical Practice Guideline: Allergic Rhinitis (2015)",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.3.10(8)",
+    "B6.2.2(1)"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-05",
+   "lec": "E05",
+   "lecture": "โรคจมูกอักเสบภูมิแพ้และไม่ใช่ภูมิแพ้ (Allergic & non-allergic rhinitis)",
+   "topic": "Gustatory/vasomotor rhinitis – intranasal ipratropium",
+   "stem": "A 68-year-old retired teacher complains of profuse clear watery rhinorrhoea for 1 year. It occurs mainly when he eats hot and spicy Thai food such as tom yum, and sometimes when he enters an air-conditioned room. He has no sneezing, no itching, no smell loss and no facial pain. Anterior rhinoscopy shows mildly congested, non-pale turbinates and no polyps. Skin prick test and serum total IgE are normal. Which treatment best targets the predominant symptom?",
+   "choices": [
+    "Intranasal ipratropium bromide spray before meals",
+    "Oral loratadine 10 mg daily",
+    "Oral montelukast 10 mg at night",
+    "Intranasal oxymetazoline spray before meals",
+    "Sublingual house dust mite immunotherapy"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Non-allergic (vasomotor) rhinitis** เกิดจาก **ความไม่สมดุลของระบบประสาทอัตโนมัติ** ของเยื่อบุจมูก — **parasympathetic (cholinergic) เด่น** ผ่าน **muscarinic (M3) receptor ที่ submucosal seromucous glands** → หลั่งน้ำมูกใส ๆ ปริมาณมาก\n- **Gustatory rhinitis**: กระตุ้นจาก **อาหารเผ็ด/ร้อน** ผ่าน trigeminal–parasympathetic reflex\n- อาจกระตุ้นด้วย **อากาศเย็น อุณหภูมิเปลี่ยน กลิ่นฉุน ควัน** (พบมากในผู้สูงอายุ — senile/geriatric rhinitis)\n- **SPT/ IgE ปกติ** ไม่มีคันหรือจาม → ไม่ใช่ allergic\n\n**Ipratropium bromide 0.03–0.06% nasal spray** เป็น **anticholinergic (muscarinic antagonist)** → **ลดน้ำมูกใสได้โดยตรง** โดยใช้ก่อนมื้ออาหาร/ก่อนสัมผัสสิ่งกระตุ้น — ไม่ช่วยอาการคัดจมูก จาม หรือคัน; ผลข้างเคียงเฉพาะที่ เช่น จมูกแห้ง เลือดกำเดา (ระวังในผู้ป่วย glaucoma/ prostate โตถ้าพ่นเข้าตาหรือใช้มาก)\n\nทำไมข้ออื่นผิด\n- **Oral loratadine**: H1-antihistamine ได้ผลกับอาการจาก histamine (จาม คัน) — ใน vasomotor rhinitis ที่ไม่มี histamine เป็นตัวกลางหลัก **ได้ผลน้อย**\n- **Montelukast**: leukotriene receptor antagonist ได้ผลไม่มากแม้ใน AR และไม่มีบทบาทใน non-allergic rhinorrhoea\n- **Oxymetazoline ก่อนมื้ออาหาร**: แก้คัดจมูก ไม่ใช่ลดการหลั่งต่อม และใช้ประจำทุกมื้อจะเกิด **rhinitis medicamentosa**\n- **Sublingual HDM immunotherapy**: ใช้เฉพาะผู้ที่มี **IgE-mediated sensitisation ที่สัมพันธ์กับอาการ** — รายนี้ SPT ลบ",
+   "pearl": "น้ำมูกใสไหลเมื่อกินเผ็ด/เจออากาศเย็นในผู้สูงอายุ + SPT ลบ = **vasomotor/gustatory rhinitis** → ยาที่ตรงอาการที่สุดคือ **ipratropium nasal spray** (anticholinergic ลด rhinorrhoea)",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Allergic Rhinitis (2015)",
+    "ARIA 2016 revision (Brożek JL et al., J Allergy Clin Immunol 2017)",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.3.10(8)",
+    "2.1.29"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-06",
+   "lec": "E05",
+   "lecture": "โรคจมูกอักเสบภูมิแพ้และไม่ใช่ภูมิแพ้ (Allergic & non-allergic rhinitis)",
+   "topic": "Indication for allergen immunotherapy",
+   "stem": "A 22-year-old university student has persistent moderate–severe allergic rhinitis with mild intermittent asthma. Skin prick test shows an 8-mm wheal to Dermatophagoides pteronyssinus with negative responses to other allergens; serum specific IgE to D. pteronyssinus is class 4. Despite 6 months of adherent intranasal fluticasone furoate (correct technique confirmed), oral cetirizine and mite-avoidance measures, he still has daily symptoms and poor sleep. His FEV1 is 92% predicted and asthma is well controlled. He takes no other medications. Which is the most appropriate next step?",
+   "choices": [
+    "Start house dust mite allergen immunotherapy (subcutaneous or sublingual) for at least 3 years",
+    "Give intramuscular depot triamcinolone injection every 3 months",
+    "Add long-term low-dose oral prednisolone 5 mg daily",
+    "Add regular intranasal oxymetazoline twice daily",
+    "Start omalizumab injections as the preferred add-on"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Allergen immunotherapy (AIT)** ให้สารก่อภูมิแพ้ขนาดเพิ่มขึ้นทีละน้อยจนถึง maintenance → เกิด **immune tolerance**: กระตุ้น **regulatory T cells (IL-10, TGF-β)**, เปลี่ยนจาก Th2 เป็น Th1, สร้าง **blocking IgG4** แข่งกับ IgE, ลด mast cell/eosinophil response → เป็น **การรักษาเดียวที่เปลี่ยนการดำเนินโรค (disease-modifying)** — ผลคงอยู่หลังหยุดยา และอาจ **ลดโอกาสเกิด asthma/ sensitisation ใหม่**\n\n**ข้อบ่งชี้ (ARIA/EAACI)**\n- มีอาการ AR ชัดเจน + **พิสูจน์ IgE-mediated sensitisation (SPT/sIgE) ที่สัมพันธ์กับอาการ** — รายนี้แพ้ไรฝุ่นตัวเดียวชัดเจน\n- **ควบคุมอาการไม่ได้แม้ใช้ยามาตรฐาน + หลีกเลี่ยงสารก่อภูมิแพ้** หรือไม่ต้องการใช้ยาระยะยาว\n- ให้ **อย่างน้อย 3 ปี** (SCIT หรือ SLIT tablet/drop)\n\n**ข้อห้าม/ข้อควรระวัง**: **asthma ที่ควบคุมไม่ได้หรือรุนแรง (FEV1 < 70%)**, ได้ **β-blocker** (รักษา anaphylaxis ยาก), เริ่มระหว่างตั้งครรภ์, active autoimmune disease/ malignancy — รายนี้ asthma คุมได้ดี FEV1 92% จึงทำได้ (SCIT ต้องทำในสถานที่ที่มีอุปกรณ์กู้ชีพและสังเกตอาการ 30 นาที)\n\nทำไมข้ออื่นผิด\n- **IM depot triamcinolone**: ARIA **แนะนำไม่ให้ใช้** เพราะผลข้างเคียงทาง systemic (HPA suppression, กระดูกพรุน, fat atrophy) เกินประโยชน์\n- **Oral prednisolone ระยะยาว**: ผลข้างเคียงสะสมมาก ไม่ใช่ maintenance ของ AR\n- **Oxymetazoline ประจำ**: ทำให้เกิด rhinitis medicamentosa\n- **Omalizumab**: anti-IgE ไม่ได้รับรองใช้สำหรับ AR อย่างเดียว ราคาแพง และ asthma คุมได้ดีแล้ว — ไม่ใช่ add-on ลำดับแรก",
+   "pearl": "AIT เป็น **การรักษาเดียวที่ disease-modifying** ของ AR: เลือกผู้ป่วยที่ **sensitisation ตรงกับอาการ + คุมไม่ได้ด้วยยา** ให้นาน **≥ 3 ปี**; ห้ามในผู้ป่วย **asthma ที่ควบคุมไม่ได้**",
+   "ref": [
+    "ARIA 2019/2020 – Next-generation care pathways for rhinitis and asthma",
+    "EAACI Guidelines on Allergen Immunotherapy: Allergic rhinoconjunctivitis (2018)",
+    "AAO-HNS Clinical Practice Guideline: Allergic Rhinitis (2015)"
+   ],
+   "nl": [
+    "2.3.10(8)",
+    "B6.2.2(1)"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-07",
+   "lec": "E06",
+   "lecture": "ไซนัสอักเสบ ริดสีดวงจมูก และภาวะแทรกซ้อน (Rhinosinusitis, nasal polyp)",
+   "topic": "Acute viral vs bacterial rhinosinusitis – no antibiotic, no imaging",
+   "stem": "A 31-year-old nurse presents on day 5 of an upper respiratory infection with nasal congestion, thick yellow-green nasal discharge, mild frontal and cheek pressure and a low-grade fever (37.8 °C). She says the symptoms peaked on day 3 and are now slightly better. She has no periorbital swelling, visual change or severe headache. Examination: tender maxillary areas bilaterally, purulent discharge in both middle meati, clear lungs. She requests an antibiotic and a sinus X-ray. Which is the most appropriate management?",
+   "choices": [
+    "Symptomatic treatment with saline irrigation and analgesics, without antibiotics or imaging; review if symptoms persist ≥ 10 days or worsen",
+    "Oral amoxicillin–clavulanate for 7 days because the nasal discharge is purulent",
+    "Plain sinus radiograph (Waters view) to look for air–fluid levels before deciding on antibiotics",
+    "CT scan of the paranasal sinuses to confirm the diagnosis",
+    "Oral azithromycin for 3 days because she is a healthcare worker"
+   ],
+   "answer": 0,
+   "explain": "กลไก: ไวรัส (rhinovirus, coronavirus, influenza) ทำให้ **เยื่อบุโพรงจมูกและไซนัสบวม + ciliary dysfunction** → ostiomeatal complex ตัน → มีน้ำมูกค้างในไซนัส **สีเหลืองเขียวเกิดจาก neutrophil myeloperoxidase ไม่ใช่ตัวบ่งชี้แบคทีเรีย** — มีเพียง **0.5–2% ของ viral ARS ที่กลายเป็น bacterial**\n\n**เกณฑ์สงสัย acute bacterial rhinosinusitis (ABRS)** (IDSA 2012/ AAO-HNS 2015)\n- **Persistent**: อาการ **≥ 10 วันโดยไม่ดีขึ้น**\n- **Severe onset**: **ไข้ ≥ 39 °C + น้ำมูกหนอง/ปวดหน้า ≥ 3–4 วันติดกัน** ตั้งแต่เริ่ม\n- **Double sickening**: ดีขึ้นแล้ว **กลับแย่ลงใหม่** (หลังวันที่ 5–6)\n(EPOS 2020: ABRS เมื่อมี ≥ 3 ข้อ: discoloured discharge, severe local pain (ข้างเดียวเด่น), ไข้ > 38 °C, ESR/CRP สูง, double sickening)\n\nรายนี้ **วันที่ 5 และกำลังดีขึ้น** → **acute viral (post-viral) rhinosinusitis** → รักษาตามอาการ: **saline irrigation**, paracetamol/NSAID, ± INCS, decongestant ระยะสั้น และนัดประเมินซ้ำ\n\n**Imaging**: ARS ที่ไม่มีภาวะแทรกซ้อน **ไม่ต้องส่งภาพรังสี** — วินิจฉัยทางคลินิก; ส่ง **CT (with contrast) เฉพาะเมื่อสงสัย complication** (orbital/intracranial) หรือในการวางแผนผ่าตัด CRS\n\nทำไมข้ออื่นผิด\n- **Amoxicillin–clavulanate เพราะน้ำมูกเป็นหนอง**: สีน้ำมูกอย่างเดียวไม่ใช่ข้อบ่งชี้ — เพิ่มผลข้างเคียงและเชื้อดื้อยา\n- **Plain sinus radiograph**: ไวและจำเพาะต่ำ; air–fluid level พบได้ใน viral ARS ถึงร้อยละ 80–90 จึงแยกไวรัสกับแบคทีเรียไม่ได้\n- **CT paranasal sinuses**: CT ผิดปกติได้ใน common cold เกือบทุกราย; ใช้เฉพาะสงสัยภาวะแทรกซ้อน\n- **Azithromycin 3 วัน**: อาชีพไม่ใช่ข้อบ่งชี้ และ macrolide **ไม่แนะนำสำหรับ ABRS** เพราะ *S. pneumoniae* ดื้อสูง",
+   "pearl": "ARS ไม่ต้องใช้ antibiotic จนกว่าจะเข้าเกณฑ์ **≥ 10 วันไม่ดีขึ้น / ไข้ ≥ 39 °C + หนอง ≥ 3–4 วัน / double sickening**; **ไม่ต้องถ่ายภาพรังสี** ใน ARS ที่ไม่มีภาวะแทรกซ้อน",
+   "ref": [
+    "EPOS 2020",
+    "IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults (2012)",
+    "AAO-HNS Clinical Practice Guideline: Adult Sinusitis Update (2015)"
+   ],
+   "nl": [
+    "B6.2.2(3)",
+    "2.3.10(9)",
+    "3.2.4"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-08",
+   "lec": "E06",
+   "lecture": "ไซนัสอักเสบ ริดสีดวงจมูก และภาวะแทรกซ้อน (Rhinosinusitis, nasal polyp)",
+   "topic": "Empirical antibiotic for adult acute bacterial rhinosinusitis",
+   "stem": "A 45-year-old man has had nasal obstruction and purulent rhinorrhoea for 6 days. His symptoms improved on day 4, but over the last 2 days he developed a new fever of 38.6 °C, worsening right cheek pain and purulent post-nasal drip. He has no drug allergy, has not received antibiotics in the past 3 months and has no immunocompromise. There is no periorbital swelling and his vision is normal. Endoscopy shows pus in the right middle meatus. Which is the most appropriate empirical antibiotic?",
+   "choices": [
+    "Oral amoxicillin–clavulanate for 5–7 days",
+    "Oral azithromycin for 3 days",
+    "Oral cefalexin for 10 days",
+    "Oral ciprofloxacin for 7 days",
+    "Oral trimethoprim–sulfamethoxazole for 10 days"
+   ],
+   "answer": 0,
+   "explain": "กลไก: รายนี้เข้าเกณฑ์ **ABRS แบบ double sickening** (ดีขึ้นแล้วกลับแย่ลง + ไข้ใหม่ + ปวดหน้าข้างเดียว + หนองใน middle meatus) เชื้อหลักคือ **_Streptococcus pneumoniae_, non-typeable _Haemophilus influenzae_, _Moraxella catarrhalis_** โดย H. influenzae และ M. catarrhalis จำนวนมาก **สร้าง β-lactamase**\n\n**การเลือกยา**\n- **Amoxicillin ± clavulanate** เป็น first-line (AAO-HNS 2015 ให้ amoxicillin ได้ทั้งเดี่ยวหรือคู่ clavulanate; **IDSA 2012 แนะนำ amoxicillin–clavulanate** เพื่อครอบคลุม β-lactamase producer)\n- ผู้ใหญ่: **amoxicillin–clavulanate 875/125 mg วันละ 2 ครั้ง หรือ 500/125 mg วันละ 3 ครั้ง นาน 5–7 วัน**; ใช้ **high-dose (2 g amoxicillin bid)** ถ้ามีความเสี่ยงเชื้อดื้อ (อายุ > 65, ได้ antibiotic ใน 1 เดือน, ภูมิคุ้มกันต่ำ, พื้นที่ PNSP สูง)\n- แพ้ penicillin: **doxycycline** หรือ **respiratory fluoroquinolone (levofloxacin/moxifloxacin)**\n- ร่วมกับ **saline irrigation + INCS** ช่วยลดอาการ; ประเมินซ้ำถ้า **ไม่ดีขึ้นใน 3–5 (ถึง 7) วัน** → เปลี่ยนยา/ส่ง CT\n\nทำไมข้ออื่นผิด\n- **Azithromycin**: macrolide ไม่แนะนำ เพราะ **_S. pneumoniae_ ดื้อ macrolide สูง** (ในไทยและเอเชียสูงมาก)\n- **Cefalexin**: cephalosporin รุ่นที่ 1 **ครอบคลุม H. influenzae และ M. catarrhalis ได้ไม่ดี**\n- **Ciprofloxacin**: ฤทธิ์ต่อ _S. pneumoniae_ อ่อน (ไม่ใช่ respiratory quinolone) และควรสงวนไว้\n- **Trimethoprim–sulfamethoxazole**: อัตราดื้อของ _S. pneumoniae_ และ _H. influenzae_ สูง — ไม่แนะนำเป็น empirical",
+   "pearl": "ABRS ผู้ใหญ่: **amoxicillin–clavulanate 5–7 วัน** (high-dose ถ้าเสี่ยงเชื้อดื้อ); แพ้ penicillin ใช้ **doxycycline หรือ levofloxacin/moxifloxacin**; **หลีกเลี่ยง macrolide, TMP-SMX, cephalosporin รุ่น 1**",
+   "ref": [
+    "IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults (2012)",
+    "AAO-HNS Clinical Practice Guideline: Adult Sinusitis Update (2015)",
+    "EPOS 2020"
+   ],
+   "nl": [
+    "B6.2.2(3)",
+    "2.3.10(9)"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-09",
+   "lec": "E06",
+   "lecture": "ไซนัสอักเสบ ริดสีดวงจมูก และภาวะแทรกซ้อน (Rhinosinusitis, nasal polyp)",
+   "topic": "CRSwNP with N-ERD (EPOS 2020) – initial management",
+   "stem": "A 42-year-old woman with adult-onset asthma has had bilateral nasal obstruction, thick post-nasal drip and complete loss of smell for 1 year. Two months ago she developed severe nasal congestion and wheezing 1 hour after taking ibuprofen for a headache. Nasal endoscopy shows bilateral pale, grey, glistening, insensitive grape-like masses arising from both middle meati. Blood eosinophils are 780 cells/µL. CT shows bilateral pansinus opacification. Which is the most appropriate initial management?",
+   "choices": [
+    "Intranasal corticosteroid with saline irrigation, a short course of oral corticosteroid if needed, and strict avoidance of COX-1-inhibiting NSAIDs",
+    "Long-term low-dose oral clarithromycin as first-line maintenance therapy",
+    "Immediate endoscopic sinus surgery without a trial of medical therapy",
+    "Oral antihistamine plus montelukast as sole therapy",
+    "Dupilumab as first-line treatment before any topical therapy"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Chronic rhinosinusitis with nasal polyps (CRSwNP)** ในผู้ใหญ่ชาวตะวันตกและพบเพิ่มขึ้นในเอเชีย ส่วนใหญ่เป็น **type 2 inflammation** (IL-4, IL-5, IL-13, eosinophil, IgE) ร่วมกับ asthma — รายนี้มี **asthma + nasal polyps + แพ้ NSAID/aspirin** = **Samter's triad / NSAID-exacerbated respiratory disease (N-ERD)**: การยับยั้ง **COX-1** → arachidonic acid ถูก shunt ไปทาง **5-lipoxygenase → cysteinyl leukotriene** เพิ่ม + PGE2 ลด → bronchospasm และคัดจมูก\n\n**นิยาม CRS (EPOS 2020)**: อาการ **≥ 12 สัปดาห์** อย่างน้อย 2 อาการ โดย **1 ใน 2 ต้องเป็นคัดจมูก หรือ น้ำมูก (anterior/posterior)** ± ปวดหน่วงหน้า ± **การรับกลิ่นลดลง** + หลักฐานจาก **endoscopy (polyp, หนอง, edema ที่ middle meatus) หรือ CT**\n\n**การรักษาเริ่มต้น (EPOS 2020 integrated care pathway)**\n- **INCS** (spray/drops/rinse) + **saline irrigation** = แกนหลัก\n- **Short course oral corticosteroid** 1–2 ครั้ง/ปี ในรายอาการรุนแรง (ช่วยกลิ่นกลับเร็ว)\n- **หลีกเลี่ยง aspirin/NSAID ที่ยับยั้ง COX-1** (paracetamol ขนาดปกติ/ COX-2 selective ใช้ได้ค่อนข้างปลอดภัย)\n- ถ้าไม่ดีขึ้น → **endoscopic sinus surgery**; ถ้ายังเป็นซ้ำ/คุมไม่ได้หลังผ่าตัด และเข้าเกณฑ์ type 2 → **biologics (dupilumab, omalizumab, mepolizumab)** หรือ aspirin desensitisation หลังผ่าตัด\n\nทำไมข้ออื่นผิด\n- **Long-term low-dose clarithromycin**: ได้ผลใน **CRS แบบ non-type 2 (neutrophilic, IgE ปกติ)** ไม่ใช่ eosinophilic polyp\n- **ผ่าตัดทันที**: EPOS ให้ลอง **appropriate medical therapy** ก่อน (ยกเว้นมี red flag/ complication)\n- **Antihistamine + montelukast อย่างเดียว**: ไม่ใช่การรักษาหลักของ CRSwNP (montelukast อาจเสริมใน N-ERD แต่ไม่แทน INCS)\n- **Dupilumab first-line**: EPOS 2020 ใช้ biologics ใน **bilateral CRSwNP ที่เคยผ่าตัดแล้ว** (หรือไม่เหมาะกับผ่าตัด) และเข้าเกณฑ์ ≥ 3 ข้อ — ไม่ใช่ก่อน INCS",
+   "pearl": "**Asthma + nasal polyps + แพ้ aspirin/NSAID = N-ERD (Samter's triad)**. CRSwNP: เริ่มด้วย **INCS + saline ± oral steroid สั้น ๆ** → ESS → biologics ในรายดื้อการรักษาหลังผ่าตัด",
+   "ref": [
+    "EPOS 2020",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.3.10-3(3)",
+    "B6.2.4-3(1)",
+    "B6.4(5)"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-10",
+   "lec": "E06",
+   "lecture": "ไซนัสอักเสบ ริดสีดวงจมูก และภาวะแทรกซ้อน (Rhinosinusitis, nasal polyp)",
+   "topic": "Unilateral nasal polyp – inverted papilloma (red flags)",
+   "stem": "A 58-year-old man has had progressive left-sided nasal obstruction for 1 year with occasional blood-stained discharge from the left nostril. He has no allergy history, his right nasal airway is normal, and his sense of smell is preserved. Endoscopy shows a firm, reddish-grey, papillary ('mulberry-like') mass arising from the left lateral nasal wall at the middle meatus; the right side is normal. CT shows a unilateral left maxillary–ethmoid soft-tissue mass with focal hyperostosis of the medial maxillary wall but no bone destruction. What is the most likely diagnosis?",
+   "choices": [
+    "Sinonasal inverted papilloma",
+    "Antrochoanal polyp",
+    "Eosinophilic chronic rhinosinusitis with nasal polyps",
+    "Juvenile nasopharyngeal angiofibroma",
+    "Allergic fungal rhinosinusitis"
+   ],
+   "answer": 0,
+   "explain": "กลไก/หลักการ: **ก้อนในจมูกข้างเดียว (unilateral nasal mass) = red flag** ต้องคิดถึง **เนื้องอก** จนกว่าจะพิสูจน์ได้ว่าไม่ใช่ (ต่างจาก inflammatory polyp ซึ่งมักเป็น **ทั้งสองข้าง**)\n\n**Inverted (Schneiderian) papilloma**\n- เกิดจาก **Schneiderian epithelium** ที่ **เจริญกลับเข้าไปใน stroma (endophytic)**; สัมพันธ์กับ **HPV (6/11, 16/18)**\n- พบมากใน **ชายวัยกลางคน 40–70 ปี**, **ข้างเดียว**, เกิดจาก **lateral nasal wall/ middle meatus/ maxillary sinus**\n- ลักษณะ: แข็งกว่า polyp, ผิวขรุขระแบบ **papillary/ mulberry**, เลือดออกง่าย\n- CT: **focal hyperostosis ที่จุดเกาะ (attachment site)** ช่วยวางแผนผ่าตัด; MRI: **convoluted cerebriform pattern**\n- **มะเร็ง squamous cell carcinoma ร่วม/เกิดตามมา ~5–10%** และ **เป็นซ้ำได้สูง** ถ้าตัดไม่หมด → รักษาด้วย **endoscopic medial maxillectomy/ resection ตามจุดเกาะ** และติดตามระยะยาว\n\n**Red flags ของ sinonasal mass**: unilateral, **เลือดกำเดา/น้ำมูกปนเลือด**, ปวด, ชาที่แก้ม (V2), ตาโปน/เห็นภาพซ้อน, ฟันโยก, **bone destruction บน CT**, ต่อมน้ำเหลืองที่คอโต → **ต้องทำ CT/MRI และ biopsy**\n\nทำไมข้ออื่นผิด\n- **Antrochoanal polyp**: ข้างเดียวเหมือนกัน แต่พบใน **เด็กโต/ผู้ใหญ่ตอนต้น** เป็นถุงน้ำใส ๆ ที่มีก้านจาก maxillary sinus ยื่นไปทาง **choana/nasopharynx** ผิวเรียบ ไม่มี hyperostosis\n- **Eosinophilic CRSwNP**: มักเป็น **สองข้าง** ร่วมกับเสียการรับกลิ่นและ asthma\n- **Juvenile nasopharyngeal angiofibroma**: เกิดใน **วัยรุ่นชาย** จาก sphenopalatine foramen ร่วมกับเลือดกำเดารุนแรง\n- **Allergic fungal rhinosinusitis**: ผู้ใหญ่ตอนต้นที่มี atopy, CT มี **heterogeneous hyperdensity + การขยายตัวของไซนัส (expansion)** และ **eosinophilic mucin**",
+   "pearl": "**ก้อนในจมูกข้างเดียวในผู้ใหญ่ = เนื้องอกจนกว่าจะพิสูจน์ได้** → CT/MRI + biopsy. **Inverted papilloma**: ชายวัยกลางคน, lateral nasal wall, **focal hyperostosis**, กลายเป็น SCC ~5–10%",
+   "ref": [
+    "EPOS 2020",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.3.10-3(3)",
+    "2.3.2-3(1)",
+    "B6.2.4-3(1)"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-11",
+   "lec": "E06",
+   "lecture": "ไซนัสอักเสบ ริดสีดวงจมูก และภาวะแทรกซ้อน (Rhinosinusitis, nasal polyp)",
+   "topic": "Orbital complication of rhinosinusitis – subperiosteal abscess with visual impairment",
+   "stem": "A 12-year-old boy has had a common cold for 7 days. Over the past 2 days he developed fever 39.2 °C, painful swelling of the left eyelids, and today he complains of blurred vision. Examination: marked left upper and lower eyelid oedema, proptosis displaced inferolaterally, painful restriction of adduction, visual acuity 6/24 on the left and 6/6 on the right, and a relative afferent pupillary defect on the left. Contrast-enhanced CT shows left ethmoid and maxillary opacification with a 14-mm rim-enhancing collection along the medial orbital wall beneath the periosteum. Which is the most appropriate management?",
+   "choices": [
+    "Admit, start IV broad-spectrum antibiotics and perform urgent surgical drainage of the abscess with endoscopic sinus surgery",
+    "Admit for IV antibiotics alone for 48 hours and repeat the CT if there is no improvement",
+    "Discharge on oral amoxicillin–clavulanate with ophthalmology review the next day",
+    "High-dose IV methylprednisolone alone to reduce orbital swelling",
+    "Lumbar puncture first to exclude meningitis before starting antibiotics"
+   ],
+   "answer": 0,
+   "explain": "กลไก: ไซนัส ethmoid คั่นกับเบ้าตาด้วย **lamina papyracea ที่บางมากและมีรูเปิด (dehiscence)** + **valveless ophthalmic veins** → การติดเชื้อลามเข้าเบ้าตาได้ง่าย โดยเฉพาะในเด็ก\n\n**Chandler classification**\n1. **Preseptal (periorbital) cellulitis** — หนังตาบวม ตาไม่โปน กลอกตาปกติ\n2. **Orbital cellulitis** — ตาโปน กลอกตาเจ็บ/จำกัด ไม่มีหนอง\n3. **Subperiosteal abscess** — หนองระหว่าง lamina papyracea กับ periorbita → **ตาถูกดันไปทาง inferolateral**\n4. **Orbital abscess** — หนองใน orbital fat\n5. **Cavernous sinus thrombosis** — อาการทั้งสองตา, CN III, IV, V1, V2, VI palsy, sepsis\n\nรายนี้ = **Chandler III (subperiosteal abscess)** ร่วมกับ **การมองเห็นลดลงและ RAPD** = optic nerve compromise\n\n**ข้อบ่งชี้ผ่าตัดระบายหนองทันที**: **visual acuity ลดลง/ RAPD**, abscess ขนาดใหญ่ (มัก > 10 mm หรือ volume มาก), **อายุ ≥ 9 ปี**, ไม่ใช่ตำแหน่ง medial, ไม่ดีขึ้นหลัง IV antibiotics 24–48 ชม., intracranial extension\n→ **IV antibiotics (เช่น ceftriaxone + clindamycin หรือ vancomycin ± metronidazole) + endoscopic sinus surgery/ drainage ภายในไม่กี่ชั่วโมง**, ปรึกษาจักษุแพทย์ ตรวจ VA/ colour vision/ pupil ซ้ำบ่อย ๆ\n\nทำไมข้ออื่นผิด\n- **IV antibiotics อย่างเดียว 48 ชม.**: ใช้ได้กับ **small medial SPA ในเด็กเล็ก < 9 ปี ที่สายตาปกติ** — รายนี้มีสายตาลดลง รอไม่ได้ (เสี่ยงตาบอดถาวรจาก optic nerve ischemia)\n- **Oral antibiotic + discharge**: orbital complication ต้อง admit เสมอ\n- **IV steroid อย่างเดียว**: steroid อาจใช้เสริมหลังได้ antibiotics แต่ไม่แทนการระบายหนอง\n- **Lumbar puncture ก่อน**: ไม่มีอาการ meningism และการรอ LP ทำให้ antibiotic ล่าช้า",
+   "pearl": "**Chandler: preseptal → orbital cellulitis → subperiosteal abscess → orbital abscess → cavernous sinus thrombosis**. VA ลดลง/RAPD หรือ abscess ใหญ่ = **ผ่าตัดระบายด่วน** ร่วมกับ IV antibiotics",
+   "ref": [
+    "EPOS 2020",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "B6.2.2(3)",
+    "3.2.4"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-12",
+   "lec": "E06",
+   "lecture": "ไซนัสอักเสบ ริดสีดวงจมูก และภาวะแทรกซ้อน (Rhinosinusitis, nasal polyp)",
+   "topic": "Acute invasive fungal sinusitis (mucormycosis) in DKA",
+   "stem": "A 54-year-old woman with poorly controlled type 2 diabetes is admitted to a provincial hospital in Thailand with diabetic ketoacidosis (glucose 520 mg/dL, pH 7.12, HCO3⁻ 9 mmol/L). On day 2 she develops right facial pain and swelling, numbness of the right cheek, right ptosis and ophthalmoplegia. Nasal endoscopy shows a black, insensate, non-bleeding area on the right middle turbinate and adjacent septum. Biopsy shows broad, ribbon-like, pauci-septate hyphae branching at right angles with angioinvasion. In addition to correcting the ketoacidosis, which is the most appropriate management?",
+   "choices": [
+    "Urgent extensive surgical debridement plus IV liposomal amphotericin B",
+    "IV voriconazole alone and repeat endoscopy in 1 week",
+    "Oral itraconazole and close outpatient follow-up",
+    "IV ceftriaxone plus metronidazole while awaiting fungal culture",
+    "High-dose intranasal corticosteroid and saline irrigation"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Mucormycosis (Rhizopus, Mucor)** เป็นเชื้อราที่ชอบ **ภาวะเลือดเป็นกรด + glucose สูง + free iron สูง** — ใน **DKA** ค่า pH ต่ำทำให้ transferrin ปล่อย iron ออกมา และ neutrophil function บกพร่อง; เชื้อมี **ความชอบรุกล้ำหลอดเลือด (angioinvasion)** → **thrombosis → tissue infarction → เนื้อตายสีดำ (black eschar) ไม่เจ็บ ไม่มีเลือดออก** ลามเร็วจาก turbinate → ไซนัส → **orbit (ptosis, ophthalmoplegia, ตาบอด) → cavernous sinus → สมอง (rhino-orbital-cerebral mucormycosis)** อัตราตายสูง 40–80%\n\n**Pathology**: **broad (กว้าง), ribbon-like, pauci-septate/aseptate hyphae แตกแขนงทำมุมฉาก (~90°)** ต่างจาก Aspergillus ที่มี septate hyphae แตกแขนง 45°\n\n**การรักษา (ต้องทำพร้อมกันทั้ง 3 ข้อ)**\n1. **Urgent surgical debridement** ตัดเนื้อตายจนถึงเนื้อดีที่มีเลือดออก (อาจต้องทำซ้ำ, orbital exenteration ในบางราย)\n2. **IV liposomal amphotericin B 5–10 mg/kg/day** เป็น first-line (alternative/step-down: **isavuconazole หรือ posaconazole**)\n3. **แก้ภาวะพื้นฐาน**: แก้ DKA, คุมน้ำตาล, หยุดยากดภูมิ/สเตียรอยด์ถ้าทำได้\n\nทำไมข้ออื่นผิด\n- **Voriconazole**: **ไม่มีฤทธิ์ต่อ Mucorales** (ใช้สำหรับ invasive aspergillosis) — มีรายงาน breakthrough mucormycosis ระหว่างได้ voriconazole\n- **Oral itraconazole + OPD**: ฤทธิ์ต่อ Mucorales ต่ำ และโรคนี้เป็น surgical emergency\n- **Ceftriaxone + metronidazole**: เป็นยาต้านแบคทีเรีย; การรอ culture ทำให้เสียเวลาในโรคที่ลามเป็นชั่วโมง\n- **INCS + saline**: ใช้กับ CRS ไม่มีบทบาทใน invasive fungal disease และ steroid อาจทำให้แย่ลง",
+   "pearl": "**DKA + black eschar ใน nasal cavity + ophthalmoplegia = mucormycosis** → **ผ่าตัด debride ด่วน + liposomal amphotericin B + แก้ DKA**; **voriconazole ไม่ครอบคลุม Mucorales**",
+   "ref": [
+    "Global guideline for the diagnosis and management of mucormycosis (ECMM/MSG ERC, Lancet Infect Dis 2019)",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "B6.2.2(3)",
+    "2.3.10(9)"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-13",
+   "lec": "E07",
+   "lecture": "เลือดกำเดาไหลและการบาดเจ็บของจมูก (Epistaxis, nasal trauma, nasal FB)",
+   "topic": "First aid for anterior epistaxis – Little's area",
+   "stem": "A 10-year-old girl is brought to the school nurse with bleeding from the left nostril that started 5 minutes ago after she picked her nose. She is alert, not pale, PR 96/min and BP 104/66 mmHg. Blood is dripping from the front of the nose only and she is not swallowing blood. Her teacher has already tilted her head backwards and placed a cold towel on her forehead, but the bleeding continues. Which is the most appropriate first-aid instruction?",
+   "choices": [
+    "Sit her up leaning forward and pinch the soft lower part of the nose firmly and continuously for 10–15 minutes, breathing through the mouth",
+    "Keep the head tilted backwards and press on the nasal bones at the bridge of the nose for 5 minutes",
+    "Lay her supine with the legs elevated and apply an ice pack to the back of the neck",
+    "Insert a dry cotton bud deep into the nostril and check every minute whether the bleeding has stopped",
+    "Ask her to blow her nose forcefully to clear clots, then pinch for 1 minute"
+   ],
+   "answer": 0,
+   "explain": "กลไก/กายวิภาค: **~90% ของเลือดกำเดาเป็น anterior epistaxis** จาก **Little's area** ที่ **anteroinferior nasal septum** ซึ่งมีหลอดเลือดแดงมาเชื่อมกันเป็น **Kiesselbach's plexus** ได้แก่\n- **Anterior ethmoidal artery** (จาก ophthalmic a. → **internal carotid**)\n- **Sphenopalatine artery** (septal branch; จาก maxillary a. → external carotid)\n- **Greater palatine artery** (ผ่าน incisive canal)\n- **Superior labial artery** (septal branch; จาก facial a.)\nเยื่อบุตรงนี้บาง อยู่ด้านหน้าสัมผัสอากาศแห้งและ **การแคะจมูก (digital trauma)** ง่าย — พบมากในเด็ก\n\n**First aid ที่ถูกต้อง**\n- **นั่งตัวตรง ก้มหน้าไปข้างหน้า** → เลือดไหลออกทางรูจมูก ไม่ไหลลงคอ (ลดการสำลัก/กลืนเลือดจนคลื่นไส้อาเจียน และประเมินปริมาณได้)\n- **บีบส่วนนิ่มของจมูก (ala) ทั้งสองข้างกดเข้าหาผนังกั้นจมูก** = กดตรง Little's area โดยตรง\n- **กดต่อเนื่อง 10–15 นาที ไม่ปล่อยมือดูระหว่างนั้น** (ระยะเวลาที่ platelet plug และ clot ก่อตัว)\n- หายใจทางปาก, อาจประคบเย็นเสริม; ถ้ายังไม่หยุดหลัง 15–20 นาที → ไปโรงพยาบาล\n\nทำไมข้ออื่นผิด\n- **เงยหน้า + กดสันจมูก (nasal bones)**: เงยหน้าทำให้เลือดไหลลงคอ กลืนเลือด/สำลัก; กดที่กระดูกแข็งไม่ได้กดจุดเลือดออกที่ septum ส่วนหน้า\n- **นอนหงายยกขา + ice pack ที่ต้นคอ**: นอนหงายเลือดลงคอ; การประคบเย็นเป็นเพียงตัวเสริม ไม่แทนการกดโดยตรง\n- **ยัดสำลีก้านแห้งลึก ๆ และเช็กทุกนาที**: ทำให้เยื่อบุบาดเจ็บเพิ่ม และการปล่อยมือบ่อยทำลาย clot ที่กำลังก่อตัว\n- **สั่งน้ำมูกแรง ๆ แล้วกด 1 นาที**: อาจทำให้เลือดออกซ้ำ และ 1 นาทีสั้นเกินไปสำหรับการเกิด clot (การสั่งเพื่อเอาลิ่มเลือดออกทำได้ก่อนตรวจโดยแพทย์ แต่ต้องตามด้วยการกดที่นานพอ)",
+   "pearl": "Little's area (Kiesselbach's plexus) = **anterior ethmoidal + sphenopalatine + greater palatine + superior labial a.** First aid: **นั่งก้มหน้า บีบส่วนนิ่มของจมูกต่อเนื่อง 10–15 นาที** — ห้ามเงยหน้า",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Nosebleed (Epistaxis) (2020)",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.1.30",
+    "B6.1.1"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-14",
+   "lec": "E07",
+   "lecture": "เลือดกำเดาไหลและการบาดเจ็บของจมูก (Epistaxis, nasal trauma, nasal FB)",
+   "topic": "Anterior epistaxis with visible bleeding point – chemical cautery",
+   "stem": "A 58-year-old man with hypertension presents to the ER with left nasal bleeding for 30 minutes. He takes amlodipine but no antiplatelet or anticoagulant. BP 168/96 mmHg, PR 92/min, Hb 13.8 g/dL. After 15 minutes of compression and placement of cotton pledgets soaked with oxymetazoline and 4% lidocaine, the bleeding has slowed to minimal oozing. Anterior rhinoscopy with a headlight and suction shows a prominent bleeding vessel on the left anterior septum at Little's area; the posterior pharyngeal wall is clear of blood. Which is the most appropriate next step?",
+   "choices": [
+    "Chemical cautery of the bleeding vessel with silver nitrate on the left side only",
+    "Bilateral anterior and posterior nasal packing with a Foley catheter",
+    "Silver nitrate cautery of both sides of the septum at the same visit to prevent recurrence",
+    "Rapid lowering of BP with IV nicardipine to below 120/80 mmHg as the definitive treatment",
+    "Endoscopic sphenopalatine artery ligation"
+   ],
+   "answer": 0,
+   "explain": "กลไก: เมื่อเลือดหยุด/ไหลซึมหลังกด + **topical vasoconstrictor** และ **มองเห็นจุดเลือดออกชัด** → การ **cauterise** จุดนั้นจะทำให้ **protein coagulation + vessel thrombosis/ fibrosis** ได้ผลถาวรกว่าการ packing และสบายผู้ป่วยกว่า\n\n**ขั้นตอนตาม AAO-HNS 2020**\n1. กดต่อเนื่อง ≥ 5–15 นาที, ประเมิน ABC และ hemodynamics\n2. **Anterior rhinoscopy ด้วย headlight + suction** หลัง **topical vasoconstrictor (oxymetazoline) + anaesthetic (lidocaine)** เพื่อหาจุดเลือดออก\n3. **มองเห็นจุดเลือดออก → cautery** (chemical **silver nitrate** — ทาเป็นวงจากรอบนอกเข้าหาจุดกลาง ใช้เวลาสั้น ๆ; หรือ electrocautery) **จำกัดเฉพาะจุดที่เลือดออก**\n4. ไม่เห็นจุด/cautery ไม่ได้ผล → **anterior packing** (resorbable สำหรับผู้ใช้ยาต้านเกล็ดเลือด/ anticoagulant)\n5. ไม่หยุด → คิดถึง **posterior epistaxis** → posterior pack/ endoscopic cautery/ SPA ligation/ embolization\n\n**ความดันโลหิตสูง**: มักเป็นผลจาก **ความกังวลและความเจ็บปวด**; ควรติดตามและควบคุมตามความเหมาะสม แต่การลดความดันอย่างรวดเร็วไม่ใช่การรักษาหลักและเสี่ยง hypoperfusion\n\nทำไมข้ออื่นผิด\n- **Anterior + posterior packing ด้วย Foley**: เกินความจำเป็นเมื่อเห็นจุดเลือดออกด้านหน้าชัดเจน; posterior pack เจ็บ ต้อง admit และเสี่ยง hypoxia/ alar necrosis\n- **Cautery ทั้งสองข้างของ septum ในครั้งเดียว**: ทำลายเลือดที่เลี้ยง septal cartilage ทั้งสองด้าน → **septal perforation** (ถ้าจำเป็นต้องเว้นห่าง 4–6 สัปดาห์)\n- **IV nicardipine ลด BP < 120/80**: ไม่ใช่ definitive treatment และการลดเร็วเกินไปเป็นอันตรายในผู้ป่วยความดันสูงเรื้อรัง\n- **Endoscopic SPA ligation**: สงวนไว้สำหรับ posterior/ refractory epistaxis",
+   "pearl": "เห็นจุดเลือดออกด้านหน้า → **silver nitrate cautery เฉพาะจุดนั้น ข้างเดียว** (ห้าม cautery septum สองข้างพร้อมกัน → septal perforation); ไม่เห็นจุด/ไม่หยุด → anterior packing",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Nosebleed (Epistaxis) (2020)",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.1.30"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-15",
+   "lec": "E07",
+   "lecture": "เลือดกำเดาไหลและการบาดเจ็บของจมูก (Epistaxis, nasal trauma, nasal FB)",
+   "topic": "Refractory posterior epistaxis – endoscopic sphenopalatine artery ligation",
+   "stem": "A 71-year-old man is admitted with right-sided epistaxis. Despite well-placed bilateral anterior nasal packs, blood continued to run down the posterior pharyngeal wall, so a posterior balloon pack was inserted and he received 2 units of packed red cells. His INR is 1.1 and platelet count is 210,000/µL; aspirin has been withheld. On day 3, 6 hours after the posterior pack was deflated and removed, he rebleeds profusely from the right side with blood again visible in the oropharynx. Endoscopy shows bleeding from behind the posterior end of the right middle turbinate. BP 132/78 mmHg, PR 104/min. Which is the most appropriate definitive treatment?",
+   "choices": [
+    "Endoscopic sphenopalatine artery ligation",
+    "Ligation of the external carotid artery in the neck",
+    "Repeat silver nitrate cautery of Little's area",
+    "Isolated external ligation of the anterior ethmoidal artery",
+    "Septodermoplasty with skin graft to the anterior septum"
+   ],
+   "answer": 0,
+   "explain": "กลไก/กายวิภาค: **Posterior epistaxis** (~5–10%) พบมากใน **ผู้สูงอายุ, ความดันสูง, atherosclerosis, ยาต้านเกล็ดเลือด/ anticoagulant** เลือดมาจาก **branches ของ sphenopalatine artery** (posterior lateral nasal และ posterior septal branches) ที่ออกจาก **sphenopalatine foramen ด้านหลังปลาย middle turbinate** — ลักษณะ: เลือดออกมาก ไหลลงคอ **anterior pack คุมไม่ได้**\n\n**ลำดับการรักษา posterior/ refractory epistaxis**\n- Posterior pack (Foley/ double-balloon) ร่วมกับ anterior pack, admit, monitor O2 (**nasopulmonary reflex → hypoxia/ arrhythmia**), analgesia\n- **เลือดออกซ้ำหลังถอด pack/ ต้องให้เลือด → definitive treatment**:\n  - **Endoscopic sphenopalatine artery ligation (ESPAL) ± cautery** — success ~ 90%+, ผลข้างเคียงต่ำ, ปัจจุบันเป็นมาตรฐาน\n  - หรือ **angiographic embolization ของ internal maxillary artery** (ทางเลือกเทียบเคียง; เสี่ยง stroke, facial necrosis เล็กน้อย)\n\nทำไมข้ออื่นผิด\n- **Ligation of external carotid artery**: ไกลจากจุดเลือดออกเกินไป → **collateral จาก contralateral ECA/ ICA** ทำให้เลือดยังมาเลี้ยงได้ ผลไม่ดี และไม่สามารถ embolize ภายหลังได้\n- **Repeat cautery ที่ Little's area**: จุดเลือดออกอยู่ด้านหลัง ไม่ใช่ anterior septum\n- **Anterior ethmoidal artery ligation อย่างเดียว**: ใช้เมื่อเลือดออกจาก **superior/ anterior nasal cavity** เช่นหลัง trauma/ ethmoid fracture หรือเสริม SPA ligation ที่ล้มเหลว — ไม่ใช่จุดเลือดออกในรายนี้\n- **Septodermoplasty**: ใช้ใน **hereditary haemorrhagic telangiectasia (HHT)** ที่มี telangiectasia กระจายบน anterior septum — ไม่ใช่ posterior arterial bleeding",
+   "pearl": "เลือดกำเดาจากด้านหลังที่ไม่หยุดหรือเป็นซ้ำหลัง posterior pack → **endoscopic sphenopalatine artery ligation** (หรือ embolization); **ECA ligation ไม่แนะนำ** เพราะ collateral มาก",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Nosebleed (Epistaxis) (2020)",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.1.30",
+    "B6.1.1"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-16",
+   "lec": "E07",
+   "lecture": "เลือดกำเดาไหลและการบาดเจ็บของจมูก (Epistaxis, nasal trauma, nasal FB)",
+   "topic": "Juvenile nasopharyngeal angiofibroma – imaging, no biopsy",
+   "stem": "A 15-year-old boy presents with a 6-month history of progressive left nasal obstruction and 4 episodes of profuse, spontaneous left-sided epistaxis, the last one requiring a visit to the ER. He has a nasal voice. Examination: Hb 10.6 g/dL; endoscopy shows a smooth, lobulated, pinkish-red, vascular-appearing mass filling the left posterior nasal cavity and nasopharynx. No neck nodes are palpable and cranial nerves are intact. Which is the most appropriate next step?",
+   "choices": [
+    "Contrast-enhanced CT and MRI of the nasopharynx and skull base, without biopsy",
+    "Punch biopsy of the mass in the outpatient clinic under local anaesthesia",
+    "EBV VCA-IgA serology and nasopharyngeal biopsy to exclude nasopharyngeal carcinoma",
+    "Fine-needle aspiration of the mass through the mouth",
+    "Trial of intranasal corticosteroid and saline irrigation for 4 weeks, then re-examine"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Juvenile nasopharyngeal angiofibroma (JNA)** เป็นเนื้องอก **benign แต่ locally aggressive และมีเลือดมาเลี้ยงมาก (highly vascular)** — พบแทบเฉพาะใน **เพศชายวัยรุ่น (10–25 ปี)** สัมพันธ์กับ **androgen receptor** เกิดจากบริเวณ **sphenopalatine foramen** (ขอบบนของ sphenopalatine foramen/ pterygoid base) เลี้ยงด้วย **internal maxillary artery** เป็นหลัก\n\n**อาการคลาสสิก**: **unilateral nasal obstruction + recurrent profuse unilateral epistaxis ในวัยรุ่นชาย** ± rhinolalia clausa, ลามเข้า **pterygopalatine fossa → infratemporal fossa (แก้มบวม) → orbit/ middle cranial fossa**\n\n**การวินิจฉัย = ภาพรังสี ไม่ใช่ biopsy**\n- **Contrast CT**: ก้อน enhance มาก, **Holman–Miller sign (anterior bowing ของ posterior wall maxillary sinus)**, ขยาย sphenopalatine foramen/ pterygopalatine fossa\n- **MRI**: flow voids, ขอบเขตการลามเข้าสมอง/ cavernous sinus\n- **Angiography**: ดู feeding vessels + **preoperative embolization 24–72 ชม. ก่อนผ่าตัด**\n- **ห้าม biopsy ใน OPD** เพราะเสี่ยง **เลือดออกรุนแรงจนเป็นอันตรายถึงชีวิต**\n\n**การรักษา**: **endoscopic (หรือ open) surgical excision หลัง embolization**; radiotherapy สำหรับก้อนที่ลามเข้า intracranial ที่ผ่าตัดไม่ได้\n\nทำไมข้ออื่นผิด\n- **Punch biopsy ใน OPD**: อันตรายมาก — เลือดออกควบคุมยาก\n- **EBV VCA-IgA + biopsy (NPC)**: NPC พบในผู้ใหญ่ มักมีต่อมน้ำเหลืองที่คอโต/ serous otitis media; การ biopsy ก้อนที่หน้าตาเป็น vascular tumour ในวัยรุ่นชายก่อนทำภาพรังสีเป็นอันตราย\n- **FNA ผ่านปาก**: เสี่ยงเลือดออกและไม่ได้ข้อมูลขอบเขตโรค\n- **ลอง INCS 4 สัปดาห์**: ก้อนข้างเดียวที่เลือดออกมากในวัยรุ่นชายคือ red flag — ไม่ใช่ polyp อักเสบ การรอทำให้ก้อนลามและเสียเลือดเพิ่ม",
+   "pearl": "**วัยรุ่นชาย + คัดจมูกข้างเดียว + เลือดกำเดารุนแรงซ้ำ ๆ = JNA** → **CT + MRI (± angiography/embolization) ห้าม biopsy** แล้วผ่าตัดหลัง embolization",
+   "ref": [
+    "Cummings Otolaryngology 7th ed.",
+    "AAO-HNS Clinical Practice Guideline: Nosebleed (Epistaxis) (2020)"
+   ],
+   "nl": [
+    "2.1.30",
+    "2.3.2-3(1)",
+    "3.2.4"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-17",
+   "lec": "E07",
+   "lecture": "เลือดกำเดาไหลและการบาดเจ็บของจมูก (Epistaxis, nasal trauma, nasal FB)",
+   "topic": "Septal haematoma after nasal trauma – urgent drainage",
+   "stem": "A 19-year-old university football player was struck on the nose by an opponent's elbow 18 hours ago. He had brief epistaxis that stopped spontaneously. He now complains of increasing pain and complete bilateral nasal obstruction. Examination: the nasal dorsum is swollen and deviated to the left with mild crepitus. Anterior rhinoscopy shows bilateral smooth, dark-red, fluctuant swellings of the anterior septum that nearly obstruct both nasal airways and do not shrink after topical decongestant. Vision and eye movements are normal; there is no CSF rhinorrhoea. Which is the most appropriate immediate management?",
+   "choices": [
+    "Incision and drainage of the septal swelling today, with nasal packing or septal quilting sutures and oral antibiotics",
+    "Ice packs and analgesics now, and review in 5–7 days for closed reduction of the nasal bones",
+    "Immediate closed reduction of the nasal bones only, then re-examine the septum in 1 week",
+    "CT of the facial bones and await the formal report before any intervention",
+    "Topical oxymetazoline three times daily for 1 week and review"
+   ],
+   "answer": 0,
+   "explain": "กลไก: แรงกระแทกทำให้ **หลอดเลือดใต้ mucoperichondrium ฉีกขาด** → เลือดสะสมระหว่าง **perichondrium กับ septal cartilage** → **กระดูกอ่อนผนังกั้นจมูกไม่มีหลอดเลือดของตัวเอง ได้อาหารจาก perichondrium** เมื่อถูกแยกออก\n- **Cartilage ischemia/necrosis ภายใน 24–72 ชม.**\n- เลือดที่ค้างเป็นแหล่งเพาะเชื้อ → **septal abscess** (S. aureus) → ลามเข้า **cavernous sinus thrombosis/ meningitis** ผ่าน valveless veins\n- ผลระยะยาว: **saddle nose deformity, septal perforation**\n\n**ลักษณะ**: บวมนุ่ม **fluctuant สีแดงคล้ำ/ม่วง ทั้งสองข้างของ septum**, กดด้วย cotton applicator แล้วยุบ, **ไม่ยุบเมื่อพ่น decongestant** (ต่างจาก turbinate บวม)\n\n**การรักษา = emergency**: **incision and drainage** (หรือ needle aspiration ในก้อนเล็ก) → **anterior nasal packing หรือ quilting suture/ splints** เพื่อป้องกันเลือดสะสมซ้ำ + **antibiotic ครอบคลุม S. aureus** + นัดติดตาม 24–48 ชม.\n\n**Nasal bone fracture**: วินิจฉัยทางคลินิก (ไม่จำเป็นต้อง X-ray); reduction ทำ **ทันทีภายในไม่กี่ชั่วโมงก่อนบวม** หรือ **รอยุบบวม 3–7 วัน** แต่ **ไม่เกิน ~ 14 วันในผู้ใหญ่ (7 วันในเด็ก)** ก่อนกระดูกติดผิดรูป — **แต่ต้องตรวจและจัดการ septal haematoma ก่อนเสมอ**\n\nทำไมข้ออื่นผิด\n- **Ice pack + นัด 5–7 วัน**: เหมาะกับ nasal bone fracture ที่ไม่มี septal haematoma — รายนี้การรอทำให้ cartilage necrosis/ abscess\n- **Closed reduction อย่างเดียว**: ไม่ได้แก้ปัญหาเร่งด่วนคือ haematoma\n- **CT facial bones รอผลก่อน**: haematoma วินิจฉัยด้วยการตรวจร่างกาย การรอทำให้ล่าช้า (CT ใช้เมื่อสงสัย fracture อื่น เช่น NOE, orbit)\n- **Oxymetazoline 1 สัปดาห์**: ไม่ระบายเลือด และก้อนไม่ยุบจากยาอยู่แล้ว",
+   "pearl": "หลัง nasal trauma **ต้องตรวจ septum ทุกราย**: บวม fluctuant สองข้าง = **septal haematoma → I&D + packing + antibiotic ทันที** เพื่อป้องกัน **saddle nose/ septal abscess**. Nasal bone reduction: ทันทีหรือ **3–7 วันหลังยุบบวม ภายใน 14 วัน (เด็ก 7 วัน)**",
+   "ref": [
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.1.30",
+    "B6.1.1"
+   ]
+  },
+  {
+   "id": "NOSE-MCQ-18",
+   "lec": "E07",
+   "lecture": "เลือดกำเดาไหลและการบาดเจ็บของจมูก (Epistaxis, nasal trauma, nasal FB)",
+   "topic": "Button battery in the nose – emergency removal",
+   "stem": "A 3-year-old boy is brought to a community hospital because of right-sided foul-smelling, blood-stained nasal discharge for 2 days. His mother noticed that a small battery is missing from a toy remote control. He is afebrile and breathing comfortably. Anterior rhinoscopy shows a shiny, round, flat metallic object about 10 mm in diameter in the right nasal cavity, surrounded by greyish slough on the septum and inferior turbinate. Which is the most appropriate management?",
+   "choices": [
+    "Remove the object immediately (same visit) under direct vision with suitable instruments, or under general anaesthesia urgently if this fails",
+    "Oral amoxicillin–clavulanate and nasal saline drops, with review in 1 week",
+    "Instil water or saline drops into the nostril to flush the object out before attempting removal",
+    "Arrange elective removal under general anaesthesia on the next available operating list in 48 hours",
+    "Obtain a plain radiograph and observe for spontaneous expulsion over 24 hours"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Unilateral foul-smelling (± blood-stained) nasal discharge ในเด็กเล็ก = nasal foreign body จนกว่าจะพิสูจน์ได้ว่าไม่ใช่** (ต่างจาก sinusitis ที่มักเป็นสองข้าง)\n\n**Button battery เป็น true emergency** เพราะ\n- **กระแสไฟฟ้าจากขั้วแบตเตอรี่ไหลผ่านเยื่อบุที่ชื้น → electrolysis สร้าง hydroxide ions (OH⁻) ที่ขั้วลบ → liquefactive necrosis (alkaline burn)**\n- ร่วมกับ **pressure necrosis** และสารเคมีรั่ว\n- ทำลายเนื้อเยื่อได้ **ภายในไม่กี่ชั่วโมง** → **septal perforation, saddle nose, turbinate necrosis, synechiae, vestibular stenosis**\n→ ต้อง **นำออกทันที** ไม่ใช่นัดผ่าตัดภายหลัง\n\n**การนำออก**\n- เด็กร่วมมือ/ จับยึดได้ดี: ใช้ headlight, suction, **ขอเกี่ยว (right-angled hook) สอดเลยไปด้านหลังแล้วดึงออกมาด้านหน้า**, หรือเทคนิค positive pressure (mother's kiss)\n- ไม่สำเร็จ → **นำออกภายใต้ GA ด่วน**\n- หลังเอาออก: ล้าง/ ทำความสะอาด ตรวจ **ทั้งสองรูจมูก + หู** (อาจมีหลายชิ้น), ติดตามเพื่อดู septal perforation/ synechiae\n\nทำไมข้ออื่นผิด\n- **Antibiotic + saline + นัด 1 สัปดาห์**: ไม่ได้เอาสาเหตุออก แบตเตอรี่ยังเผาเนื้อเยื่อต่อเนื่อง\n- **หยอดน้ำ/ saline ให้ไหลออก**: **ของเหลวเพิ่มการนำไฟฟ้าและการรั่วของสารเคมี** → เพิ่มการบาดเจ็บ; ทั้งยังเสี่ยงดันลึกและสำลัก (เช่นเดียวกับ vegetable FB ที่พองตัวเมื่อโดนน้ำ)\n- **Elective GA ใน 48 ชม.**: ช้าเกินไปสำหรับ button battery\n- **X-ray แล้วรอให้หลุดเอง**: เห็นวัตถุชัดเจนอยู่แล้ว; การรอเสี่ยงการบาดเจ็บรุนแรงและ **posterior dislodgement → aspiration**",
+   "pearl": "**น้ำมูกเหม็นข้างเดียวในเด็ก = nasal FB**. **Button battery = emergency ต้องเอาออกทันที** (alkaline liquefactive necrosis ภายในชั่วโมง) — **ห้ามหยอดน้ำ/saline**",
+   "ref": [
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.3.18(4)",
+    "2.1.29"
+   ]
+  }
+ ],
+ "meq": [
+  {
+   "id": "NOSE-MEQ-01",
+   "part": "MEQ",
+   "lec": "E06",
+   "lecture": "ไซนัสอักเสบ ริดสีดวงจมูก และภาวะแทรกซ้อน (Rhinosinusitis, nasal polyp)",
+   "topic": "Acute bacterial rhinosinusitis complicated by orbital cellulitis in a child",
+   "vignette": "ผู้ป่วยเด็กชายไทยอายุ 7 ปี ภูมิลำเนา จ.ขอนแก่น มาโรงพยาบาลด้วยอาการหนังตาซ้ายบวมแดง 2 วันก่อนมาโรงพยาบาล\nPI: 10 วันก่อน เป็นหวัด มีน้ำมูกใส คัดจมูก ไข้ต่ำ ๆ อาการดีขึ้นในวันที่ 5\n4 วันก่อน กลับมามีไข้สูงขึ้น น้ำมูกเปลี่ยนเป็นสีเหลืองเขียว ข้นเหนียว ไอมากตอนกลางคืน ปวดบริเวณหัวตาซ้าย\n2 วันก่อน หนังตาบนและล่างข้างซ้ายบวมแดง กดเจ็บ ได้ยา amoxicillin จากคลินิก 1 วัน อาการไม่ดีขึ้น\nวันนี้ ตาซ้ายบวมมากจนลืมตาเองไม่ได้ บ่นปวดเวลากลอกตา เห็นภาพซ้อนเมื่อมองไปทางขวา ไม่ซึม ไม่ชัก ไม่อาเจียน\nPH: ไม่มีโรคประจำตัว ได้วัคซีนครบตามเกณฑ์ ไม่มีประวัติแพ้ยา BW 22 kg\nPE: GA: เด็กรู้สึกตัวดี ดูป่วย\nV/S: BT 39.0 C, PR 124/min, RR 24/min, BP 100/64 mmHg\nEye (L): marked upper and lower eyelid oedema and erythema, chemosis, proptosis 3 mm compared with right, painful and limited adduction and upgaze, VA 6/9 (R 6/9), no RAPD, colour vision (Ishihara) normal both eyes\nEye (R): normal\nNose: purulent discharge in left middle meatus, congested turbinates\nNeuro: no neck stiffness, no other cranial nerve deficit\nLab: WBC 18,400 /uL (N 84%), CRP 96 mg/L",
+   "questions": [
+    {
+     "q": "1. จงให้การวินิจฉัยที่น่าจะเป็นมากที่สุด และบอกระยะตาม Chandler classification พร้อมเหตุผล",
+     "a": "**การวินิจฉัย: Acute bacterial rhinosinusitis (ซ้าย, ethmoid เป็นหลัก) with orbital complication — orbital cellulitis (Chandler II) ต้องแยก subperiosteal abscess (Chandler III)**\n\n**เหตุผลว่าเป็น ABRS**\n- อาการหวัดดีขึ้นแล้ว **กลับแย่ลงใหม่ = double sickening** + ไข้สูง + น้ำมูกหนอง + ปวดหัวตา + หนองใน middle meatus\n- ใน **เด็ก ethmoid sinus เจริญก่อน (มีตั้งแต่แรกเกิด)** และคั่นกับเบ้าตาเพียง **lamina papyracea ที่บางและมี dehiscence** + **valveless ophthalmic veins** → **ethmoiditis เป็นต้นเหตุหลักของ orbital complication ในเด็ก**\n\n**เหตุผลว่าเลย preseptal cellulitis ไปแล้ว (≥ Chandler II)**\n- **Proptosis, chemosis, ปวดเวลากลอกตา (painful ophthalmoplegia), เห็นภาพซ้อน (limited adduction/upgaze)** = มีการอักเสบ **หลัง orbital septum**\n- Preseptal cellulitis (Chandler I) จะมีเพียงหนังตาบวม **ตาไม่โปน กลอกตาได้ปกติ ไม่เจ็บ สายตาปกติ**\n\n**Chandler classification**\n1. Preseptal cellulitis\n2. **Orbital cellulitis**\n3. **Subperiosteal abscess** (มักอยู่ medial wall, ดันตาไป inferolateral)\n4. Orbital abscess\n5. Cavernous sinus thrombosis\n\n**ประเด็นสำคัญ**: แยก II กับ III **ด้วยอาการอย่างเดียวไม่ได้** → ต้องทำ CT"
+    },
+    {
+     "q": "2. จงบอกการตรวจทางรังสีที่ควรส่ง พร้อมเหตุผลและสิ่งที่ต้องดู",
+     "a": "**ส่ง CT paranasal sinuses and orbits with IV contrast (axial + coronal) โดยด่วน**\n\n**ข้อบ่งชี้ส่ง CT ใน periorbital swelling** (ข้อใดข้อหนึ่ง): **proptosis, ophthalmoplegia/ ปวดกลอกตา, การมองเห็นลดลง/ colour vision ผิดปกติ**, หนังตาบวมจนตรวจตาไม่ได้, อาการทางระบบประสาท, ไม่ดีขึ้นหลัง IV antibiotics 24–48 ชม. — รายนี้มีหลายข้อ\n\n**สิ่งที่ต้องดูใน CT**\n- ไซนัสที่ทึบ (ethmoid, maxillary, frontal)\n- **Rim-enhancing collection ใต้ periosteum ของ medial orbital wall** (subperiosteal abscess) — **ขนาด/ปริมาตร** และตำแหน่ง\n- หนองใน orbital fat (orbital abscess)\n- การดันกล้ามเนื้อตา/ optic nerve\n- **Intracranial extension**: epidural/ subdural abscess, cerebritis\n\n**MRI brain/orbit with gadolinium + MRV** เพิ่มเมื่อสงสัย **intracranial complication หรือ cavernous sinus thrombosis** (อาการสองตา, CN palsy หลายเส้น, ซึม, ชัก, ปวดศีรษะรุนแรง)\n\n**ไม่ใช้ plain sinus X-ray** — ไม่ให้ข้อมูลเบ้าตาและภาวะแทรกซ้อน"
+    },
+    {
+     "q": "3. ผล CT พบ left ethmoid and maxillary sinusitis และมี rim-enhancing collection ขนาด 6 mm ที่ medial orbital wall ใต้ periosteum, ไม่มี intracranial extension จงวางแผนการรักษา (ระบุยาและขนาดยาโดยประมาณ)",
+     "a": "**การวินิจฉัยหลัง CT: Small medial subperiosteal abscess (Chandler III) ในเด็กอายุ < 9 ปี สายตาปกติ**\n\n**1. Admit** — ward ที่ monitor ได้ ปรึกษา **ENT + จักษุแพทย์** ร่วมกัน\n\n**2. IV antibiotics ครอบคลุม _S. pneumoniae, H. influenzae, M. catarrhalis, S. aureus (รวม MRSA ตามระบาดวิทยา), Streptococcus spp., anaerobes_**\n- **Ceftriaxone 50–75 mg/kg/day IV** (≈ 1.1–1.65 g/day; 100 mg/kg/day แบ่งทุก 12 ชม. ถ้ามี intracranial involvement)\n- **ร่วมกับ clindamycin 30–40 mg/kg/day IV แบ่งทุก 6–8 ชม.** (anaerobes + S. aureus) หรือ **vancomycin 15 mg/kg ทุก 6 ชม.** ถ้าพื้นที่มี MRSA สูง/ อาการรุนแรง ± metronidazole\n- เปลี่ยนเป็นยากินเมื่อไข้ลง อาการตาดีขึ้นชัดเจน (เช่น amoxicillin–clavulanate) รวมระยะเวลา ~ 2–3 สัปดาห์\n\n**3. Adjunctive**\n- **Saline irrigation**, topical decongestant ระยะสั้น (oxymetazoline 0.05% สำหรับเด็กอายุ ≥ 6 ปี ไม่เกิน 3–5 วัน) เพื่อเปิด ostium ช่วยระบาย\n- ± INCS; Analgesic/ antipyretic\n\n**4. ติดตามอย่างใกล้ชิด** — **ตรวจ VA, colour vision, pupil (RAPD), กลอกตา, proptosis ทุก 4–6 ชม.** และอาการทางระบบประสาท\n\n**เหตุผลที่ยังไม่ผ่าตัด**: **small (< 10 mm), medial SPA, อายุ < 9 ปี, สายตาปกติ ไม่มี RAPD** → มักหายได้ด้วย IV antibiotics อย่างเดียว (ส่วนใหญ่เชื้อเป็น aerobe เชื้อเดียว)"
+    },
+    {
+     "q": "4. จงบอกข้อบ่งชี้ที่ต้องผ่าตัดในผู้ป่วยรายนี้ และชนิดของการผ่าตัด",
+     "a": "**ข้อบ่งชี้ในการผ่าตัดระบายหนอง (urgent)**\n- **การมองเห็นลดลง, colour vision ผิดปกติ หรือมี RAPD** (optic nerve compromise — ต้องผ่าตัด **ภายในไม่กี่ชั่วโมง**)\n- **ไม่ดีขึ้น หรือแย่ลงหลังได้ IV antibiotics 24–48 ชม.** (ไข้ไม่ลง ตาโปน/ กลอกตาแย่ลง)\n- **Abscess ขนาดใหญ่** (มักใช้ > 10 mm หรือ volume มาก), **อยู่ตำแหน่งที่ไม่ใช่ medial** (superior/lateral), **orbital abscess (Chandler IV)**\n- **อายุ ≥ 9 ปี** (มักเป็น polymicrobial + anaerobes ตอบสนองต่อยาน้อยกว่า), frontal sinusitis ร่วม\n- **Intracranial complication** หรือ recurrent\n- ผู้ป่วยภูมิคุ้มกันบกพร่อง\n\n**ชนิดการผ่าตัด**\n- **Endoscopic sinus surgery (ethmoidectomy ± maxillary antrostomy) + endoscopic drainage ของ subperiosteal abscess ผ่าน lamina papyracea** — มาตรฐานปัจจุบัน\n- **External approach (Lynch incision/ transcaruncular)** ถ้า abscess อยู่ superior/lateral หรือ endoscopic เข้าถึงไม่ได้\n- **ส่งหนองเพาะเชื้อ (aerobic + anaerobic) และ Gram stain** เพื่อปรับยา"
+    },
+    {
+     "q": "5. จงบอกภาวะแทรกซ้อนอื่น ๆ ของ acute rhinosinusitis ที่ต้องระวัง และอาการที่ช่วยแยก cavernous sinus thrombosis ออกจาก orbital cellulitis",
+     "a": "**ภาวะแทรกซ้อนของ rhinosinusitis**\n\n| กลุ่ม | ภาวะ |\n|---|---|\n| **Orbital** (พบบ่อยที่สุด) | preseptal/ orbital cellulitis, subperiosteal/ orbital abscess, cavernous sinus thrombosis |\n| **Intracranial** (มักจาก **frontal/ sphenoid** sinusitis ในวัยรุ่นชาย) | **meningitis, epidural abscess, subdural empyema, brain abscess (frontal lobe)**, cavernous/ superior sagittal sinus thrombosis |\n| **Bony** | **Pott's puffy tumour** = **frontal bone osteomyelitis + subperiosteal abscess** → หน้าผากบวมนุ่ม (มักร่วมกับ intracranial abscess) |\n| **Mucocele/ mucopyocele** | ระยะยาว |\n\n**Cavernous sinus thrombosis vs orbital cellulitis**\n\n| | Orbital cellulitis/ abscess | **Cavernous sinus thrombosis** |\n|---|---|---|\n| ข้าง | **ข้างเดียว** | **ลามไปตาอีกข้าง (bilateral)** ภายใน 24–48 ชม. |\n| Cranial nerves | กลอกตาจำกัดจากกล้ามเนื้อบวม | **CN III, IV, VI palsy + ชา V1/V2**, **pupil dilated/ fixed** |\n| ระบบทั่วไป | ไข้ | **ไข้สูงแบบ spiking, sepsis, ซึม, ปวดศีรษะรุนแรง, meningism** |\n| Fundus | อาจปกติ | **papilloedema, retinal vein engorgement** |\n\n**การรักษา CST**: IV antibiotics ขนาดสูง (meningeal dose), ระบายไซนัสต้นเหตุ, ± anticoagulation (ตามความเห็นผู้เชี่ยวชาญ), ICU"
+    },
+    {
+     "q": "6. ถ้าผู้ป่วยรายนี้เป็นเพียง preseptal cellulitis (Chandler I) โดยไม่มีอาการรุนแรงทั่วร่างกาย การรักษาจะแตกต่างอย่างไร และต้องให้คำแนะนำผู้ปกครองอย่างไร",
+     "a": "**Preseptal cellulitis ไม่รุนแรงในเด็กที่ดูไม่ toxic และติดตามได้**\n- รักษาแบบ **ผู้ป่วยนอก** ด้วย **oral amoxicillin–clavulanate (high-dose amoxicillin component 80–90 mg/kg/day แบ่ง 2 ครั้ง)** นาน ~ 7–10 วัน (หรือ clindamycin ถ้าสงสัย MRSA/ แพ้ penicillin รุนแรง)\n- Saline irrigation, analgesic\n- **นัดตรวจซ้ำภายใน 24–48 ชม.**\n- **Admit + IV antibiotics** ถ้า: อายุ < 1 ปี, ดู toxic, ไม่สามารถตรวจตาได้, ไม่ตอบสนองยากิน 24–48 ชม., ผู้ปกครองพามาติดตามไม่ได้\n\n**คำแนะนำผู้ปกครอง (warning signs ต้องกลับมาทันที)**\n- **ตาโปน, กลอกตาแล้วเจ็บ/ กลอกไม่ได้, เห็นภาพซ้อน**\n- **ตามัวลง/ เห็นสีผิดไป**\n- **บวมลามไปตาอีกข้าง**\n- **ซึม ปวดศีรษะมาก อาเจียน ชัก คอแข็ง**\n- ไข้สูงไม่ลงหลังกินยา 48 ชม.\n- กินยาให้ครบตามสั่ง แม้อาการดีขึ้น"
+    }
+   ],
+   "ref": [
+    "EPOS 2020",
+    "AAP Clinical Practice Guideline: Acute Bacterial Sinusitis in Children aged 1 to 18 years (2013)",
+    "IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults (2012)",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "B6.2.2(3)",
+    "2.3.10(9)",
+    "3.2.4"
+   ]
+  },
+  {
+   "id": "NOSE-OSCE-01",
+   "part": "OSCE/SAQ",
+   "lec": "E07",
+   "lecture": "เลือดกำเดาไหลและการบาดเจ็บของจมูก (Epistaxis, nasal trauma, nasal FB)",
+   "topic": "OSCE – Step-by-step management of adult anterior epistaxis in the ER",
+   "station": "SAQ 5 นาที (เขียนตอบ) — สถานีห้องฉุกเฉิน",
+   "instruction": "ผู้ป่วยชายไทยอายุ 62 ปี มีโรคความดันโลหิตสูงและ atrial fibrillation รับประทาน warfarin มาที่ห้องฉุกเฉินด้วยเลือดกำเดาไหลจากจมูกขวา 40 นาที V/S: BP 172/98 mmHg, PR 108/min irregular, RR 20/min, SpO2 98% room air ผู้ป่วยรู้สึกตัวดี จงเขียนลำดับขั้นตอนการดูแลผู้ป่วยรายนี้ตั้งแต่แรกรับจนถึงการจำหน่าย (รวมการตรวจทางห้องปฏิบัติการ การหยุดเลือด และคำแนะนำ)",
+   "answer": "**1. ประเมินและแก้ไขภาวะเร่งด่วน (Primary survey) — 2 คะแนน**\n- **Airway/ Breathing**: ผู้ป่วยรู้สึกตัว พูดได้ ไม่สำลักเลือด; ให้ **นั่งตัวตรง ก้มหน้าไปข้างหน้า** บ้วนเลือดลงภาชนะ (ไม่กลืน)\n- **Circulation**: ประเมิน **hemodynamic status** (ชีพจร ความดัน capillary refill, orthostatic), เปิด **IV line large bore** ถ้าเลือดออกมาก/ สัญญาณชีพไม่คงที่\n- **ใส่อุปกรณ์ป้องกัน (PPE)**: หน้ากาก แว่นตา/face shield ถุงมือ เสื้อกาวน์\n\n**2. First aid ทันที — 1 คะแนน**\n- **บีบส่วนนิ่มของจมูกต่อเนื่อง 10–15 นาที** (หรือใช้ nasal clip) ขณะซักประวัติ\n\n**3. ซักประวัติสำคัญ — 2 คะแนน**\n- ข้างที่ออก (ข้างเดียว/สองข้าง), ระยะเวลา, ปริมาณ, **เลือดไหลลงคอหรือไม่** (สงสัย posterior), เคยเป็นมาก่อน\n- **ยา: warfarin (ข้อบ่งชี้ AF), antiplatelet, NOAC**, สมุนไพร\n- โรคร่วม: ความดันสูง, โรคตับ, ไต, โรคเลือด, ประวัติครอบครัวเลือดออกง่าย/ telangiectasia (**HHT**)\n- อุบัติเหตุ แคะจมูก, ใช้ยาพ่นจมูก (INCS), อาการ red flag ของเนื้องอก (คัดจมูกข้างเดียว น้ำมูกปนเลือดเรื้อรัง)\n- อาการเสียเลือด: หน้ามืด ใจสั่น\n\n**4. ส่งตรวจทางห้องปฏิบัติการ — 1 คะแนน**\n- **CBC (Hb/Hct, platelet)**, **PT/INR** (เพราะได้ warfarin), aPTT\n- **Group & match** ถ้าเลือดออกมาก/ Hb ต่ำ\n- BUN/Cr, LFT ตามความเหมาะสม\n\n**5. การตรวจหาจุดเลือดออก — 2 คะแนน**\n- **ให้ผู้ป่วยสั่งเอาลิ่มเลือดออก** แล้ว **ใส่สำลีชุบ topical vasoconstrictor (oxymetazoline 0.05% หรือ adrenaline 1:10,000) + topical anaesthetic (lidocaine 4%/10% spray)** ทิ้งไว้ 10 นาที\n- **Anterior rhinoscopy ด้วย headlight + nasal speculum + suction** — ดู **Little's area (anteroinferior septum)** ก่อน\n- ตรวจ **oropharynx** ว่ามีเลือดไหลลงคอหรือไม่ (posterior bleeding)\n- (ถ้ามี) **nasal endoscopy** หาจุดเลือดออกที่ไม่เห็นด้วย anterior rhinoscopy\n\n**6. การหยุดเลือดตามลำดับ (stepwise) — 3 คะแนน**\n- **เห็นจุดเลือดออก → chemical cautery ด้วย silver nitrate** เฉพาะจุด (**ห้าม cautery septum สองข้างพร้อมกัน** → septal perforation; ใน anticoagulant การ cautery อาจได้ผลน้อยลง)\n- **ไม่เห็นจุด/ cautery ไม่สำเร็จ → anterior nasal packing**: ในผู้ป่วยใช้ **warfarin ควรเลือก resorbable packing** (เช่น Surgicel, Nasopore, gelatin foam) หรือ nasal tampon (Merocel)/ inflatable balloon pack (Rapid Rhino); ทางเลือก: ribbon gauze ชุบ Vaseline/ BIPP\n- **Topical tranexamic acid** (ชุบสำลี/ pack) เป็นตัวเสริมได้\n- ถ้าเลือดยังไหลลงคอแม้ anterior pack ดีแล้ว → **posterior epistaxis** → **posterior pack (Foley catheter 12–14 Fr หรือ double balloon)** + **admit** ± ปรึกษา ENT เพื่อ **endoscopic cautery/ sphenopalatine artery ligation** หรือ embolization\n\n**7. จัดการปัจจัยร่วม — 2 คะแนน**\n- **Warfarin**: ถ้าหยุดเลือดได้ด้วยวิธีเฉพาะที่และ INR อยู่ในช่วงรักษา → **ไม่จำเป็นต้องหยุดยา/ reverse** (ลดเสี่ยง stroke จาก AF); ถ้า **INR สูงเกินช่วง** ปรับ/ งดยาชั่วคราว ± vitamin K; ถ้า **เลือดออกรุนแรงคุกคามชีวิต** → **vitamin K IV + PCC (หรือ FFP)** — ตัดสินใจร่วมกับแพทย์ผู้สั่งยา (AAO-HNS 2020: ไม่ควรหยุด anticoagulant/ antiplatelet ในเลือดกำเดาที่ไม่คุกคามชีวิต เว้นมีข้อบ่งชี้)\n- **ความดันโลหิตสูง**: ลดความเจ็บปวด/ ความกังวล, ติดตามซ้ำ; รักษาเมื่อสูงต่อเนื่อง **หลีกเลี่ยงการลดความดันลงอย่างรวดเร็ว**\n- ให้เลือดถ้า Hb ต่ำ/ hemodynamic ไม่คงที่\n\n**8. Disposition และการจำหน่าย — 2 คะแนน**\n- **Admit** ถ้า: posterior pack, เสียเลือดมาก/ ต้องให้เลือด, hemodynamic ไม่คงที่, โรคร่วมรุนแรง, เลือดออกซ้ำ\n- จำหน่ายได้เมื่อเลือดหยุดและสังเกตอาการ ≥ 30–60 นาที\n- **นัดเอา pack ออกใน 24–72 ชม.** (non-resorbable) — antibiotic prophylaxis ไม่จำเป็นในทุกราย (พิจารณาถ้า pack นาน/ ภูมิคุ้มกันต่ำ)\n- **คำแนะนำผู้ป่วย**: หลีกเลี่ยงการแคะ/ สั่งน้ำมูกแรง ๆ, ยกของหนัก, เบ่ง, อาหาร/เครื่องดื่มร้อนจัดใน 1 สัปดาห์; **จามให้อ้าปาก**; ทา **Vaseline/ saline gel** ให้เยื่อบุชุ่มชื้น; **วิธีบีบจมูกที่ถูกต้องถ้าเลือดออกซ้ำ**; กลับมาทันทีถ้าเลือดไม่หยุดใน 15–20 นาที, เลือดไหลลงคอ, หน้ามืด, มีไข้/ปวดจมูกมาก (toxic shock syndrome จาก pack)\n- นัด ENT ติดตาม/ ส่องกล้องจมูก ถ้าเลือดออกซ้ำ ข้างเดียว หรือมี red flag ของเนื้องอก\n\n**คะแนนรวม 15 คะแนน** — จุดที่มักตก: ลืม PPE, ลืมตรวจ PT/INR ในผู้ใช้ warfarin, ไม่ใช้ topical vasoconstrictor/ anaesthetic ก่อนตรวจ, cautery สองข้าง, หยุด warfarin โดยไม่ประเมินความจำเป็น, ไม่ให้คำแนะนำการบีบจมูก",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Nosebleed (Epistaxis) (2020)",
+    "Cummings Otolaryngology 7th ed."
+   ],
+   "nl": [
+    "2.1.30"
+   ]
+  }
+ ]
+}
