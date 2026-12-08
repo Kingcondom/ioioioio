@@ -31,7 +31,7 @@ for k, label, name in SETS:
         ch = it['choices']
         if it.get('answer', 0) != 0: err.append('%s answer ต้องเป็น 0 ในไฟล์ต้นฉบับ' % it['id'])
         if len(ch) != 5 or len(set(c.strip().lower() for c in ch)) != 5: err.append('%s ตัวเลือกต้อง 5 ข้อไม่ซ้ำ' % it['id'])
-        if re.search(r'ข้อ\s*[ก-จA-E]\b|option [A-E]\b|ข้อแรก|ข้อสุดท้าย', it.get('explain', '')): err.append('%s อ้างตัวเลือกด้วยตำแหน่ง' % it['id'])
+        if re.search(r'ข้อ\s*[ก-จA-E](?![\u0E00-\u0E7F\w])|option [A-E]\b|ข้อแรก|ข้อสุดท้าย', it.get('explain', '')): err.append('%s อ้างตัวเลือกด้วยตำแหน่ง' % it['id'])
         order = list(range(len(ch))); rnd.shuffle(order)
         it['choices'] = [ch[i] for i in order]; it['answer'] = order.index(0)
         mcq.append(it)
