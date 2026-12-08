@@ -1,0 +1,600 @@
+{
+ "set": "throat",
+ "mcq": [
+  {
+   "id": "THR-MCQ-01",
+   "lec": "E08",
+   "lecture": "เจ็บคอ ทอนซิลอักเสบ และฝีรอบทอนซิล (Pharyngotonsillitis, PTA)",
+   "topic": "Centor/McIsaac score and rapid antigen detection test",
+   "stem": "A 28-year-old woman presents to a community hospital OPD with sore throat for 2 days. Temperature 38.4 °C, PR 92/min. She has no cough or rhinorrhoea. Examination shows swollen tonsils with patchy white exudate; there is no tender anterior cervical lymphadenopathy. She has no drug allergy and asks for 'an antibiotic like last time'. Which is the most appropriate next step?",
+   "choices": [
+    "Perform a rapid antigen test for group A streptococcus; treat only if positive",
+    "Prescribe empirical oral amoxicillin for 10 days without any testing",
+    "Give symptomatic treatment only, as no testing or antibiotic is needed",
+    "Send an anti-streptolysin O titre to confirm streptococcal infection",
+    "Send CBC and CRP; give antibiotics if the white cell count is raised"
+   ],
+   "answer": 0,
+   "explain": "กลไก/เหตุผล: เจ็บคอเฉียบพลันส่วนใหญ่เกิดจาก **ไวรัส** (ผู้ใหญ่ ~85–90%, เด็ก ~70%) มีเพียงส่วนน้อยเกิดจาก **Group A β-haemolytic Streptococcus (GAS, *S. pyogenes*)** ซึ่งเป็นเชื้อเดียวที่ **ต้องให้ยาปฏิชีวนะ** เพื่อป้องกัน **acute rheumatic fever** และภาวะแทรกซ้อนแบบหนอง ปัญหาคืออาการและอาการแสดงแยกไวรัสกับ GAS ได้ไม่ดี จึงใช้ **Centor/McIsaac score เพื่อคัดว่า \"ใครควรตรวจ\" ไม่ใช่ \"ใครควรได้ยา\"**\n\n**Centor (ข้อละ 1 คะแนน)**: ไข้ > 38 °C, tonsillar exudate/swelling, tender anterior cervical lymphadenopathy, **ไม่มีไอ** — **McIsaac** ปรับตามอายุ: 3–14 ปี +1, 15–44 ปี 0, ≥ 45 ปี −1\n\nผู้ป่วยรายนี้: ไข้ (+1), exudate (+1), ไม่ไอ (+1), ต่อมน้ำเหลืองไม่กดเจ็บ (0), อายุ 28 ปี (0) → **3 คะแนน** (โอกาสเป็น GAS ประมาณ 30%)\n\n**แนวทาง (IDSA 2012)**\n- **0–1 คะแนน** → ไม่ต้องตรวจ ไม่ต้องให้ยาปฏิชีวนะ\n- **≥ 2 คะแนน** → **ตรวจ rapid antigen detection test (RADT) หรือ throat culture** แล้ว **ให้ยาเฉพาะเมื่อผลบวก**\n- ผู้ใหญ่ที่ RADT ลบ **ไม่จำเป็นต้องเพาะเชื้อยืนยัน** (ความชุก GAS และความเสี่ยง rheumatic fever ต่ำ) แต่ **เด็กควร back-up ด้วย throat culture** เพราะ RADT sensitivity ~85–90%\n\nสอดคล้องกับนโยบาย **การใช้ยาอย่างสมเหตุผล (RDU) / Antibiotic Smart Use ของประเทศไทย** ที่มุ่งลดการจ่ายยาปฏิชีวนะใน URI\n\nทำไมข้ออื่นผิด\n- **Empirical amoxicillin โดยไม่ตรวจ**: ราว 2 ใน 3 ของผู้ป่วยกลุ่มนี้ไม่ใช่ GAS → ได้ยาเกินจำเป็น เพิ่มเชื้อดื้อยา ผลข้างเคียง และผื่นถ้าเป็น EBV\n- **Symptomatic treatment only**: เหมาะกับคะแนน 0–1 เท่านั้น รายนี้ 3 คะแนน โอกาส GAS สูงพอที่ต้องตรวจ\n- **ASO titre**: สะท้อน **การติดเชื้อในอดีต** (ขึ้นสูงสุด 3–6 สัปดาห์) ใช้สนับสนุนการวินิจฉัย rheumatic fever หรือ post-streptococcal GN ไม่ใช่ใช้วินิจฉัย acute pharyngitis\n- **CBC และ CRP**: ไม่จำเพาะ แยกไวรัสกับ GAS ไม่ได้ จึงไม่ใช่เกณฑ์ตัดสินให้ยา",
+   "pearl": "Centor/McIsaac บอกว่า **ใครควรตรวจ**: 0–1 คะแนนไม่ตรวจไม่ให้ยา, ≥ 2 คะแนนตรวจ **RADT/throat culture แล้วให้ยาเมื่อผลบวก**; เด็กที่ RADT ลบต้อง back-up culture ส่วนผู้ใหญ่ไม่ต้อง",
+   "ref": [
+    "IDSA Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis (2012 Update)",
+    "ACP/CDC High-Value Care: Appropriate Antibiotic Use for Acute Respiratory Tract Infection in Adults (2016)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)"
+   ],
+   "nl": [
+    "2.1.28",
+    "2.3.10(9)",
+    "B6.2.2(3)"
+   ]
+  },
+  {
+   "id": "THR-MCQ-02",
+   "lec": "E08",
+   "lecture": "เจ็บคอ ทอนซิลอักเสบ และฝีรอบทอนซิล (Pharyngotonsillitis, PTA)",
+   "topic": "Antibiotic regimen and duration for GAS pharyngitis",
+   "stem": "A 9-year-old boy weighing 30 kg presents with fever 38.9 °C, sore throat and painful swallowing for 2 days. He has no cough or rhinorrhoea. Examination shows enlarged erythematous tonsils with exudate, palatal petechiae and tender anterior cervical lymph nodes. A rapid antigen detection test for group A streptococcus is positive. He has no known drug allergy. Which antibiotic regimen is most appropriate?",
+   "choices": [
+    "Oral amoxicillin 50 mg/kg once daily (max 1 g/day) for 10 days",
+    "Oral amoxicillin 50 mg/kg/day in two divided doses for 5 days",
+    "Oral azithromycin 12 mg/kg once daily (max 500 mg) for 5 days",
+    "Oral co-trimoxazole (trimethoprim 4 mg/kg twice daily) for 10 days",
+    "Oral ciprofloxacin 15 mg/kg twice daily (max 500 mg/dose) for 7 days"
+   ],
+   "answer": 0,
+   "explain": "กลไก/เหตุผล: **GAS ยังไวต่อ penicillin 100% — ไม่เคยมีรายงานเชื้อดื้อ penicillin** ยากลุ่มนี้จึงเป็นยาแรก (spectrum แคบ ราคาถูก ปลอดภัย) เป้าหมายสำคัญที่สุดของการรักษาคือ **ป้องกัน acute rheumatic fever** ซึ่งเกิดจาก **molecular mimicry** ระหว่าง M protein ของเชื้อกับ cardiac myosin/ เนื้อเยื่อข้อ — การจะป้องกันได้ต้อง **กำจัดเชื้อออกจาก pharynx ให้หมด (eradication)** ซึ่งต้องให้ยา **ครบ 10 วัน** (เริ่มยาได้ภายใน 9 วันหลังเริ่มอาการก็ยังป้องกัน rheumatic fever ได้) ส่วนการรักษา **ไม่ลดความเสี่ยง post-streptococcal glomerulonephritis**\n\n**ขนาดยาที่แนะนำ (IDSA 2012 / AHA)**\n- **Amoxicillin 50 mg/kg วันละครั้ง (สูงสุด 1,000 mg) หรือ 25 mg/kg วันละ 2 ครั้ง (สูงสุด 500 mg/ครั้ง) × 10 วัน** — รสชาติดี เด็กกินง่าย\n- **Penicillin V**: ≤ 27 กก. 250 mg วันละ 2–3 ครั้ง, > 27 กก. หรือผู้ใหญ่ 500 mg วันละ 2–3 ครั้ง × 10 วัน\n- **Benzathine penicillin G IM ครั้งเดียว**: 600,000 U (< 27 กก.) หรือ 1.2 ล้าน U (≥ 27 กก.) — เมื่อกังวลเรื่องการกินยาไม่ครบ\n- **แพ้ penicillin**: ไม่ใช่ anaphylaxis → cephalexin 10 วัน; แพ้รุนแรง → clindamycin 10 วัน หรือ azithromycin 12 mg/kg (สูงสุด 500 mg) × 5 วัน\n\nทำไมข้ออื่นผิด\n- **Amoxicillin 5 วัน**: อัตรากำจัดเชื้อต่ำกว่า เชื้อกลับเป็นซ้ำได้ และไม่มีหลักฐานว่าป้องกัน rheumatic fever ได้เท่ากัน\n- **Azithromycin 5 วัน**: เป็นทางเลือกเฉพาะ **ผู้ที่แพ้ penicillin** — GAS ดื้อ macrolide ได้สูงในหลายประเทศในเอเชีย จึงไม่ใช้เป็นยาแรก\n- **Co-trimoxazole**: **ไม่สามารถกำจัด GAS ออกจาก pharynx ได้** ไม่ควรใช้รักษา strep throat (เช่นเดียวกับ tetracycline)\n- **Ciprofloxacin**: ฤทธิ์ต่อ streptococci ไม่ดี spectrum กว้างเกินจำเป็น และไม่ใช่ยาเลือกในเด็ก",
+   "pearl": "GAS pharyngitis: **penicillin V หรือ amoxicillin ครบ 10 วัน** (หรือ benzathine penicillin G IM ครั้งเดียว) เพื่อ **eradicate เชื้อและป้องกัน rheumatic fever**; **co-trimoxazole และ tetracycline ใช้ไม่ได้**, macrolide สำรองไว้สำหรับผู้แพ้ penicillin",
+   "ref": [
+    "IDSA Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis (2012 Update)",
+    "AHA Scientific Statement: Prevention of Rheumatic Fever and Diagnosis and Treatment of Acute Streptococcal Pharyngitis (2009)",
+    "AAP Red Book: Report of the Committee on Infectious Diseases (2024–2027)"
+   ],
+   "nl": [
+    "2.3.10(9)",
+    "B6.2.2(3)",
+    "2.1.28"
+   ]
+  },
+  {
+   "id": "THR-MCQ-03",
+   "lec": "E08",
+   "lecture": "เจ็บคอ ทอนซิลอักเสบ และฝีรอบทอนซิล (Pharyngotonsillitis, PTA)",
+   "topic": "Infectious mononucleosis with amoxicillin rash",
+   "stem": "A 19-year-old university student in Bangkok has had fever, marked fatigue and sore throat for 7 days. A private clinic prescribed amoxicillin 3 days ago; since yesterday he has developed a widespread, itchy, maculopapular rash on the trunk and limbs. Temperature 38.5 °C, PR 96/min. There is bilateral tonsillar enlargement with grey-white exudate, palatal petechiae, prominent bilateral posterior cervical lymphadenopathy and a spleen tip palpable 2 cm below the left costal margin. There is no mucosal ulceration or target lesion. CBC: WBC 13,800/µL, lymphocytes 62% with 18% atypical lymphocytes; ALT 112 U/L. Which is the most likely diagnosis?",
+   "choices": [
+    "Infectious mononucleosis (EBV) with aminopenicillin-associated rash",
+    "IgE-mediated penicillin allergy complicating streptococcal tonsillitis",
+    "Scarlet fever from toxin-producing group A streptococcus",
+    "Acute HIV seroconversion illness (acute retroviral syndrome)",
+    "Amoxicillin-induced Stevens–Johnson syndrome with early skin lesions"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Epstein–Barr virus (EBV)** ติดต่อทางน้ำลาย (\"kissing disease\") ติดเชื้อ epithelium ของคอหอยแล้วเข้าสู่ **B lymphocyte ผ่าน CD21 (CR2)** → B cell แบ่งตัว กระจายทั่วระบบ lymphoreticular → ร่างกายตอบสนองด้วย **CD8+ cytotoxic T cell จำนวนมาก = atypical lymphocytes (Downey cells)** ซึ่งทำให้เกิดภาพทางคลินิก\n\n**ลักษณะเด่นของ infectious mononucleosis (วัยรุ่น–ผู้ใหญ่ตอนต้น)**\n- **ไข้ + pharyngitis/exudative tonsillitis + lymphadenopathy** โดยเฉพาะ **posterior cervical** (GAS มักเป็น anterior)\n- **อ่อนเพลียมาก**, palatal petechiae, **splenomegaly (~50%)**, hepatomegaly, **transaminase สูง (~80%)**\n- CBC: **lymphocytosis > 50% และ atypical lymphocytes > 10%**\n\n**Aminopenicillin rash**: ผู้ป่วย IM ที่ได้ ampicillin/amoxicillin เกิด **ผื่น maculopapular คันทั่วตัว** ได้บ่อย (รายงานเดิม 70–100%, การศึกษาใหม่ ~30%) กลไกเชื่อว่าเป็น **immune dysregulation ชั่วคราวระหว่างติดเชื้อไวรัส ไม่ใช่ IgE-mediated allergy** → ส่วนใหญ่ **ใช้ penicillin ได้ในอนาคต ไม่ควรติดป้ายแพ้ยาถาวร**\n\n**การยืนยันและดูแล**: heterophile antibody (Monospot) — อาจลบปลอมในสัปดาห์แรกและเด็ก < 4 ปี, ถ้าสงสัยตรวจ **EBV VCA-IgM**; รักษาแบบประคับประคอง, **หยุด amoxicillin**, **งดกีฬาปะทะ/ยกของหนักอย่างน้อย 3–4 สัปดาห์** เพราะเสี่ยง **splenic rupture** (สูงสุดสัปดาห์ที่ 2–3), steroid เฉพาะทางเดินหายใจอุดกั้นจากต่อมทอนซิลโตมาก, haemolytic anaemia หรือ thrombocytopenia รุนแรง\n\nทำไมข้ออื่นผิด\n- **IgE-mediated penicillin allergy**: จะเกิด **urticaria/angioedema ภายในนาทีถึงชั่วโมง** และไม่อธิบาย splenomegaly, atypical lymphocytosis, transaminitis\n- **Scarlet fever**: ผื่นแดงเล็กสาก **sandpaper rash**, Pastia lines, strawberry tongue เกิดพร้อมไข้ ไม่ใช่หลังได้ยา และไม่มี atypical lymphocytes/ม้ามโต\n- **Acute HIV seroconversion**: มีไข้ เจ็บคอ ผื่นได้ แต่มักเป็น **non-exudative pharyngitis ร่วมกับแผลในปาก/อวัยวะเพศ** atypical lymphocytes ไม่เด่นเท่า — ควรนึกถึงและซักความเสี่ยงเสมอ แต่ภาพนี้เข้ากับ EBV มากกว่า\n- **Stevens–Johnson syndrome**: มี **mucositis ≥ 2 ตำแหน่ง, target lesion, epidermal detachment** ซึ่งรายนี้ไม่มี",
+   "pearl": "วัยรุ่น เจ็บคอ + **posterior cervical LN + ม้ามโต + atypical lymphocytes** = **EBV**; ได้ amoxicillin แล้วผื่นขึ้น **ไม่ใช่แพ้ยาจริง**; ต้อง **งดกีฬาปะทะ ≥ 3–4 สัปดาห์** เพราะเสี่ยงม้ามแตก",
+   "ref": [
+    "Mandell, Douglas, and Bennett's Principles and Practice of Infectious Diseases 9th ed. (2020)",
+    "AAP Red Book: Report of the Committee on Infectious Diseases (2024–2027)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)"
+   ],
+   "nl": [
+    "2.1.28",
+    "2.3.10(9)",
+    "B6.2.2(3)"
+   ]
+  },
+  {
+   "id": "THR-MCQ-04",
+   "lec": "E08",
+   "lecture": "เจ็บคอ ทอนซิลอักเสบ และฝีรอบทอนซิล (Pharyngotonsillitis, PTA)",
+   "topic": "Faucial diphtheria in an unvaccinated child",
+   "stem": "A 6-year-old girl from a remote village in Pattani province, whose parents declined all childhood vaccinations, presents with 3 days of low-grade fever (38.0 °C), sore throat, hoarse voice and progressive neck swelling. She looks toxic and lethargic; PR 132/min, BP 96/60 mmHg, SpO2 97% on room air. There is an adherent greyish-white membrane covering both tonsils and extending onto the soft palate and uvula; attempts to lift its edge cause bleeding. Marked bilateral submandibular and cervical soft-tissue swelling gives a 'bull neck' appearance. A throat swab has been sent for culture. Which is the most appropriate immediate management?",
+   "choices": [
+    "Give diphtheria antitoxin now without awaiting culture, start penicillin or erythromycin, and isolate her",
+    "Wait for culture on tellurite medium to confirm C. diphtheriae, then give antitoxin and antibiotics",
+    "Remove the membrane with forceps to relieve the airway, send it for culture and start antibiotics",
+    "Give oral amoxicillin for presumed streptococcal tonsillitis and review her airway in 48 hours",
+    "Give a DTaP vaccine dose now as specific treatment and observe on the ward without antitoxin"
+   ],
+   "answer": 0,
+   "explain": "กลไก: *Corynebacterium diphtheriae* สายพันธุ์ที่ติดเชื้อ **β-phage ซึ่งมี tox gene** สร้าง **diphtheria exotoxin (A–B toxin)** — subunit A ทำ **ADP-ribosylation ของ elongation factor-2 (EF-2) → หยุดการสร้างโปรตีน → เซลล์ตาย**\n- **เฉพาะที่**: เยื่อบุตาย + fibrin + เม็ดเลือดขาว + เชื้อ = **pseudomembrane สีเทาติดแน่น ลอกแล้วเลือดออก** ลามจากทอนซิลไปเพดานอ่อน ลิ้นไก่ กล่องเสียง (เสียงแหบ → เสี่ยงทางเดินหายใจอุดกั้น) และ **bull neck** จาก lymphadenitis + soft-tissue oedema\n- **ทั่วร่างกาย**: toxin เข้ากระแสเลือด → **myocarditis (สัปดาห์ที่ 1–2: arrhythmia, heart block, หัวใจล้มเหลว — สาเหตุตายสำคัญ)** และ **polyneuropathy** (palatal palsy เสียงขึ้นจมูก/สำลัก, cranial nerve palsy, ต่อมาแขนขาอ่อนแรง)\n\n**หลักการรักษา**\n- **Diphtheria antitoxin (DAT)** เป็นการรักษาหลัก แต่ **neutralise ได้เฉพาะ toxin อิสระที่ยังไม่จับเซลล์** → ต้อง **ให้เร็วที่สุดตามการวินิจฉัยทางคลินิก ไม่รอผลเพาะเชื้อ** (DAT เป็น equine serum → เตรียมพร้อมรักษา anaphylaxis/serum sickness) ขนาดขึ้นกับความรุนแรงและตำแหน่งของ membrane\n- **ยาปฏิชีวนะ: penicillin หรือ erythromycin 14 วัน** เพื่อหยุดการสร้าง toxin และลดการแพร่เชื้อ (ไม่ใช่ทดแทน DAT)\n- **Droplet isolation** จนเพาะเชื้อลบ 2 ครั้ง, ประเมินทางเดินหายใจ, **ติดตาม ECG/troponin**\n- **ผู้สัมผัส**: เพาะเชื้อ ให้ยาป้องกัน (erythromycin หรือ benzathine penicillin) และฉีดวัคซีน; แจ้งงานระบาดวิทยา (ประเทศไทยยังพบการระบาดในพื้นที่ที่ความครอบคลุมวัคซีนต่ำ เช่น จังหวัดชายแดนใต้)\n\nทำไมข้ออื่นผิด\n- **รอผลเพาะเชื้อ**: ใช้เวลาหลายวัน ระหว่างนั้น toxin จับเนื้อเยื่อหัวใจ/เส้นประสาทไปแล้ว DAT แก้ไม่ได้ → ผลการรักษาแย่ลงตามวันที่ล่าช้า\n- **ลอก membrane ด้วย forceps**: ทำให้ **เลือดออก เพิ่มการดูดซึม toxin** และอาจหลุดอุดทางเดินหายใจ — ถ้าทางเดินหายใจอุดกั้นต้องใส่ท่อ/เจาะคอในห้องผ่าตัด\n- **Amoxicillin แบบ strep throat**: พลาดการวินิจฉัยที่ถึงแก่ชีวิต ไม่มี DAT และไม่แยกผู้ป่วย\n- **ฉีด DTaP เป็นการรักษา**: วัคซีน toxoid ใช้เวลาหลายสัปดาห์กว่าจะสร้างภูมิ **ไม่ใช่การรักษา** — แต่ต้องให้วัคซีนครบชุด **หลังหาย** เพราะการติดเชื้อไม่ทำให้มีภูมิคุ้มกันเพียงพอ",
+   "pearl": "เด็กไม่ได้รับวัคซีน + **pseudomembrane สีเทาติดแน่น ลอกแล้วเลือดออก + bull neck** = diphtheria → **ให้ DAT ทันทีไม่รอผลเพาะเชื้อ** + penicillin/erythromycin + แยกผู้ป่วย + เฝ้าระวัง **myocarditis**",
+   "ref": [
+    "WHO Clinical management of diphtheria: guideline (2024)",
+    "AAP Red Book: Report of the Committee on Infectious Diseases (2024–2027)",
+    "Nelson Textbook of Pediatrics 21st ed. (2020)"
+   ],
+   "nl": [
+    "B6.2.2(6)",
+    "2.1.28",
+    "2.2.10"
+   ]
+  },
+  {
+   "id": "THR-MCQ-05",
+   "lec": "E08",
+   "lecture": "เจ็บคอ ทอนซิลอักเสบ และฝีรอบทอนซิล (Pharyngotonsillitis, PTA)",
+   "topic": "Secondary post-tonsillectomy haemorrhage",
+   "stem": "An 8-year-old girl (25 kg) underwent tonsillectomy for recurrent tonsillitis 7 days ago. Tonight she spat out about 50 mL of bright red blood twice at home, and her mother brought her to the emergency department. She is anxious and pale; PR 124/min, BP 98/60 mmHg, RR 22/min, capillary refill 2 seconds. On examination, a fresh clot sits in the left tonsillar fossa with slow oozing around it; the right fossa is covered with white slough. Which is the most appropriate next step?",
+   "choices": [
+    "Admit, secure IV access, send CBC and crossmatch, keep nil by mouth, prepare for return to theatre",
+    "Reassure that white slough is normal healing and discharge home with oral amoxicillin for 7 days",
+    "Prescribe oral tranexamic acid and analgesia, and arrange outpatient review in one week",
+    "Ask her to gargle with cold saline, observe in the ED and discharge once the oozing stops",
+    "Arrange urgent ligation of the ipsilateral external carotid artery in the operating theatre"
+   ],
+   "answer": 0,
+   "explain": "กลไก: หลัง tonsillectomy แผลที่ tonsillar fossa หายแบบ **secondary intention** โดยมี **fibrin slough สีขาว** ปกคลุม (เป็นภาวะปกติ ไม่ใช่หนอง) ประมาณ **วันที่ 5–10** slough จะหลุดออก — ถ้ามี **การติดเชื้อเฉพาะที่ ดื่มน้ำน้อย/ขาดน้ำ หรือเนื้อเยื่อ granulation เปราะ** หลอดเลือดใต้ slough จะเปิด → **secondary haemorrhage**\n\n**การแบ่งชนิด**\n- **Primary haemorrhage: ภายใน 24 ชม.** — มักเกิดจาก haemostasis ไม่สมบูรณ์ระหว่างผ่าตัด\n- **Secondary haemorrhage: หลัง 24 ชม.** — พบบ่อยที่สุด **วันที่ 5–10** (~2–4%)\n\n**ทำไมต้องจริงจังในเด็ก**\n- เด็ก 25 กก. มี blood volume เพียง **~70–80 mL/kg (≈ 1.8–2 ลิตร)** → เสียเลือด 100 mL ก็มีนัยสำคัญ\n- เด็ก **กลืนเลือดไว้** จึงประเมินปริมาณต่ำกว่าจริง (อาจอาเจียนเป็นก้อนเลือดภายหลัง)\n- เด็ก compensate ด้วย **tachycardia ก่อน**; **ความดันตกเป็นอาการระยะท้าย** — รายนี้ HR 124 และซีดแล้ว\n- เลือดออกเล็กน้อยอาจเป็น **\"herald bleed\"** ที่นำหน้าเลือดออกรุนแรง → **ทุกรายที่มีเลือดออกควรได้รับการประเมินในโรงพยาบาล และมักรับไว้สังเกตอาการ**\n\n**แนวทางจัดการ**: ABC, นั่ง/ตะแคงก้มหน้า, เปิด IV เส้นใหญ่, **CBC, coagulation, G/M**, NPO, IV fluid; ในเด็กโตที่ร่วมมือ ดูดก้อนเลือด กดด้วย gauze ชุบ adrenaline/ จี้ silver nitrate ได้; **ถ้ายังออกต่อ ออกซ้ำ หรือเด็กไม่ร่วมมือ → ห้ามเลือดในห้องผ่าตัดภายใต้ GA** (ระวัง full stomach จากเลือดที่กลืน → RSI); tranexamic acid ทางหลอดเลือดอาจใช้เสริม\n\nทำไมข้ออื่นผิด\n- **Reassure ว่า slough ปกติแล้วกลับบ้าน**: slough ข้างขวาปกติจริง แต่ข้างซ้ายมี **ก้อนเลือดและเลือดซึม** ร่วมกับชีพจรเร็ว — อันตราย\n- **Tranexamic acid กินแล้วนัด 1 สัปดาห์**: ไม่ได้ประเมินและเฝ้าระวัง herald bleed\n- **กลั้วน้ำเกลือเย็นแล้วกลับบ้าน**: ใช้ได้กับเลือดปนน้ำลายเล็กน้อยที่หยุดแล้วและ hemodynamics ปกติเท่านั้น\n- **External carotid artery ligation**: เป็น **ทางเลือกสุดท้าย** เมื่อห้ามเลือดเฉพาะที่และ embolisation ไม่ได้ผล",
+   "pearl": "**Post-tonsillectomy haemorrhage**: primary < 24 ชม., secondary > 24 ชม. (พีค **วันที่ 5–10** เมื่อ slough หลุด); เด็กที่มีเลือดออกทุกรายต้องประเมิน — **tachycardia มาก่อน hypotension** และเลือดเล็กน้อยอาจเป็น **herald bleed**",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Tonsillectomy in Children (Update) (2019)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)",
+    "Scott-Brown's Otorhinolaryngology Head and Neck Surgery 8th ed. (2018)"
+   ],
+   "nl": [
+    "2.3.17-3(1)",
+    "B6.2.1-3(1)"
+   ]
+  },
+  {
+   "id": "THR-MCQ-06",
+   "lec": "E09",
+   "lecture": "การติดเชื้อช่องคอส่วนลึกและทางเดินหายใจส่วนบนอุดกั้นจากการอักเสบ (Deep neck infection, epiglottitis, croup)",
+   "topic": "Ludwig angina: airway first",
+   "stem": "A 42-year-old man with a carious lower left second molar presents with 3 days of fever and painful swelling under the jaw. Temperature 39.2 °C, PR 118/min, RR 26/min, BP 132/84 mmHg, SpO2 93% on room air. He is sitting upright, leaning forward and drooling, with a muffled voice and soft inspiratory stridor. There is board-like, tender induration of both submandibular regions and the submental area; the floor of the mouth is raised and the tongue is pushed upward and backward. Mouth opening is 1.5 cm. Which is the most appropriate next step?",
+   "choices": [
+    "Secure the airway in theatre by awake fibreoptic intubation, with a surgeon ready for awake tracheostomy",
+    "Perform rapid-sequence induction and direct laryngoscopic intubation in the emergency department",
+    "Send for contrast-enhanced CT of the neck first, then decide on the need for airway intervention",
+    "Admit to the ward on IV ampicillin–sulbactam and dexamethasone, and reassess the airway in 24 hours",
+    "Perform bedside incision and drainage of the floor of mouth under local anaesthesia in the ED"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Ludwig angina** คือ **cellulitis ที่ลุกลามเร็วของ submandibular space ทั้งสองข้าง** (ทั้ง sublingual และ submylohyoid compartment) — ส่วนใหญ่ (~70–90%) มาจาก **ฟันกรามล่างซี่ที่ 2–3** เพราะ **ปลายรากฟันอยู่ต่ำกว่า mylohyoid line** หนองจึงทะลุเข้า submandibular space โดยตรง เชื้อเป็นแบบ **polymicrobial**: viridans streptococci, *S. anginosus* group, anaerobes (*Prevotella, Fusobacterium, Peptostreptococcus*), และในผู้ป่วยเบาหวานพบ *Klebsiella* ได้\n\n**ทำไมทางเดินหายใจคือปัญหาที่ฆ่าผู้ป่วย**: พื้นปากบวมแข็งดัน **ลิ้นขึ้นบนและไปด้านหลัง** อุดคอหอย + supraglottic oedema → อาการเตือน **drooling, muffled voice, stridor, นั่งก้มตัว นอนราบไม่ได้, SpO2 ลด** = **impending airway obstruction**\n\n**หลักการจัดการทางเดินหายใจ**\n- ทำใน **ห้องผ่าตัด** โดยทีมดมยาที่มีประสบการณ์ **คงการหายใจเองของผู้ป่วยไว้ (spontaneous ventilation)**\n- **Awake fibreoptic (nasal) intubation** เป็นวิธีที่นิยม และ **ศัลยแพทย์ scrub พร้อม awake tracheostomy/ cricothyroidotomy ภายใต้ยาชาเฉพาะที่** ถ้าส่องกล้องไม่สำเร็จหรือกายวิภาคบิดเบี้ยวมาก\n- หลัง airway ปลอดภัยแล้ว: **IV antibiotics** (ampicillin–sulbactam หรือ amoxicillin–clavulanate, clindamycin ถ้าแพ้ penicillin; เพิ่ม gram-negative coverage ในเบาหวาน), **CT neck with contrast** เพื่อหา abscess, **ถอนฟันต้นเหตุ** และผ่าระบายถ้ามี abscess หรือไม่ดีขึ้น\n\nทำไมข้ออื่นผิด\n- **RSI ในห้องฉุกเฉิน**: ยาหย่อนกล้ามเนื้อทำให้ **สูญเสีย muscle tone ที่ค้ำทางเดินหายใจไว้ → อุดกั้นสมบูรณ์** ร่วมกับ trismus และกายวิภาคบิดเบี้ยว → เสี่ยง **can't intubate, can't oxygenate**\n- **ส่ง CT ก่อน**: ต้องนอนราบในเครื่องที่ห่างจากอุปกรณ์ทางเดินหายใจ — ผู้ป่วย stridor อาจหยุดหายใจในห้อง CT\n- **Admit ward ให้ยาแล้วรอดู 24 ชม.**: ยาปฏิชีวนะจำเป็น แต่ผู้ป่วยมี stridor แล้ว รอไม่ได้\n- **Bedside I&D**: ระยะนี้มักเป็น cellulitis ยังไม่มีหนองชัด และการทำในผู้ป่วยที่ทางเดินหายใจยังไม่ปลอดภัยอาจกระตุ้นให้อุดกั้นหรือสำลัก",
+   "pearl": "Deep neck infection ทุกราย: **Airway → Antibiotics → Imaging → Drainage/ Source control**; Ludwig angina ที่มี stridor/ drooling ต้อง **secure airway แบบ awake (fibreoptic หรือ tracheostomy ใต้ยาชา) ในห้องผ่าตัด — หลีกเลี่ยง RSI**",
+   "ref": [
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)",
+    "Difficult Airway Society Guidelines for Management of Unanticipated Difficult Intubation in Adults (2015)",
+    "Scott-Brown's Otorhinolaryngology Head and Neck Surgery 8th ed. (2018)"
+   ],
+   "nl": [
+    "2.3.10-3(6)",
+    "2.2.10",
+    "B6.2.3(2)"
+   ]
+  },
+  {
+   "id": "THR-MCQ-07",
+   "lec": "E09",
+   "lecture": "การติดเชื้อช่องคอส่วนลึกและทางเดินหายใจส่วนบนอุดกั้นจากการอักเสบ (Deep neck infection, epiglottitis, croup)",
+   "topic": "Parapharyngeal space infection and Lemierre syndrome",
+   "stem": "An 18-year-old previously healthy man had a sore throat 10 days ago that improved without treatment. For the past 4 days he has had high fever with rigors, painful swelling of the left side of the neck and pleuritic chest pain with cough. Temperature 39.6 °C, PR 120/min, BP 104/66 mmHg, RR 28/min, SpO2 93% on room air. There is tender, cord-like induration along the anterior border of the left sternocleidomastoid muscle and mild trismus. Chest radiograph shows multiple bilateral peripheral nodules, several of them cavitating. Contrast-enhanced CT of the neck shows left parapharyngeal space inflammation with a filling defect in the left internal jugular vein. Which organism is most likely responsible?",
+   "choices": [
+    "Fusobacterium necrophorum",
+    "Staphylococcus aureus",
+    "Streptococcus pyogenes",
+    "Mycobacterium tuberculosis",
+    "Burkholderia pseudomallei"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Lemierre syndrome** = การติดเชื้อที่คอหอย/ทอนซิล → ลามเข้าสู่ **parapharyngeal space** → เกิด **septic thrombophlebitis ของ internal jugular vein (IJV)** → **septic emboli** ไปปอด (**ก้อนหลายก้อนที่ขอบปอด มี cavity, empyema**), ข้อ, ตับ\n\n**กายวิภาค parapharyngeal space**: ช่องรูป **พีระมิดคว่ำ** จาก skull base ถึง hyoid แบ่งเป็น\n- **Prestyloid**: ไขมัน deep lobe ของ parotid — ติดเชื้อ → **trismus** (medial pterygoid) และดัน tonsil/ผนังคอหอยไปทาง medial\n- **Poststyloid**: **carotid sheath (ICA, IJV), CN IX–XII, sympathetic chain** → ภาวะแทรกซ้อนสำคัญคือ **IJV thrombosis, carotid erosion/pseudoaneurysm, Horner syndrome, cranial nerve palsy**\nและต่อเนื่องกับ retropharyngeal space → **mediastinitis** ได้\n\n**เชื้อก่อโรค**: ***Fusobacterium necrophorum*** — **anaerobic gram-negative bacillus** ที่อยู่ในช่องปากปกติ พบบ่อยใน **วัยรุ่น–ผู้ใหญ่ตอนต้นที่แข็งแรงดี** ลักษณะคลาสสิกคือ **เจ็บคอดีขึ้นแล้ว ไม่กี่วันต่อมามีไข้หนาวสั่นสูง + คอบวมเจ็บตามแนว SCM + ปอดมีก้อน**\n\n**การวินิจฉัยและรักษา**: **CT neck with contrast** (หรือ Doppler US) เห็น IJV thrombus, hemoculture แบบ anaerobic; ยาที่ครอบคลุม anaerobe เช่น **ampicillin–sulbactam, piperacillin–tazobactam, carbapenem หรือ penicillin/ceftriaxone + metronidazole นาน 3–6 สัปดาห์** (เชื้อ **ดื้อ macrolide โดยธรรมชาติ**), ระบายหนอง; anticoagulation ยังเป็นข้อถกเถียง พิจารณาเมื่อลิ่มเลือดลุกลาม\n\nทำไมข้ออื่นผิด\n- ***Staphylococcus aureus***: ทำให้ septic pulmonary emboli ได้จาก **right-sided endocarditis ในผู้ใช้สารเสพติดทางหลอดเลือด** หรือ catheter-related thrombophlebitis แต่ไม่ใช่ภาพ post-pharyngitis + IJV thrombosis แบบคลาสสิก\n- ***Streptococcus pyogenes***: ทำให้ pharyngitis และ PTA แต่เป็นสาเหตุ Lemierre ได้น้อยมาก\n- ***M. tuberculosis***: ทำ cavity ได้แต่ดำเนินโรค **กึ่งเฉียบพลัน–เรื้อรัง** ไม่ทำให้ IJV septic thrombosis ภายในไม่กี่วันหลังเจ็บคอ\n- ***B. pseudomallei***: ต้องนึกถึงในไทย (หนองที่คอ ปอดมีก้อนหลายก้อน) แต่มักเป็น **ผู้ใหญ่ที่มีเบาหวาน/ ชาวนาภาคอีสาน** ไม่ใช่วัยรุ่นแข็งแรงที่มี IJV thrombosis หลังเจ็บคอ",
+   "pearl": "วัยรุ่นเจ็บคอ → ไม่กี่วันต่อมา **ไข้หนาวสั่น + คอบวมตามแนว SCM + ก้อนในปอดหลายก้อนมี cavity** = **Lemierre syndrome (*Fusobacterium necrophorum*, IJV septic thrombophlebitis)**; poststyloid parapharyngeal space มี carotid sheath",
+   "ref": [
+    "Mandell, Douglas, and Bennett's Principles and Practice of Infectious Diseases 9th ed. (2020)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)"
+   ],
+   "nl": [
+    "2.3.10-3(6)",
+    "2.1.53",
+    "2.1.28"
+   ]
+  },
+  {
+   "id": "THR-MCQ-08",
+   "lec": "E09",
+   "lecture": "การติดเชื้อช่องคอส่วนลึกและทางเดินหายใจส่วนบนอุดกั้นจากการอักเสบ (Deep neck infection, epiglottitis, croup)",
+   "topic": "Melioidotic neck abscess in a diabetic (NE Thailand)",
+   "stem": "A 55-year-old rice farmer from Ubon Ratchathani with poorly controlled type 2 diabetes (HbA1c 11.2%) presents during the rainy season with 2 weeks of fever and an enlarging painful mass on the right side of the neck. Temperature 38.9 °C, PR 104/min, BP 128/76 mmHg. There is a 5-cm fluctuant, tender mass at right level II without trismus or airway compromise. Ultrasound shows a multiloculated abscess; ultrasound of the abdomen shows several small splenic abscesses. Gram stain of the aspirated pus shows gram-negative bacilli with bipolar ('safety-pin') staining, and culture on Ashdown agar grows dry, wrinkled, purple colonies. Which treatment plan is most appropriate?",
+   "choices": [
+    "Drainage plus IV ceftazidime (intensive phase), then oral co-trimoxazole for at least 12 weeks",
+    "Drainage plus oral amoxicillin–clavulanate for 2 weeks, then clinical follow-up at OPD",
+    "Drainage plus IV ceftriaxone and metronidazole for 2 weeks, then stop all antibiotics",
+    "IV gentamicin plus clindamycin until fever settles, with needle aspiration only if needed",
+    "Drainage plus IV ceftazidime for 14 days, then stop antibiotics if the abscess has resolved"
+   ],
+   "answer": 0,
+   "explain": "กลไก: ***Burkholderia pseudomallei*** เป็น gram-negative bacillus ที่อาศัยใน **ดินและน้ำ โดยเฉพาะนาข้าวภาคตะวันออกเฉียงเหนือ** ติดเชื้อทาง **ผิวหนังที่มีแผล (inoculation), การหายใจ หรือการกลืน** พบมากใน **ฤดูฝน** ปัจจัยเสี่ยงสำคัญที่สุดคือ **เบาหวาน** (เพราะ neutrophil function บกพร่อง) รองลงมาคือโรคไตเรื้อรัง ดื่มสุรา thalassaemia\n\n**อาการทางหู คอ จมูก ที่ต้องจำ**\n- **เด็ก**: **acute suppurative parotitis** (ลักษณะเฉพาะของไทย/กัมพูชา)\n- **ผู้ใหญ่**: **cervical lymphadenitis/ neck abscess** — อาจเป็นส่วนหนึ่งของ **disseminated disease** จึงต้องตรวจ **hemoculture, CXR และ US ช่องท้องหา liver/ splenic abscess** (รายนี้มี splenic abscess)\n\n**การวินิจฉัย**: Gram stain **bipolar \"safety-pin\"**, เพาะเชื้อบน **Ashdown agar** ได้ colony **ย่น แห้ง สีม่วง**; เชื้อ **ดื้อ aminoglycoside, polymyxin และ cephalosporin รุ่น 1–2 โดยธรรมชาติ**\n\n**การรักษา 2 ระยะ (Darwin guideline 2020)**\n1. **Intensive phase**: **IV ceftazidime** (หรือ **meropenem** ในรายรุนแรง) อย่างน้อย **10–14 วัน** และนานขึ้นถ้ามี deep-seated abscess (เช่น splenic abscess มักให้ ≥ 4 สัปดาห์) + **ระบายหนอง** + คุมน้ำตาล\n2. **Eradication phase**: **oral co-trimoxazole ขนาดตามน้ำหนัก อย่างน้อย 3 เดือน (12 สัปดาห์)** เพื่อป้องกัน **relapse** (เชื้ออยู่ใน macrophage ได้นาน)\n\nทำไมข้ออื่นผิด\n- **Amoxicillin–clavulanate กิน 2 สัปดาห์**: ใช้เป็นยา eradication สำรองเมื่อใช้ co-trimoxazole ไม่ได้เท่านั้น **ไม่พอสำหรับ intensive phase** และ relapse สูง\n- **Ceftriaxone + metronidazole**: สูตร deep neck infection ทั่วไป แต่ **ceftriaxone ให้ผลทางคลินิกแย่กว่า ceftazidime ใน melioidosis** — กับดักที่พบบ่อย\n- **Gentamicin + clindamycin**: เชื้อ **ดื้อ aminoglycoside โดยธรรมชาติ** และ clindamycin ไม่ครอบคลุม gram-negative และหนองขนาดใหญ่ต้องระบาย\n- **Ceftazidime 14 วันแล้วหยุด**: ขาด eradication phase → **relapse ได้ 10% ขึ้นไป**",
+   "pearl": "ชาวนาอีสาน + **เบาหวาน** + หนองที่คอ (เด็ก: **parotid abscess**) → คิดถึง **melioidosis**: **ceftazidime/ meropenem IV ≥ 10–14 วัน แล้ว co-trimoxazole ≥ 12 สัปดาห์**; ห้ามพึ่ง ceftriaxone หรือ aminoglycoside",
+   "ref": [
+    "Sullivan RP et al. 2020 Review and revision of the 2015 Darwin melioidosis treatment guideline. PLoS Neglected Tropical Diseases (2020)",
+    "Wiersinga WJ et al. Melioidosis. Nature Reviews Disease Primers (2018)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)"
+   ],
+   "nl": [
+    "2.3.10-3(6)",
+    "2.1.53"
+   ]
+  },
+  {
+   "id": "THR-MCQ-09",
+   "lec": "E09",
+   "lecture": "การติดเชื้อช่องคอส่วนลึกและทางเดินหายใจส่วนบนอุดกั้นจากการอักเสบ (Deep neck infection, epiglottitis, croup)",
+   "topic": "Acute epiglottitis: thumb sign and do-not-examine",
+   "stem": "A 3-year-old girl who has never received Haemophilus influenzae type b vaccine is brought to a provincial hospital with 6 hours of high fever, sore throat and refusal to swallow. Temperature 39.8 °C, PR 160/min, RR 36/min, SpO2 94% on room air. She looks toxic and anxious, sits upright leaning forward with her chin thrust out and drools continuously. Her voice is muffled and there is soft inspiratory stridor, but no barking cough. A portable lateral soft-tissue neck radiograph, taken with her sitting on her mother's lap, shows a markedly swollen epiglottis ('thumb sign'). Which is the most appropriate next step?",
+   "choices": [
+    "Keep her calm on her mother's lap and have the most experienced anaesthetist intubate in theatre, ENT on standby",
+    "Examine the oropharynx gently with a tongue depressor to confirm the diagnosis before referral",
+    "Give nebulised adrenaline and oral dexamethasone, then observe in the emergency room for 4 hours",
+    "Lay her supine and insert an IV cannula to draw blood cultures before giving IV ceftriaxone",
+    "Arrange contrast-enhanced CT of the neck to exclude a retropharyngeal abscess before treatment"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Acute epiglottitis (supraglottitis)** คือ cellulitis ของ **epiglottis, aryepiglottic folds และ arytenoids** — เนื้อเยื่อหลวมบวมได้เร็ว ทำให้ **supraglottic airway อุดกั้นภายในไม่กี่ชั่วโมง** เชื้อคลาสสิกในเด็ก 2–7 ปีคือ ***Haemophilus influenzae* type b**; หลังมีวัคซีน Hib พบในผู้ใหญ่มากขึ้นและเชื้ออื่น (*S. pneumoniae, S. aureus*, GAS)\n\n**ลักษณะทางคลินิก (\"4D\")**: **Drooling, Dysphagia, Dysphonia (muffled 'hot-potato' voice), Distress** + ไข้สูง ดูเป็นพิษ, ท่า **tripod/ sniffing**, stridor เสียงเบา **ไม่มี barking cough** (ต่างจาก croup)\n\n**Lateral neck film**: **thumb sign** (epiglottis บวมหนา), **vallecular sign** (ช่องลม vallecula หายไป), aryepiglottic folds หนา — ทำเฉพาะเมื่อผู้ป่วยคงที่ ถ่ายในท่านั่งและมีผู้ดูแลทางเดินหายใจไปด้วย **ห้ามให้การถ่ายภาพทำให้การ secure airway ล่าช้า**\n\n**หลัก \"อย่ากระตุ้นเด็ก\"**: การร้องไห้ ดิ้น นอนราบ กดลิ้น หรือเจาะเลือด → **laryngospasm/ dynamic collapse → อุดกั้นสมบูรณ์ทันที**\n- ให้เด็กนั่งบนตักแม่ ให้ O2 แบบ blow-by ถ้าไม่ต่อต้าน\n- **ใส่ท่อช่วยหายใจในห้องผ่าตัด**: inhalational induction (เช่น sevoflurane) โดย **คงการหายใจเอง**, ผู้มีประสบการณ์มากที่สุดใส่ท่อ (ขนาดเล็กกว่าปกติ), **ENT scrub พร้อม rigid bronchoscopy/ tracheostomy**\n- **หลัง airway ปลอดภัย** จึงเปิดเส้น เจาะ hemoculture และให้ **ceftriaxone/ cefotaxime** (± anti-staphylococcal) 7–10 วัน; **rifampicin prophylaxis** แก่ผู้สัมผัสในบ้านเมื่อมีเด็ก < 4 ปีที่ได้วัคซีน Hib ไม่ครบ\n\nทำไมข้ออื่นผิด\n- **ใช้ไม้กดลิ้นตรวจคอ**: กระตุ้น gag/ ร้องไห้ → **อุดกั้นสมบูรณ์** เป็นข้อห้ามคลาสสิก\n- **Nebulised adrenaline + dexamethasone แล้วสังเกต**: เป็นการรักษา **croup** (subglottic oedema จากไวรัส) ไม่แก้ supraglottic cellulitis และทำให้ล่าช้า\n- **ให้นอนราบแล้วเปิดเส้น**: ท่านอนราบทำให้ epiglottis บวมตกไปอุด และการเจาะเส้นทำให้เด็กร้อง\n- **CT neck**: ต้องนอนราบและอยู่ห่างอุปกรณ์ช่วยหายใจ; retropharyngeal abscess จะเห็น **prevertebral soft tissue หนา** ไม่ใช่ thumb sign",
+   "pearl": "Epiglottitis = **toxic, drooling, tripod, muffled voice, ไม่มี barking cough, thumb sign** → **ห้ามกดลิ้น ห้ามให้นอนราบ ห้ามเจาะเลือดก่อน** — secure airway ในห้องผ่าตัดโดยผู้ชำนาญ พร้อม ENT สำหรับ tracheostomy",
+   "ref": [
+    "Nelson Textbook of Pediatrics 21st ed. (2020)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)",
+    "AAP Red Book: Report of the Committee on Infectious Diseases (2024–2027)"
+   ],
+   "nl": [
+    "2.3.10(4)",
+    "2.2.10",
+    "3.2.6"
+   ]
+  },
+  {
+   "id": "THR-MCQ-10",
+   "lec": "E09",
+   "lecture": "การติดเชื้อช่องคอส่วนลึกและทางเดินหายใจส่วนบนอุดกั้นจากการอักเสบ (Deep neck infection, epiglottitis, croup)",
+   "topic": "Croup: steeple sign and dexamethasone/ nebulised adrenaline",
+   "stem": "An 18-month-old boy has had 2 days of runny nose and low-grade fever, followed tonight by a harsh barking cough, hoarse cry and noisy breathing. Temperature 38.0 °C, PR 140/min, RR 40/min, SpO2 96% on room air. He is alert and interactive. There is inspiratory stridor at rest even when calm, moderate suprasternal and subcostal retractions, and normal air entry without cyanosis. He is drinking and not drooling. An AP neck radiograph done at a previous clinic shows subglottic narrowing ('steeple sign'). Which is the most appropriate management?",
+   "choices": [
+    "Single-dose dexamethasone 0.15–0.6 mg/kg plus nebulised adrenaline, then observe for 2–4 hours",
+    "Oral amoxicillin plus nebulised salbutamol every 4 hours, then discharge home with review in 2 days",
+    "Immediate endotracheal intubation in the emergency department with a tube one size smaller",
+    "Humidified mist therapy alone for 2 hours, then discharge home if the child settles and sleeps",
+    "IV ceftriaxone and urgent bronchoscopy for presumed bacterial tracheitis, with PICU admission"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Croup (laryngotracheobronchitis)** ส่วนใหญ่เกิดจาก **parainfluenza virus type 1** (รองลงมา RSV, influenza, SARS-CoV-2) พบในเด็ก **6 เดือน–3 ปี** การอักเสบทำให้ **subglottis บวม** — ซึ่งเป็นส่วนที่ **แคบที่สุดของทางเดินหายใจเด็ก** และล้อมด้วย **cricoid cartilage ที่เป็นวงแหวนสมบูรณ์** ขยายออกไม่ได้; ตาม **Poiseuille's law แรงต้านแปรผกผันกับรัศมียกกำลัง 4** → บวมเพียง 1 มม. ก็ทำให้แรงต้านเพิ่มหลายเท่า\n\n**ลักษณะทางคลินิก**: มี prodrome หวัด → **barking (seal-like) cough, เสียงแหบ, inspiratory stridor** มักแย่ตอนกลางคืน; **AP neck: steeple sign** (ไม่จำเป็นต้องถ่ายเพื่อวินิจฉัย)\n\n**ประเมินความรุนแรง (Westley score)**: stridor at rest = 2, moderate retraction = 2, air entry ปกติ = 0, ไม่ cyanosis = 0, รู้สึกตัวดี = 0 → **4 = moderate croup**\n\n**การรักษา**\n- **Dexamethasone ครั้งเดียว 0.15–0.6 mg/kg (PO/IM/IV) ให้ทุกระดับความรุนแรง** — ลด oedema ออกฤทธิ์ภายใน 1–2 ชม. อยู่ได้ 24–72 ชม. ลดการกลับมาซ้ำและการนอนโรงพยาบาล\n- **Nebulised adrenaline** (L-adrenaline 1:1000 0.5 mL/kg สูงสุด 5 mL) สำหรับ **moderate–severe** — **α-adrenergic vasoconstriction ลดบวมของเยื่อบุ** เห็นผลใน 10–30 นาที แต่หมดฤทธิ์ใน ~2 ชม. จึงต้อง **สังเกตอาการอย่างน้อย 2–4 ชม.** ก่อนจำหน่าย\n- O2 ถ้า hypoxaemia; การใส่ท่อช่วยหายใจจำเป็น < 1–3% ของผู้ป่วยที่นอนโรงพยาบาล (ใช้ท่อเล็กกว่าปกติ 0.5 ขนาด)\n\nทำไมข้ออื่นผิด\n- **Amoxicillin + salbutamol**: croup เป็น **ไวรัส**; salbutamol (β2) ขยาย **หลอดลมเล็ก** ไม่ลดบวมที่ subglottis\n- **Intubation ทันที**: เด็กรู้สึกตัวดี SpO2 96% ยังไม่มี impending respiratory failure — ให้ยาก่อนแล้วประเมินซ้ำ\n- **Mist therapy อย่างเดียว**: Cochrane review **ไม่พบประโยชน์** และเด็ก moderate croup ต้องได้ steroid\n- **Bacterial tracheitis**: นึกถึงเมื่อ **ไข้สูง ดูเป็นพิษ ไม่ตอบสนองต่อ adrenaline มีเสมหะหนอง/ membrane ในหลอดลม** (*S. aureus* บ่อยสุด) — รายนี้ไม่มีลักษณะดังกล่าว",
+   "pearl": "Croup = **barking cough + inspiratory stridor + steeple sign** (subglottis): **dexamethasone ทุกราย** + **nebulised adrenaline ใน moderate–severe แล้วสังเกต ≥ 2–4 ชม.**; ถ้าไข้สูง ดูเป็นพิษ ไม่ตอบสนองต่อ adrenaline → คิดถึง **bacterial tracheitis**",
+   "ref": [
+    "Gates A et al. Glucocorticoids for croup in children. Cochrane Database of Systematic Reviews (2018)",
+    "Nelson Textbook of Pediatrics 21st ed. (2020)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)"
+   ],
+   "nl": [
+    "B6.2.2(3)",
+    "2.2.10",
+    "2.3.10(9)"
+   ]
+  },
+  {
+   "id": "THR-MCQ-11",
+   "lec": "E10",
+   "lecture": "เสียงแหบและโรคกล่องเสียง (Hoarseness, laryngeal disease)",
+   "topic": "Laryngopharyngeal reflux",
+   "stem": "A 46-year-old non-smoking woman who works in a call centre has had 4 months of frequent throat clearing, a sensation of a lump in the throat, intermittent hoarseness and chronic cough that is worse after meals. She rarely has heartburn. Her Reflux Symptom Index is 21 (normal ≤ 13). Flexible laryngoscopy shows diffuse erythema and oedema of the arytenoids and interarytenoid area, posterior commissure hypertrophy, infraglottic oedema extending along the vocal folds (pseudosulcus) and thick endolaryngeal mucus. The vocal folds are mobile and there is no mass. Which is the most appropriate initial management?",
+   "choices": [
+    "Lifestyle and dietary changes plus a twice-daily proton-pump inhibitor for 8–12 weeks",
+    "Oral amoxicillin–clavulanate for 2 weeks for presumed chronic bacterial laryngitis",
+    "Inhaled corticosteroid (budesonide) twice daily for 3 months to reduce laryngeal oedema",
+    "Direct laryngoscopy under general anaesthesia with biopsy of the posterior commissure",
+    "Laparoscopic Nissen fundoplication to provide a definitive anti-reflux barrier"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Laryngopharyngeal reflux (LPR)** คือการไหลย้อนของ **กรด, pepsin และน้ำดี** ขึ้นมาถึงกล่องเสียงและคอหอย — เยื่อบุกล่องเสียง **ทนต่อการบาดเจ็บน้อยกว่าหลอดอาหารมาก** เพราะไม่มี peristalsis ช่วยกวาด ไม่มี bicarbonate ในน้ำลายมาสะเทินมากพอ และ carbonic anhydrase III ถูกกดลง; **pepsin ที่ติดค้างในเยื่อบุถูกกระตุ้นซ้ำได้แม้ในภาวะกรดอ่อน** → อักเสบเรื้อรังได้แม้ reflux ไม่กี่ครั้งต่อวัน\n\n**ลักษณะเด่น**: เกิดตอน **ตั้งตรง/ กลางวัน**, ผู้ป่วยส่วนใหญ่ **ไม่มี heartburn (\"silent reflux\")**; อาการ **กระแอมบ่อย, globus, ไอเรื้อรัง, เสียงแหบเป็นๆ หายๆ, เสมหะติดคอ**\n- **Reflux Symptom Index (RSI) > 13** และ **Reflux Finding Score (RFS) > 7** สนับสนุน\n- ตรวจพบ: **posterior commissure hypertrophy (pachydermia), pseudosulcus vocalis, arytenoid erythema/ oedema, ventricular obliteration, เสมหะเหนียว**\n\n**การรักษาขั้นต้น**\n- **ปรับพฤติกรรม**: ลดน้ำหนัก, **งดอาหารมื้อหนัก 3 ชม. ก่อนนอน**, หนุนหัวเตียงสูง, ลดกาแฟ แอลกอฮอล์ ช็อกโกแลต อาหารมัน/เผ็ด น้ำอัดลม, งดสูบบุหรี่\n- **PPI วันละ 2 ครั้ง (ก่อนอาหารเช้าและเย็น) 8–12 สัปดาห์** (± alginate) แล้วประเมิน RSI/RFS ซ้ำ\n- ถ้าไม่ดีขึ้น → ทบทวนการวินิจฉัย ตรวจ **24-h multichannel intraluminal impedance-pH (± pharyngeal pH)** หรือ endoscopy\n- หมายเหตุ: หลักฐานของ PPI ใน LPR ยังปานกลาง และลักษณะทางกล้องไม่จำเพาะ จึงต้องแน่ใจว่าได้ **ส่องกล้องเห็นกล่องเสียงแล้วไม่พบรอยโรคอื่น** ก่อนเริ่ม empirical therapy (AAO-HNS dysphonia guideline แนะนำ **ไม่ให้ยาลดกรดในผู้ป่วยเสียงแหบที่ไม่มีอาการ/อาการแสดงของ GERD หรือ LPR**)\n\nทำไมข้ออื่นผิด\n- **Amoxicillin–clavulanate**: ไม่มีหลักฐานติดเชื้อแบคทีเรีย และ dysphonia guideline แนะนำ **ไม่ให้ยาปฏิชีวนะ** แบบ empirical\n- **Inhaled corticosteroid**: ไม่ใช่การรักษา LPR และ **ทำให้เกิด candida laryngitis/ เสียงแหบ** ได้เอง\n- **Direct laryngoscopy + biopsy**: ไม่มีก้อนหรือแผล ไม่จำเป็นในขั้นแรก — พิจารณาเมื่อมีรอยโรคน่าสงสัยหรือไม่ตอบสนองต่อการรักษา\n- **Nissen fundoplication**: สำรองไว้เฉพาะรายดื้อต่อยาที่ **พิสูจน์ reflux ด้วย pH-impedance** แล้วเท่านั้น",
+   "pearl": "LPR = **กระแอมบ่อย, globus, ไอเรื้อรัง, เสียงแหบ โดยมักไม่มี heartburn** + posterior commissure hypertrophy/ pseudosulcus → **lifestyle + PPI วันละ 2 ครั้ง 8–12 สัปดาห์** หลังส่องกล้องแล้วไม่พบรอยโรคอื่น",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Hoarseness (Dysphonia) (Update) (2018)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)"
+   ],
+   "nl": [
+    "2.1.31",
+    "B6.1.1"
+   ]
+  },
+  {
+   "id": "THR-MCQ-12",
+   "lec": "E10",
+   "lecture": "เสียงแหบและโรคกล่องเสียง (Hoarseness, laryngeal disease)",
+   "topic": "Vocal fold nodules in a professional voice user",
+   "stem": "A 30-year-old kindergarten teacher has had progressive hoarseness for 3 months that is worse at the end of the working day, with vocal fatigue and difficulty singing high notes. She does not smoke and has no reflux symptoms or weight loss. Videostroboscopy shows small, bilateral, symmetrical whitish swellings at the junction of the anterior one-third and middle one-third of the membranous vocal folds, with an hourglass-shaped glottic closure and preserved mucosal wave. Vocal fold mobility is normal. Which is the most appropriate first-line treatment?",
+   "choices": [
+    "Voice therapy with a speech-language pathologist plus vocal hygiene",
+    "Microlaryngoscopic excision of both nodules followed by voice rest",
+    "Empirical twice-daily proton-pump inhibitor for 3 months, then review",
+    "A tapering course of oral prednisolone over 2 weeks with steam inhalation",
+    "Absolute voice rest for 3 months with written communication only"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Vocal fold nodules** เกิดจาก **phonotrauma** — การใช้เสียงดัง นาน หรือผิดวิธีทำให้สายเสียงกระทบกันซ้ำๆ แรงกระแทกและ amplitude ของการสั่น **สูงสุดที่กึ่งกลางของ membranous vocal fold (รอยต่อ 1/3 หน้ากับ 1/3 กลาง)** → superficial lamina propria (**Reinke's space**) บวมแล้วกลายเป็น fibrous thickening → เป็น **ก้อนสองข้างสมมาตร (\"kissing nodules\")** → สายเสียงปิดไม่สนิทแบบ **hourglass closure** → เสียงแหบ มีลม เหนื่อยง่ายเมื่อใช้เสียง ร้องเสียงสูงไม่ได้\n\n**กลุ่มเสี่ยง**: ครู นักร้อง ครูสอนเต้นแอโรบิก พนักงานขาย และ **เด็กผู้ชายที่ชอบตะโกน (screamer's nodules)**; ผู้หญิงพบบ่อยกว่าเพราะ **ความถี่เสียงสูงกว่า → สายเสียงกระทบกันต่อวินาทีมากกว่า**\n\n**การรักษา**\n- **First line: voice therapy โดยนักแก้ไขการพูด (speech-language pathologist)** 6–12 สัปดาห์ — ปรับเทคนิคการออกเสียง ลดแรงกระแทก ร่วมกับ **vocal hygiene** (ดื่มน้ำพอ งดตะโกน/กระแอม ใช้ไมโครโฟน พักเสียงเป็นช่วง งดบุหรี่ รักษา reflux ถ้ามี) — ส่วนใหญ่ดีขึ้นหรือหาย\n- **ผ่าตัด phonomicrosurgery (microflap)** เฉพาะรายที่ **ไม่ตอบสนองต่อ voice therapy เต็มที่** หรือก้อนเป็น fibrotic และต้องทำ voice therapy ต่อหลังผ่าตัด มิฉะนั้นเป็นซ้ำ\n- AAO-HNS 2018 แนะนำให้ **ส่ง voice therapy สำหรับ dysphonia ที่ลดคุณภาพชีวิต**\n\nทำไมข้ออื่นผิด\n- **ผ่าตัดเลยเป็นอันดับแรก**: ไม่แก้สาเหตุ (พฤติกรรมการใช้เสียง) → เป็นซ้ำ และเสี่ยงแผลเป็นที่ lamina propria ทำให้เสียงแย่ถาวร\n- **PPI แบบ empirical**: ผู้ป่วยไม่มีอาการหรืออาการแสดงของ reflux — guideline แนะนำ **ไม่ให้ยาลดกรดแบบ empirical** ในกรณีนี้\n- **Oral prednisolone**: guideline แนะนำ **ไม่ให้ steroid เป็นประจำ** สำหรับ dysphonia; ก้อนที่เป็น fibrous ไม่ตอบสนอง และมีผลข้างเคียง\n- **พักเสียงเด็ดขาด 3 เดือน**: ทำไม่ได้จริงและไม่ได้ฝึกการใช้เสียงที่ถูกต้อง พอกลับไปสอนก็เป็นซ้ำ — การพักเสียงเด็ดขาดใช้ช่วงสั้นๆ หลังผ่าตัดเท่านั้น",
+   "pearl": "**Vocal nodules** = ก้อน **สองข้างสมมาตรที่รอยต่อ 1/3 หน้ากับ 1/3 กลาง** ในผู้ใช้เสียงมาก → **voice therapy เป็นอันดับแรก**; ผ่าตัดเฉพาะรายที่ล้มเหลว",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Hoarseness (Dysphonia) (Update) (2018)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)"
+   ],
+   "nl": [
+    "2.1.31",
+    "B6.1.1"
+   ]
+  },
+  {
+   "id": "THR-MCQ-13",
+   "lec": "E10",
+   "lecture": "เสียงแหบและโรคกล่องเสียง (Hoarseness, laryngeal disease)",
+   "topic": "Left recurrent laryngeal nerve palsy: imaging the nerve's course",
+   "stem": "A 64-year-old man who has smoked 40 pack-years presents with a weak, breathy voice for 6 weeks, a weak cough and choking when drinking water. He has lost 5 kg in 2 months. He has never had neck, thyroid or chest surgery. There is no palpable neck mass. Flexible laryngoscopy shows an immobile left vocal fold fixed in the paramedian position with bowing and a persistent glottic gap on phonation; the right vocal fold moves normally and there is no laryngeal mass. Which is the most appropriate next investigation?",
+   "choices": [
+    "Contrast-enhanced CT from the skull base to below the aortic arch",
+    "MRI of the brain and brainstem with gadolinium enhancement",
+    "Thyroid function tests and anti-thyroid peroxidase antibodies",
+    "Laryngeal electromyography to assess the recurrent laryngeal nerve",
+    "Repeat laryngoscopy in 6 months to look for spontaneous recovery"
+   ],
+   "answer": 0,
+   "explain": "กลไก (กายวิภาค): **recurrent laryngeal nerve (RLN)** เป็นแขนงของ vagus ที่เลี้ยงกล้ามเนื้อภายในกล่องเสียงทุกมัด (ยกเว้น cricothyroid)\n- **RLN ขวา** วนใต้ **right subclavian artery**\n- **RLN ซ้าย** ลงไปในทรวงอก วนใต้ **aortic arch ที่ ligamentum arteriosum (aortopulmonary window)** แล้วขึ้นมาใน tracheo-oesophageal groove → **เส้นทางยาวกว่า ผ่านช่องอกที่มีต่อมน้ำเหลืองและมะเร็งปอด** จึงเป็นอัมพาตบ่อยกว่าข้างขวา\n\n**สาเหตุของ left vocal fold paralysis**: **มะเร็งปอด (ต่อมน้ำเหลือง AP window/ hilar)**, มะเร็งหลอดอาหาร, มะเร็งไทรอยด์, lymphoma ในช่องอก, **aortic aneurysm/ left atrial enlargement (Ortner syndrome)**, iatrogenic (**thyroidectomy** — สาเหตุจากการผ่าตัดที่พบบ่อยที่สุด, ผ่าตัดหัวใจ/ PDA ligation), idiopathic\n- **Unilateral palsy**: สายเสียงค้างที่ **paramedian** → เสียงแหบมีลม ไอไม่มีแรง **สำลักน้ำ**; ทางเดินหายใจมักปกติ\n- **Bilateral palsy** (เช่นหลัง total thyroidectomy): สายเสียงทั้งสองค้างใกล้กลาง → **เสียงค่อนข้างดีแต่ stridor หายใจลำบาก** = airway emergency อาจต้อง tracheostomy\n\n**การตรวจ**: ผู้ป่วยรายนี้เป็น **unexplained unilateral vocal fold paralysis** ร่วมกับ **สูบบุหรี่จัด + น้ำหนักลด** → ต้อง **ตรวจภาพตลอดเส้นทางของ vagus/RLN: skull base → คอ → ทรวงอกจนต่ำกว่า aortic arch** ด้วย **CT with contrast** (AAO-HNS 2018 แนะนำให้ทำ imaging ในกรณีนี้) จากนั้นจึงรักษาตามสาเหตุและแก้เสียง/การกลืน (injection laryngoplasty, medialisation thyroplasty, swallowing therapy)\n\nทำไมข้ออื่นผิด\n- **MRI brain**: เหมาะเมื่อสงสัยรอยโรคส่วนกลางหรือ jugular foramen (จะมี **CN IX, X, XI ร่วมกัน** หรืออาการทางระบบประสาทอื่น) แต่ไม่ครอบคลุมช่องอกซึ่งเป็นตำแหน่งที่น่าสงสัยที่สุด\n- **Thyroid function tests**: hypothyroidism ทำให้เสียงทุ้มแหบจาก oedema แต่ **ไม่ทำให้สายเสียงไม่ขยับ**\n- **Laryngeal EMG**: ใช้บอก **พยากรณ์การฟื้นตัว** และแยก fixation กับ paralysis ไม่ใช่การหาสาเหตุลำดับแรก\n- **รอดู 6 เดือน**: idiopathic palsy ฟื้นได้ใน 6–12 เดือน แต่ต้อง **แยกมะเร็งก่อน** — รอโดยไม่ตรวจจะพลาดมะเร็งปอดที่รักษาได้",
+   "pearl": "**Left RLN วนใต้ aortic arch** → อัมพาตสายเสียงซ้ายที่ไม่ทราบสาเหตุในคนสูบบุหรี่ ต้อง **CT จาก skull base ถึงใต้ aortic arch** หามะเร็งปอด/ ช่องอก; **bilateral palsy = เสียงดีแต่ stridor** (airway emergency)",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Hoarseness (Dysphonia) (Update) (2018)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)",
+    "Gray's Anatomy 42nd ed. (2020)"
+   ],
+   "nl": [
+    "2.1.31",
+    "B6.1.1",
+    "2.3.2-3(1)"
+   ]
+  },
+  {
+   "id": "THR-MCQ-14",
+   "lec": "E10",
+   "lecture": "เสียงแหบและโรคกล่องเสียง (Hoarseness, laryngeal disease)",
+   "topic": "Laryngomalacia in an infant",
+   "stem": "A 6-week-old term infant is brought because of noisy breathing that started at 2 weeks of age. The noise is a high-pitched inspiratory sound that is louder when he is lying on his back, feeding or crying, and quieter when he is prone or asleep calmly. He feeds well without choking or cyanosis, has had no apnoeic episodes and has gained weight along the 50th centile. His cry is normal. Examination shows mild suprasternal retraction only during crying, SpO2 98%. Awake flexible laryngoscopy shows an omega-shaped epiglottis, short aryepiglottic folds and inward prolapse of the arytenoid mucosa during inspiration; vocal fold movement is normal. Which is the most appropriate management?",
+   "choices": [
+    "Reassurance and monitoring of growth, as most cases resolve by 12–24 months",
+    "Supraglottoplasty now to prevent future feeding and airway complications",
+    "Tracheostomy to bypass the supraglottic obstruction until resolution",
+    "A 5-day course of oral prednisolone to reduce supraglottic oedema",
+    "Nebulised adrenaline as needed whenever the noisy breathing worsens"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **Laryngomalacia** เป็น **สาเหตุของ stridor แต่กำเนิดที่พบบ่อยที่สุด (~60–70%)** เกิดจาก **neuromuscular tone ของ supraglottis ยังไม่สมบูรณ์** ร่วมกับลักษณะกายวิภาค: **epiglottis รูป omega/ ม้วนเป็นท่อ, aryepiglottic folds สั้น, เยื่อบุ arytenoid หย่อนยาน** → ขณะหายใจเข้าแรงดันลบ (Bernoulli effect) ดูดเนื้อเยื่อเหล่านี้ยุบเข้าหากัน → **inspiratory stridor**\n\n**ลักษณะคลาสสิก**\n- เริ่มภายใน **2–4 สัปดาห์หลังคลอด**, เป็นมากสุดราว **6–8 เดือน**, หายเองส่วนใหญ่ **ภายใน 12–24 เดือน**\n- **แย่ลงเมื่อนอนหงาย กินนม ร้องไห้ ตื่นเต้น**; ดีขึ้นเมื่อนอนคว่ำ/สงบ\n- **เสียงร้องปกติ** (ถ้าเสียงแหบหรือร้องเบา → นึกถึง vocal fold paralysis); stridor แบบ **biphasic/ expiratory → นึกถึงรอยโรค subglottis/ trachea**\n- **GERD/LPR พบร่วมบ่อย** — กรดทำให้ supraglottis บวมและแย่ลง จึงรักษา reflux ร่วม\n- วินิจฉัยด้วย **awake flexible laryngoscopy**\n\n**แบ่งความรุนแรง**\n- **Mild**: stridor อย่างเดียว กินได้ โตดี → **สังเกตอาการ + ติดตามการเจริญเติบโต** (ส่วนใหญ่)\n- **Moderate**: ไอ สำลัก ขย้อนระหว่างกิน → รักษา reflux, ปรับการป้อนนม, ติดตามใกล้ชิด\n- **Severe (~10–20%)**: **apnoea, cyanosis, failure to thrive, pectus excavatum, pulmonary hypertension/ cor pulmonale** → **supraglottoplasty** และพิจารณาส่องกล้องหา **synchronous airway lesion**\n\nทำไมข้ออื่นผิด\n- **Supraglottoplasty now**: ข้อบ่งชี้คือ **ภาวะรุนแรง** เท่านั้น ทารกรายนี้โตดี ไม่มี apnoea\n- **Tracheostomy**: ใช้เฉพาะรายรุนแรงมากที่มีโรคร่วมซับซ้อนหรือ supraglottoplasty ล้มเหลว\n- **Oral prednisolone**: ปัญหาเป็นโครงสร้าง/ tone ไม่ใช่การอักเสบบวม จึงไม่ช่วยและมีผลข้างเคียง\n- **Nebulised adrenaline**: ใช้ลดบวมของเยื่อบุใน **croup** ไม่มีผลกับเนื้อเยื่อที่ยุบตัวจากโครงสร้าง",
+   "pearl": "**Laryngomalacia** = stridor หายใจเข้า เริ่มสัปดาห์แรกๆ **แย่เมื่อนอนหงาย/กินนม/ร้อง**, เสียงร้องปกติ, omega-shaped epiglottis → ส่วนใหญ่ **สังเกตอาการ หายเองใน 12–24 เดือน**; supraglottoplasty เฉพาะ **apnoea, FTT, cor pulmonale**",
+   "ref": [
+    "Cummings Pediatric Otolaryngology 2nd ed. (2021)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)",
+    "Nelson Textbook of Pediatrics 21st ed. (2020)"
+   ],
+   "nl": [
+    "2.3.17-3(6)",
+    "2.2.10"
+   ]
+  },
+  {
+   "id": "THR-MCQ-15",
+   "lec": "E10",
+   "lecture": "เสียงแหบและโรคกล่องเสียง (Hoarseness, laryngeal disease)",
+   "topic": "Early glottic carcinoma: staging and single-modality treatment",
+   "stem": "A 66-year-old man who has smoked 45 pack-years presents with persistent hoarseness for 2 months. He has no dysphagia, otalgia, haemoptysis or breathing difficulty, and no palpable neck nodes. Laryngoscopy shows an exophytic lesion confined to the middle third of the right true vocal fold, not reaching the anterior commissure, with normal vocal fold mobility. Biopsy confirms squamous cell carcinoma. Contrast-enhanced CT of the neck shows no cartilage invasion, no paraglottic spread and no enlarged lymph nodes; chest CT is clear. Which is the most appropriate treatment?",
+   "choices": [
+    "Single-modality radiotherapy or transoral laser microsurgery",
+    "Total laryngectomy with bilateral neck dissection",
+    "Concurrent cisplatin-based chemoradiotherapy to the larynx",
+    "Radiotherapy plus elective bilateral neck dissection",
+    "Induction chemotherapy followed by radiotherapy"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **มะเร็งกล่องเสียงชนิด glottic** (พบบ่อยที่สุดในหลายประเทศ, สัมพันธ์กับ **การสูบบุหรี่** อย่างมาก) มีลักษณะเฉพาะ 2 ข้อที่ทำให้ **พยากรณ์ดี**\n1. **อาการเกิดเร็ว**: ก้อนเล็กเพียงไม่กี่มิลลิเมตรที่ขอบสายเสียงก็รบกวนการสั่น → **เสียงแหบตั้งแต่ระยะแรก** จึงตรวจพบเร็ว\n2. **ท่อน้ำเหลืองที่ true vocal fold มีน้อยมาก** → **T1 glottic แพร่กระจายไปต่อมน้ำเหลือง < 5%** จึง **ไม่ต้องรักษาคอแบบ elective**\n\nต่างจาก **supraglottic cancer** ที่มีท่อน้ำเหลืองมาก กระจายทั้งสองข้าง (nodal metastasis 25–50%) และมาช้าด้วยกลืนเจ็บ/ ปวดร้าวหู; **subglottic cancer** พบน้อย มาด้วย stridor และกระจายไป paratracheal nodes\n\n**AJCC 8th — T staging ของ glottis**\n- **T1**: จำกัดที่สายเสียง การขยับปกติ (**T1a = ข้างเดียว**, T1b = สองข้าง)\n- **T2**: ลามไป supraglottis/ subglottis และ/หรือ **การขยับลดลง**\n- **T3**: **vocal fold fixation**, paraglottic space, หรือ inner cortex ของ thyroid cartilage\n- **T4a**: ทะลุ outer cortex/ ออกนอกกล่องเสียง; **T4b**: prevertebral space, หุ้ม carotid, mediastinum\n\nผู้ป่วยรายนี้ = **T1aN0M0 (stage I)**\n\n**การรักษา early glottic cancer (NCCN)**: **single modality** — **radiotherapy** หรือ **transoral laser microsurgery (TLM, CO2 laser)** ซึ่ง local control ใกล้เคียงกัน (~85–95%) และ **คงกล่องเสียงไว้ได้**; เลือกตามคุณภาพเสียง ตำแหน่ง (anterior commissure) ความพร้อมของสถานพยาบาล และความต้องการผู้ป่วย; **ต้องเลิกบุหรี่** (เพิ่มผลการรักษา ลด second primary)\n\nทำไมข้ออื่นผิด\n- **Total laryngectomy + bilateral neck dissection**: overtreatment สำหรับ T1 — ใช้กับ **T4a** หรือ salvage หลังการรักษาล้มเหลว\n- **Concurrent chemoradiotherapy**: เป็น **organ preservation สำหรับ locally advanced (T3/ บาง T4a, N+)** ไม่จำเป็นใน T1N0 และเพิ่มพิษ\n- **RT + elective neck dissection**: โอกาสแพร่ไปต่อมน้ำเหลืองต่ำมาก ไม่คุ้มกับผลข้างเคียง\n- **Induction chemotherapy แล้ว RT**: ใช้ในบริบท larynx preservation ของโรคระยะลุกลาม ไม่ใช่ stage I",
+   "pearl": "**Glottic cancer** แหบเร็ว + ท่อน้ำเหลืองน้อย → พยากรณ์ดี; **T1N0 = RT หรือ transoral laser อย่างใดอย่างหนึ่ง**, T3 = chemoradiation (organ preservation), **T4a = total laryngectomy**",
+   "ref": [
+    "NCCN Clinical Practice Guidelines in Oncology: Head and Neck Cancers (2024)",
+    "AJCC Cancer Staging Manual 8th ed. (2017)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)"
+   ],
+   "nl": [
+    "2.3.2-3(1)",
+    "2.1.31"
+   ]
+  },
+  {
+   "id": "THR-MCQ-16",
+   "lec": "E11",
+   "lecture": "ภาวะหยุดหายใจขณะหลับและต่อมทอนซิล/อะดีนอยด์โต (OSA, adenotonsillar hypertrophy)",
+   "topic": "Paediatric OSA: adenotonsillectomy as first-line",
+   "stem": "A 5-year-old boy (BMI at the 60th centile) is brought because of loud nightly snoring with witnessed pauses in breathing, restless sleep, secondary nocturnal enuresis and mouth breathing. His teacher reports hyperactivity and poor attention in class. Examination shows grade 3 tonsils (Brodsky), hyponasal speech and no craniofacial anomaly. Overnight polysomnography shows an obstructive apnoea–hypopnoea index of 9 events/h with a nadir SpO2 of 86%. Echocardiography is normal. Which is the most appropriate treatment?",
+   "choices": [
+    "Adenotonsillectomy, with a repeat sleep study if symptoms persist",
+    "Continuous positive airway pressure as first-line therapy",
+    "Intranasal corticosteroid and montelukast for 3 months as definitive therapy",
+    "Methylphenidate and referral to a child psychiatrist for behavioural therapy",
+    "Watchful waiting with repeat polysomnography in 12 months"
+   ],
+   "answer": 0,
+   "explain": "กลไก: เด็กอายุ **2–8 ปี** เป็นช่วงที่ **ต่อมทอนซิลและอะดีนอยด์โตมากที่สุดเมื่อเทียบกับขนาดทางเดินหายใจ** ขณะหลับ (โดยเฉพาะ REM) กล้ามเนื้อขยายคอหอย **ลด tone** → ทางเดินหายใจส่วนบนยุบ → **obstructive apnoea/ hypopnoea** → intermittent hypoxia, hypercapnia และการตื่นสั้นๆ ซ้ำๆ (**sleep fragmentation**)\n\n**อาการในเด็กต่างจากผู้ใหญ่**: เด็กมัก **ไม่ง่วงกลางวัน** แต่มี **สมาธิสั้น ซน (คล้าย ADHD), ผลการเรียนแย่, ปัสสาวะรดที่นอน, นอนดิ้น, หายใจทางปาก, เหงื่อออกขณะหลับ**, โตช้า\n- **ภาวะแทรกซ้อนเมื่อไม่รักษา**: neurocognitive/ behavioural impairment, growth failure, systemic hypertension และ **pulmonary hypertension → cor pulmonale (right heart failure)**\n\n**ความรุนแรงตาม obstructive AHI ในเด็ก**: **1–5 mild, 5–10 moderate, ≥ 10 severe** → รายนี้ **moderate OSA**\n\n**การรักษา (AAP 2012, AAO-HNS 2019)**: เด็กที่มี OSA ร่วมกับ **adenotonsillar hypertrophy → adenotonsillectomy เป็นการรักษาแรก** — การศึกษา **CHAT** พบว่าการผ่าตัดทำให้ PSG กลับปกติได้มากกว่าการรอดู (~79% vs ~46%) และพฤติกรรม คุณภาพชีวิต อาการดีขึ้นกว่า; หายขาดได้ราว 70–80% ในเด็กไม่อ้วน (ต่ำกว่าในเด็กอ้วน/ มีโรคร่วม)\n\nทำไมข้ออื่นผิด\n- **CPAP**: เป็น **ทางเลือกที่สอง** เมื่อผ่าตัดไม่ได้ ไม่มีทอนซิลโต หรือมี **residual OSA หลังผ่าตัด**\n- **Intranasal steroid + montelukast**: ใช้ใน **mild OSA** หรือ residual mild OSA หลังผ่าตัด ไม่ใช่ definitive therapy ของ moderate OSA ที่ทอนซิลโต\n- **Methylphenidate**: อาการซนสมาธิสั้นรายนี้ **เป็นผลจาก OSA** รักษาที่ต้นเหตุก่อน — มักดีขึ้นหลังผ่าตัด\n- **Watchful waiting 12 เดือน**: อาจพิจารณาในเด็กบางรายที่อาการน้อยและ mild OSA แต่รายนี้มีอาการชัด moderate OSA และ desaturation ถึง 86% ไม่ควรรอ",
+   "pearl": "**Pediatric OSA + ทอนซิล/อะดีนอยด์โต → adenotonsillectomy เป็น first line**; เด็กมาด้วย **ซน สมาธิสั้น ปัสสาวะรดที่นอน** มากกว่าง่วงนอน; AHI เด็ก **> 1 ผิดปกติ, 5–10 moderate, ≥ 10 severe**; ไม่รักษาเสี่ยง **cor pulmonale**",
+   "ref": [
+    "AAP Clinical Practice Guideline: Diagnosis and Management of Childhood Obstructive Sleep Apnea Syndrome (2012)",
+    "AAO-HNS Clinical Practice Guideline: Tonsillectomy in Children (Update) (2019)",
+    "Marcus CL et al. A randomized trial of adenotonsillectomy for childhood sleep apnea (CHAT). N Engl J Med (2013)"
+   ],
+   "nl": [
+    "2.3.10-3(5)",
+    "2.3.17-3(1)",
+    "B6.2.3-3(1)"
+   ]
+  },
+  {
+   "id": "THR-MCQ-17",
+   "lec": "E11",
+   "lecture": "ภาวะหยุดหายใจขณะหลับและต่อมทอนซิล/อะดีนอยด์โต (OSA, adenotonsillar hypertrophy)",
+   "topic": "Adult OSA: AHI severity and CPAP",
+   "stem": "A 50-year-old long-distance truck driver is referred because of loud snoring, witnessed apnoeas and two recent near-miss incidents from falling asleep while driving. He has hypertension that remains uncontrolled on three antihypertensive drugs. BMI 33 kg/m², neck circumference 44 cm, BP 156/98 mmHg, Mallampati class IV, tonsils grade 1. Epworth Sleepiness Scale score is 15. Attended in-laboratory polysomnography shows an apnoea–hypopnoea index of 38 events/h, predominantly obstructive, with a nadir SpO2 of 79%. Which is the most appropriate initial treatment?",
+   "choices": [
+    "CPAP with adherence monitoring, weight reduction and driving-safety advice",
+    "Uvulopalatopharyngoplasty with tonsillectomy as definitive surgery",
+    "Custom mandibular advancement device as first-line therapy",
+    "Nocturnal oxygen via nasal cannula at 2 L/min as sole therapy",
+    "Modafinil each morning to control daytime sleepiness while driving"
+   ],
+   "answer": 0,
+   "explain": "กลไก: OSA ในผู้ใหญ่เกิดจาก **กายวิภาคที่แคบ** (ไขมันสะสมรอบคอหอยและโคนลิ้น, คอใหญ่, retrognathia, ทอนซิลโต) ร่วมกับ **กล้ามเนื้อขยายคอหอยลด tone ขณะหลับ** → ทางเดินหายใจระดับ velopharynx/ oropharynx/ โคนลิ้นยุบซ้ำๆ → **intermittent hypoxia + arousal + sympathetic surge** → **hypertension (โดยเฉพาะ resistant hypertension ซึ่ง ~70–80% มี OSA)**, AF, stroke, insulin resistance และ **อุบัติเหตุจราจรจากการง่วงขณะขับ**\n\n**นิยามและความรุนแรง (AASM)**\n- **Apnoea**: airflow ลด ≥ 90% นาน ≥ 10 วินาที; **Hypopnoea**: airflow ลด ≥ 30% นาน ≥ 10 วินาที ร่วมกับ desaturation ≥ 3% หรือ arousal\n- **AHI: < 5 ปกติ, 5–< 15 mild, 15–< 30 moderate, ≥ 30 severe** → รายนี้ **severe OSA** (AHI 38, nadir SpO2 79%, ESS 15 = ง่วงมาก)\n- Gold standard คือ **attended in-lab PSG (type 1)**; home sleep apnoea test ใช้ได้ในผู้มี pretest probability สูงที่ไม่มีโรคร่วมซับซ้อน\n\n**การรักษา**: **CPAP เป็นการรักษาหลัก** — ทำหน้าที่เป็น **\"pneumatic splint\"** ค้ำทางเดินหายใจไว้ด้วยแรงดันบวก ลดง่วง ลดอุบัติเหตุ และลดความดันได้เล็กน้อยแต่มีนัยสำคัญ (AASM 2019 แนะนำ PAP ใน OSA ที่มี excessive sleepiness, คุณภาพชีวิตลด หรือมี hypertension) ตั้งค่าด้วย auto-PAP หรือ in-lab titration และติดตาม **adherence (≥ 4 ชม./คืน ≥ 70% ของคืน)** ร่วมกับลดน้ำหนัก งดแอลกอฮอล์/ยานอนหลับ และให้คำแนะนำเรื่อง **ห้ามขับรถขณะง่วงจนกว่าจะรักษาได้ผล**\n\nทำไมข้ออื่นผิด\n- **UPPP**: แก้เฉพาะระดับเพดานอ่อน อัตราสำเร็จ ~40–50% และต่ำมากในผู้ป่วยอ้วนที่ **Mallampati/ Friedman tongue position IV ทอนซิลเล็ก (Friedman stage III)** — ใช้ในรายที่ทน CPAP ไม่ได้และกายวิภาคเหมาะสม\n- **Mandibular advancement device**: เหมาะกับ **mild–moderate OSA** หรือผู้ที่ทน CPAP ไม่ได้ ไม่ใช่ first line ใน severe OSA ที่ง่วงมากและทำงานขับรถ\n- **Oxygen อย่างเดียว**: แก้ SpO2 แต่ **ไม่แก้การอุดกั้นและ arousal** อาจทำให้ apnoea ยาวขึ้นและ CO2 คั่ง\n- **Modafinil**: ใช้สำหรับ **ง่วงที่เหลืออยู่แม้ใช้ CPAP อย่างเพียงพอแล้ว** ไม่ได้รักษาการอุดกั้น",
+   "pearl": "AHI ผู้ใหญ่: **5–15 mild, 15–30 moderate, ≥ 30 severe**; severe OSA ที่ง่วง/ HTN → **CPAP เป็น first line** และต้องติดตาม adherence ≥ 4 ชม./คืน; ผู้ป่วยขับรถต้องได้คำแนะนำเรื่องความปลอดภัย",
+   "ref": [
+    "AASM Clinical Practice Guideline: Treatment of Adult OSA with Positive Airway Pressure (2019)",
+    "AASM Clinical Practice Guideline: Diagnostic Testing for Adult Obstructive Sleep Apnea (2017)",
+    "International Classification of Sleep Disorders 3rd ed. (ICSD-3, 2014)"
+   ],
+   "nl": [
+    "2.3.10-3(5)",
+    "B6.2.3-3(1)"
+   ]
+  },
+  {
+   "id": "THR-MCQ-18",
+   "lec": "E11",
+   "lecture": "ภาวะหยุดหายใจขณะหลับและต่อมทอนซิล/อะดีนอยด์โต (OSA, adenotonsillar hypertrophy)",
+   "topic": "STOP-Bang screening before anaesthesia",
+   "stem": "A 54-year-old woman is seen in the pre-anaesthetic clinic before an elective laparoscopic cholecystectomy. Her husband says she snores loudly enough to be heard through a closed door, but he has never noticed her stop breathing during sleep. She often feels tired during the day. She takes amlodipine for hypertension. BMI 31 kg/m², neck circumference 37 cm. Serum bicarbonate is 24 mmol/L. Using the STOP-Bang questionnaire, what are her score and risk category for moderate-to-severe obstructive sleep apnoea?",
+   "choices": [
+    "4 points – intermediate risk",
+    "3 points – intermediate risk",
+    "5 points – high risk of OSA",
+    "2 points – low risk of OSA",
+    "6 points – high risk of OSA"
+   ],
+   "answer": 0,
+   "explain": "กลไก/เหตุผล: **STOP-Bang** เป็นแบบคัดกรอง OSA ที่ใช้ง่ายใน pre-anaesthetic clinic เพราะ **OSA ที่ไม่ได้วินิจฉัยเพิ่มความเสี่ยง difficult airway และภาวะแทรกซ้อนทางการหายใจหลังผ่าตัด** (โดยเฉพาะเมื่อได้ opioid/ sedative)\n\n**8 ข้อ ข้อละ 1 คะแนน**\n- **S**noring: กรนดังจนได้ยินผ่านประตูที่ปิด → **ใช่ (1)**\n- **T**ired: อ่อนเพลีย/ง่วงกลางวัน → **ใช่ (1)**\n- **O**bserved apnoea: มีคนเห็นหยุดหายใจ → **ไม่ (0)**\n- **P**ressure: ความดันสูง/ กำลังรักษา → **ใช่ (1)**\n- **B**MI > 35 → 31 **ไม่ (0)**\n- **A**ge > 50 → 54 **ใช่ (1)**\n- **N**eck > 40 cm → 37 **ไม่ (0)**\n- **G**ender male → **ไม่ (0)**\n→ **รวม 4 คะแนน**\n\n**การแปลผล**: **0–2 low risk, 3–4 intermediate risk, 5–8 high risk**\n- คะแนน 3–4 จะ **ปรับขึ้นเป็น high risk** เมื่อ **STOP ≥ 2 ร่วมกับ** เพศชาย หรือ BMI > 35 หรือคอ > 40 ซม. หรือ **serum HCO3⁻ ≥ 28 mmol/L** — รายนี้ STOP = 3 แต่ไม่เข้าเงื่อนไขเสริมใดเลย จึง **คงเป็น intermediate risk**\n- Sensitivity สูง (คะแนน ≥ 3 จับ moderate–severe OSA ได้ ~90%) แต่ specificity ต่ำ\n- ในคนเอเชีย **โครงสร้างใบหน้าและขากรรไกร** มีบทบาทมาก จึงพบ OSA รุนแรงได้แม้ BMI ไม่สูงมาก\n\n**การดูแลต่อ**: ระมัดระวังการใช้ opioid (ใช้ multimodal/ regional analgesia), จัดท่าศีรษะสูงหลังผ่าตัด, monitor SpO2; ผ่าตัดตามนัดได้ถ้าไม่มีโรคร่วมที่คุมไม่ได้ และส่งตรวจ sleep study ต่อ\n\nทำไมข้ออื่นผิด\n- **3 points – intermediate risk**: ลืมนับ **อายุ > 50** หรือ hypertension ที่คุมด้วยยา (P นับเมื่อกำลังรักษาความดันอยู่)\n- **5 points – high risk**: นับ \"Observed apnoea\" ผิด ทั้งที่สามีไม่เคยเห็นหยุดหายใจ หรือนับ BMI > 30 แทนเกณฑ์ > 35\n- **2 points – low risk**: นับเฉพาะอาการ (S, T) โดยไม่นับ P และ A\n- **6 points – high risk**: ใช้เกณฑ์ BMI และรอบคอผิด (เกณฑ์คือ BMI > 35 และคอ > 40 ซม.)",
+   "pearl": "STOP-Bang: **S**noring **T**ired **O**bserved **P**ressure **B**MI>35 **A**ge>50 **N**eck>40 **G**ender male → **0–2 low, 3–4 intermediate, 5–8 high** (3–4 ปรับเป็น high ถ้า STOP ≥ 2 + ชาย/ BMI>35/ คอ>40/ HCO3⁻ ≥ 28)",
+   "ref": [
+    "Chung F et al. STOP-Bang Questionnaire: A Practical Approach to Screen for Obstructive Sleep Apnea. Chest (2016)",
+    "SASM Guidelines on Preoperative Screening and Assessment of Adult Patients with Obstructive Sleep Apnea (2016)"
+   ],
+   "nl": [
+    "2.3.10-3(5)",
+    "B6.2.3-3(1)"
+   ]
+  },
+  {
+   "id": "THR-MCQ-19",
+   "lec": "E11",
+   "lecture": "ภาวะหยุดหายใจขณะหลับและต่อมทอนซิล/อะดีนอยด์โต (OSA, adenotonsillar hypertrophy)",
+   "topic": "Adenoid hypertrophy with otitis media with effusion",
+   "stem": "A 6-year-old boy is brought because his teacher reports that he often does not respond when called. His mother notes nightly snoring, constant mouth breathing and a persistently blocked nose. Examination shows an open-mouth posture, elongated face with a high-arched palate, hyponasal speech and grade 1 tonsils. Otoscopy shows bilateral dull, retracted, amber tympanic membranes with air–fluid levels, unchanged at review 4 months later. Weber test (512 Hz) is midline and Rinne test is negative bilaterally. Tympanometry shows type B curves with normal ear-canal volumes bilaterally. Pure-tone audiometry shows bilateral conductive hearing loss with air-conduction thresholds of 35 dB HL and air–bone gaps of 25 dB. A lateral soft-tissue radiograph of the nasopharynx shows a large adenoid occupying most of the nasopharyngeal airway. Which is the most appropriate management?",
+   "choices": [
+    "Adenoidectomy with bilateral tympanostomy tube insertion",
+    "Intranasal steroid plus oral antihistamine, review in 3 months",
+    "Oral amoxicillin–clavulanate prophylaxis for 3 months",
+    "Bilateral myringotomy and aspiration without tube insertion",
+    "Tonsillectomy alone, leaving the adenoid intact"
+   ],
+   "answer": 0,
+   "explain": "กลไก: **ต่อมอะดีนอยด์ (nasopharyngeal tonsil)** โตมากสุดช่วง **3–7 ปี** ทำให้เกิดปัญหา 2 ทาง\n1. **อุดจมูกด้านหลัง** → หายใจทางปาก กรน **hyponasal speech (rhinolalia clausa)** และถ้าเป็นนานในช่วงเจริญเติบโต → **adenoid facies**: หน้ายาว ปากอ้า เพดานโค่งสูง ฟันสบผิด\n2. **ทำให้ Eustachian tube ทำงานผิดปกติ** — **กดเบียด torus tubarius/ รูเปิดของท่อ** และเป็น **แหล่งเชื้อและ biofilm** ที่ลามขึ้นท่อ → แรงดันหูชั้นกลางเป็นลบ มีน้ำขัง = **otitis media with effusion (OME)**\n\n**การตรวจเข้ากันทั้งหมด**: TM ขุ่น หดรั้ง มี air–fluid level, **type B tympanogram + ear canal volume ปกติ** (= มีน้ำ ไม่ใช่ทะลุ), **bilateral conductive loss** (air–bone gap 25 dB สองข้างเท่ากัน → **Weber อยู่กลาง, Rinne ลบทั้งสองข้าง**)\n\n**AAO-HNS OME guideline 2016**\n- OME ส่วนใหญ่หายเอง → **watchful waiting 3 เดือน**\n- **Tympanostomy tubes** เมื่อ **OME สองข้าง ≥ 3 เดือนร่วมกับมีปัญหาการได้ยิน** (รายนี้ 4 เดือน ไม่ตอบเมื่อถูกเรียก)\n- **เด็ก ≥ 4 ปี** แนะนำ tubes, adenoidectomy หรือทั้งสองอย่าง — **adenoidectomy ลดโอกาสต้องผ่าตัดซ้ำ** และรายนี้มี **ข้อบ่งชี้ทางจมูกชัดเจน (nasal obstruction, กรน)**; ในเด็ก < 4 ปี ไม่ทำ adenoidectomy ร่วมเว้นแต่มีข้อบ่งชี้อื่น\n- **ไม่แนะนำ** steroid (ทั้งพ่นจมูกและกิน), antihistamine, decongestant หรือ antibiotic สำหรับ OME\n\nทำไมข้ออื่นผิด\n- **Intranasal steroid + antihistamine**: guideline แนะนำ **ไม่ใช้** รักษา OME — ไม่เพิ่มอัตราหาย มีผลข้างเคียง และทำให้การแก้การได้ยินล่าช้า\n- **Antibiotic 3 เดือน**: ผลระยะสั้นเท่านั้น ไม่คงทน และเพิ่มเชื้อดื้อยา\n- **Myringotomy อย่างเดียว**: รูปิดภายในไม่กี่วัน น้ำกลับมาขังใหม่ — guideline แนะนำ **ไม่ทำ**\n- **Tonsillectomy อย่างเดียว**: **ไม่แนะนำสำหรับ OME** และทอนซิลรายนี้เล็ก (grade 1) ปัญหาอยู่ที่อะดีนอยด์",
+   "pearl": "**Adenoid hypertrophy** → หายใจทางปาก, hyponasal speech, adenoid facies และ **OME จาก Eustachian tube dysfunction**; OME สองข้าง ≥ 3 เดือน + hearing loss → **tympanostomy tubes (+ adenoidectomy ถ้า ≥ 4 ปีหรือมีอาการจมูก)**; ผู้ใหญ่ที่เป็น **OME ข้างเดียว ต้องส่องดู nasopharynx หา NPC**",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Otitis Media with Effusion (Update) (2016)",
+    "AAO-HNS Clinical Practice Guideline: Tympanostomy Tubes in Children (Update) (2022)",
+    "Cummings Pediatric Otolaryngology 2nd ed. (2021)"
+   ],
+   "nl": [
+    "2.3.17-3(1)",
+    "2.3.8-3(2)",
+    "3.2.6"
+   ]
+  },
+  {
+   "id": "THR-MCQ-20",
+   "lec": "E11",
+   "lecture": "ภาวะหยุดหายใจขณะหลับและต่อมทอนซิล/อะดีนอยด์โต (OSA, adenotonsillar hypertrophy)",
+   "topic": "Post-adenotonsillectomy respiratory risk: who needs overnight monitoring",
+   "stem": "Five children are scheduled for adenotonsillectomy at a provincial hospital that performs both day-case and inpatient surgery. All are otherwise healthy unless stated. Which child should be planned for overnight inpatient admission with continuous pulse oximetry rather than same-day discharge?",
+   "choices": [
+    "A 2-year-old with polysomnographic AHI 24 events/h and nadir SpO2 76%",
+    "A 7-year-old with 7 documented tonsillitis episodes last year, no sleep complaints",
+    "A 6-year-old with snoring, AHI 3 events/h and nadir SpO2 92%",
+    "A 9-year-old of normal weight with grade 3 tonsils, AHI 6 events/h and nadir SpO2 89%",
+    "An 8-year-old with one previous peritonsillar abscess and no sleep complaints"
+   ],
+   "answer": 0,
+   "explain": "กลไก: หลังผ่าตัดต่อมทอนซิลและอะดีนอยด์ เด็กบางกลุ่มเสี่ยง **ภาวะแทรกซ้อนทางการหายใจ** (desaturation, airway obstruction, apnoea, ต้องใส่ท่อซ้ำ) เพราะ\n- **ทางเดินหายใจบวมหลังผ่าตัด** และ OSA อาจยังไม่หายทันที (**AHI อาจแย่ลงในคืนแรก**)\n- **Chronic intermittent hypoxia ทำให้ไวต่อ opioid มากขึ้น** (upregulation ของ μ-opioid receptor) → กดการหายใจได้ง่ายแม้ขนาดยาปกติ\n- **REM rebound** ในคืนแรกๆ\n- เด็กเล็กมีทางเดินหายใจเล็กและ reserve น้อย\n\n**ข้อบ่งชี้ให้ admit ค้างคืนพร้อม continuous pulse oximetry**\n- AAO-HNS 2019: **อายุ < 3 ปี** หรือ **severe OSA (AHI ≥ 10/ชม. และ/หรือ nadir SpO2 < 80%)**\n- AAP 2012 เพิ่ม: **cardiac complications ของ OSA (pulmonary hypertension, RVH/ cor pulmonale)**, failure to thrive, **obesity**, **craniofacial anomaly (เช่น Pierre Robin)**, **neuromuscular disease**, **Down syndrome**, การติดเชื้อทางเดินหายใจในปัจจุบัน\n- เด็กรายแรกเข้าเกณฑ์ **ทั้งอายุ < 3 ปี, AHI ≥ 10 และ nadir < 80%** → เสี่ยงสูงที่สุด; ควรพิจารณา **echocardiography ก่อนผ่าตัด** หา pulmonary hypertension และวางแผนรับ PICU/ HDU ถ้าจำเป็น\n- **ยาแก้ปวด**: **ห้ามใช้ codeine (และ tramadol) ในเด็ก < 12 ปีหลังผ่าตัดทอนซิล** (US FDA 2017) เพราะ **CYP2D6 ultra-rapid metaboliser** ได้ morphine สูงเกิน → เสียชีวิตจากกดการหายใจ; ใช้ paracetamol + ibuprofen\n\nทำไมข้ออื่นผิด\n- **Recurrent tonsillitis 7 ครั้ง/ปี (Paradise criteria)**: เป็นข้อบ่งชี้ผ่าตัด แต่ **ไม่มี OSA** ความเสี่ยงทางการหายใจต่ำ → day case ได้\n- **AHI 3, nadir 92%**: mild OSA อายุ > 3 ปี ไม่มีโรคร่วม\n- **AHI 6, nadir 89% น้ำหนักปกติ**: moderate OSA ที่ไม่ถึงเกณฑ์ severe และไม่มีปัจจัยเสี่ยงอื่น\n- **เคยเป็น PTA 1 ครั้ง**: เป็นข้อบ่งชี้ผ่าตัดร่วมกับประวัติทอนซิลอักเสบซ้ำ แต่ไม่เพิ่มความเสี่ยงทางการหายใจหลังผ่าตัด",
+   "pearl": "หลัง adenotonsillectomy ต้อง **admit + monitor SpO2 ค้างคืน** ถ้า **อายุ < 3 ปี หรือ severe OSA (AHI ≥ 10, nadir SpO2 < 80%)** หรือมี cor pulmonale, อ้วน, craniofacial/ neuromuscular disease; **ห้าม codeine ในเด็ก < 12 ปี**",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Tonsillectomy in Children (Update) (2019)",
+    "AAP Clinical Practice Guideline: Diagnosis and Management of Childhood Obstructive Sleep Apnea Syndrome (2012)",
+    "US FDA Drug Safety Communication: Restricting use of codeine and tramadol in children (2017)"
+   ],
+   "nl": [
+    "2.3.10-3(5)",
+    "2.3.17-3(1)",
+    "2.2.10"
+   ]
+  }
+ ],
+ "meq": [
+  {
+   "id": "THR-MEQ-01",
+   "part": "MEQ",
+   "lec": "E08",
+   "lecture": "เจ็บคอ ทอนซิลอักเสบ และฝีรอบทอนซิล (Pharyngotonsillitis, PTA)",
+   "topic": "Peritonsillar abscess — diagnosis, drainage, antibiotics, complications and tonsillectomy indications",
+   "vignette": "ผู้ป่วยชายไทยอายุ 24 ปี อาชีพพนักงานโรงงาน จ.ชลบุรี มาห้องฉุกเฉินด้วยอาการเจ็บคอด้านซ้ายมาก กลืนน้ำลายไม่ได้ 2 วันก่อนมาโรงพยาบาล\nPI: 5 วันก่อน มีไข้ เจ็บคอทั้งสองข้าง ซื้อ amoxicillin จากร้านขายยามากินวันละ 2 ครั้งได้ 3 วันแล้วหยุดเอง 2 วันก่อน เจ็บคอด้านซ้ายมากขึ้น ร้าวไปหูซ้าย กลืนน้ำลายไม่ได้ต้องบ้วนทิ้ง อ้าปากได้ไม่สุด เสียงพูดอู้อี้เหมือนอมของร้อน ไม่มีหายใจลำบาก ไม่ปวดฟัน ไม่มีเจ็บหน้าอก\nPH: ทอนซิลอักเสบบ่อย ปีละ 5–6 ครั้ง ใน 2 ปีที่ผ่านมา แต่ละครั้งมีไข้สูงและมีหนองที่ทอนซิล ได้รับการรักษาที่คลินิกใกล้บ้าน (มีบันทึกการรักษา) ไม่มีโรคประจำตัว ไม่แพ้ยา สูบบุหรี่ 10 มวน/วัน ดื่มสุราเป็นครั้งคราว\nPE: V/S: BT 38.8 C, PR 108/min, RR 20/min, BP 124/78 mmHg, SpO2 98% room air\nGA: ดูเจ็บปวด นั่งก้มหน้า มีน้ำลายไหลมุมปาก ไม่มี stridor ไม่มี tripod position\nOral cavity: trismus อ้าปากได้ประมาณ 2.5 cm, left peritonsillar area (บริเวณ superior pole เหนือทอนซิลซ้าย) บวมแดงโป่ง กดนุ่มคล้ายมีหนอง, left tonsil ถูกดันไปทาง medial และ inferior, uvula เอียงไปทางขวา, right tonsil 2+ ไม่มี exudate, ฟันไม่ผุชัดเจน, พื้นปากไม่บวม\nNeck: tender left level II lymph node 1.5 cm, ไม่มีบวมแข็งบริเวณคอด้านข้างหรือใต้คาง คอเคลื่อนไหวได้ปกติ ไม่มี torticollis\nLab: CBC: Hb 14.2 g/dL, WBC 18,500/µL (N 85%, L 10%), Plt 320,000/µL; FBS 92 mg/dL; BUN 18 mg/dL, Cr 0.9 mg/dL",
+   "questions": [
+    {
+     "q": "1. จงให้การวินิจฉัยที่น่าจะเป็นมากที่สุด พร้อมบอกข้อมูลสนับสนุนจากประวัติและการตรวจร่างกาย",
+     "a": "**การวินิจฉัย: Left peritonsillar abscess (quinsy) ที่เป็นภาวะแทรกซ้อนของ acute tonsillitis ที่ได้รับการรักษาไม่เพียงพอ**\n\n**ข้อมูลสนับสนุนจากประวัติ**\n- **เจ็บคอทั้งสองข้าง → ต่อมาเจ็บข้างเดียวเด่นชัด** (เปลี่ยนจาก tonsillitis เป็น peritonsillar infection) — มักเกิด 3–7 วันหลังเริ่มอาการ\n- **กินยาปฏิชีวนะไม่ครบ** (ปัจจัยเสี่ยงพบบ่อยในไทยจากการซื้อยาเอง)\n- **Odynophagia มากจนกลืนน้ำลายไม่ได้ → drooling**, **ปวดร้าวไปหู** (referred otalgia ผ่าน **CN IX — tympanic branch/ Jacobson nerve**)\n- **Trismus** = การอักเสบลามถึง **medial pterygoid muscle**\n- **\"Hot-potato voice\"** จากเพดานอ่อนบวม ขยับไม่ได้\n- **สูบบุหรี่** และ **ประวัติทอนซิลอักเสบซ้ำ** เป็นปัจจัยเสี่ยง; อายุ 20–40 ปีเป็นช่วงที่พบบ่อยที่สุด\n\n**ข้อมูลสนับสนุนจากการตรวจร่างกาย**\n- ไข้ 38.8 °C, ชีพจรเร็ว, WBC 18,500 neutrophil เด่น\n- **บวมโป่งที่ superior pole/ soft palate ข้างซ้าย** (หนองอยู่ระหว่าง **tonsillar capsule กับ superior constrictor muscle** และมักเริ่มที่ superior pole ใกล้ **Weber glands**)\n- **ทอนซิลถูกดันไป medial-inferior และ uvula เอียงไปด้านตรงข้าม (ขวา)** — เป็นอาการแสดงสำคัญที่แยก abscess จาก tonsillitis ธรรมดา\n- กดนุ่มคล้ายมีหนอง (fluctuation)\n\n**ข้อมูลที่บอกว่ายังไม่ลามลึก**: ไม่มี stridor, คอเคลื่อนไหวปกติ ไม่มี torticollis, ไม่มีบวมแข็งที่คอด้านข้าง/ใต้คาง, พื้นปากไม่บวม"
+    },
+    {
+     "q": "2. จงบอกการวินิจฉัยแยกโรคอย่างน้อย 4 โรค พร้อมลักษณะที่ใช้แยก และบอกว่าเมื่อใดควรส่ง CT neck",
+     "a": "| การวินิจฉัยแยกโรค | ลักษณะที่ช่วยแยก |\n|---|---|\n| **Peritonsillar cellulitis** | อาการคล้ายกันแต่ **ไม่มีหนอง** — เจาะดูดไม่ได้หนอง (dry tap) หรือ intraoral US ไม่พบ collection; รักษาด้วยยาปฏิชีวนะอย่างเดียว |\n| **Parapharyngeal abscess** | **ผนังคอหอยด้านข้างทั้งแนวถูกดันมา medial** (ทั้งทอนซิลและผนังหลังทอนซิล) โดย peritonsillar area อาจไม่โป่ง, **trismus มาก, บวมที่มุมขากรรไกร/ คอด้านข้าง, torticollis**, เสี่ยงต่อ carotid sheath |\n| **Retropharyngeal abscess** | พบมากใน **เด็กเล็ก**, ผนังคอหอย **ด้านหลังโป่ง**, คอแข็ง ไม่ยอมแหงนคอ, lateral neck film เห็น **prevertebral soft tissue หนา** |\n| **Infectious mononucleosis** | ทอนซิลโต **สองข้าง** มี exudate, **posterior cervical LN, ม้ามโต**, atypical lymphocytes — PTA เกิดร่วมกับ EBV ได้ |\n| **Odontogenic infection/ Ludwig angina** | ฟันผุ ปวดฟัน **พื้นปากบวมแข็ง ลิ้นถูกดันขึ้น** บวมใต้คางสองข้าง |\n| **มะเร็งทอนซิล (SCC) หรือ lymphoma** | **ทอนซิลโตข้างเดียวแบบไม่มีไข้/ เรื้อรัง**, แผลไม่หาย, น้ำหนักลด, LN แข็ง — ในผู้สูบบุหรี่/ HPV ต้องนึกถึงและนัดตรวจซ้ำหลังหายอักเสบ |\n| **Internal carotid artery aneurysm/ aberrant ICA** | ก้อน **เต้นตามชีพจร (pulsatile)** — **ห้ามเจาะ** |\n\n**ข้อบ่งชี้ส่ง CT neck with contrast**\n- **สงสัย deep neck space infection**: บวมที่คอด้านข้าง/ใต้คาง, trismus รุนแรงจนตรวจไม่ได้, torticollis, คอแข็ง\n- **เจาะดูดแล้วไม่ได้หนอง แต่อาการไม่ดีขึ้น** ใน 24–48 ชม.\n- อาการรุนแรง/ sepsis, ภูมิคุ้มกันบกพร่อง (เช่น เบาหวาน), สงสัยภาวะแทรกซ้อน (IJV thrombosis, mediastinitis — เจ็บหน้าอก)\n- สงสัยก้อนเนื้องอก หรือ pulsatile mass (CTA)\n- (**Intraoral ultrasound** ช่วยยืนยันหนองและหาตำแหน่งเจาะได้โดยไม่มีรังสี ถ้ามีเครื่อง/ ผู้ชำนาญ)"
+    },
+    {
+     "q": "3. จงอธิบายการระบายหนองในห้องฉุกเฉิน: วิธีการ ตำแหน่ง และข้อควรระวัง",
+     "a": "**เตรียมผู้ป่วย**: อธิบายและขอความยินยอม, **ท่านั่งตัวตรงก้มหน้าเล็กน้อย** มีผู้ช่วยประคองศีรษะ, **เครื่อง suction พร้อม** (ป้องกันสำลักหนอง/ เลือด), ไฟส่องศีรษะ, ไม้กดลิ้น; ให้ยาแก้ปวด ± IV dexamethasone ก่อน\n\n**ยาชา**: พ่น **10% lidocaine spray** ที่คอหอย แล้ว **ฉีด 1–2% lidocaine with adrenaline** ใต้เยื่อบุบริเวณที่จะเจาะ\n\n**1. Needle aspiration (ทำได้ทั้งวินิจฉัยและรักษา — ได้ผล ~85–90%)**\n- ใช้ **เข็ม 18 G ต่อ syringe 10 mL** **ตัดปลอกเข็มให้เหลือเข็มยื่นไม่เกิน ~1 cm** เพื่อจำกัดความลึก\n- **ตำแหน่ง**: จุดที่ **โป่งนุ่มที่สุด** มักเป็น **superior pole** — อ้างอิงจุดตัดระหว่าง **เส้นแนวนอนผ่านโคนลิ้นไก่** กับ **เส้นแนวตั้งตามขอบ anterior tonsillar pillar** (หรือกึ่งกลางระหว่างโคนลิ้นไก่กับฟันกรามบนซี่สุดท้าย)\n- **แทงตรงไปด้านหลัง (sagittal plane) ห้ามเฉียงไปด้านข้าง** — **internal carotid artery อยู่ห่างไปทาง posterolateral ประมาณ 2–2.5 cm**\n- ถ้าไม่ได้หนองที่ superior pole → ลองที่ **middle pole แล้ว inferior pole**\n- ส่ง **pus Gram stain และ culture (aerobic + anaerobic)**\n\n**2. Incision and drainage** (ถ้าหนองมาก, ดูดแล้วกลับเป็นซ้ำ หรือเลือกทำตั้งแต่ต้น)\n- ใช้ **ใบมีด No. 11/ 15 พันเทปให้เหลือปลายใบมีด ~1 cm** กรีดตามแนวเดียวกับที่เจาะได้หนอง ยาว ~1–1.5 cm\n- ใช้ **haemostat ถ่างเปิดโพรง (blunt dissection)** ให้หนองไหลและดูดออก ให้ผู้ป่วยบ้วน/กลั้วปากน้ำเกลือ\n\n**ข้อควรระวัง**\n- **ห้ามแทงลึกหรือเฉียงด้านข้าง** (ICA) — ถ้าดูดได้ **เลือดสด** ให้หยุดทันที กดห้ามเลือด และประเมินหลอดเลือด\n- **ห้ามเจาะก้อนที่เต้นตามชีพจร**\n- ระวังสำลักหนอง — suction พร้อม, ผู้ป่วยนั่งก้มหน้า\n- ถ้า **trismus มากจนทำไม่ได้, เด็กที่ไม่ร่วมมือ, หรือสงสัยลามลึก** → ทำในห้องผ่าตัดภายใต้ GA (± quinsy tonsillectomy) หลัง CT"
+    },
+    {
+     "q": "4. จงบอกเชื้อก่อโรคที่พบบ่อย ยาปฏิชีวนะที่เลือกใช้ (ชื่อยา ขนาด ระยะเวลา) การรักษาประคับประคอง และเกณฑ์การรับไว้ในโรงพยาบาล",
+     "a": "**เชื้อก่อโรค: polymicrobial (aerobe + anaerobe)**\n- **Group A Streptococcus (*S. pyogenes*)**, ***Streptococcus anginosus* (milleri) group**, *S. aureus* (รวม MRSA ในบางพื้นที่), *H. influenzae*\n- **Anaerobes**: ***Fusobacterium necrophorum***, *Prevotella*, *Peptostreptococcus*, *Bacteroides* — หลายชนิดสร้าง **β-lactamase**\n\n**ยาปฏิชีวนะ (ต้องครอบคลุม streptococci + anaerobes)**\n- **IV**: **ampicillin–sulbactam 3 g q 6 h** หรือ **amoxicillin–clavulanate 1.2 g IV q 8 h**, หรือ **penicillin G 4 ล้านยูนิต q 4–6 h + metronidazole 500 mg q 8 h**\n- **แพ้ penicillin**: **clindamycin 600 mg IV q 8 h**\n- เมื่อดีขึ้น กลืนได้ → เปลี่ยนเป็น **oral amoxicillin–clavulanate (875/125 mg วันละ 2 ครั้ง หรือ 1 g วันละ 2 ครั้ง)** หรือ clindamycin 300 mg q 6–8 h **รวม 10–14 วัน**\n- ปรับยาตามผลเพาะเชื้อ; ถ้าไม่ดีขึ้นใน 24–48 ชม. → นึกถึงหนองยังระบายไม่หมด/ ลามลึก → CT\n\n**การรักษาประคับประคอง**\n- **IV fluid** แก้ภาวะขาดน้ำ (กลืนไม่ได้ 2 วัน)\n- **ยาแก้ปวด/ ลดไข้**: paracetamol ± NSAID (ถ้าไม่มีข้อห้าม)\n- **Dexamethasone 8–10 mg IV ครั้งเดียว** ลดปวด บวม และ trismus ได้เร็วขึ้น\n- กลั้วปากน้ำเกลือ, **แนะนำงดสูบบุหรี่**\n\n**เกณฑ์รับไว้ในโรงพยาบาล** (รายนี้ควร admit)\n- **กลืนน้ำ/ น้ำลายไม่ได้ ขาดน้ำ** ✔\n- **ไข้สูง ดูเป็นพิษ/ sepsis**, WBC สูงมาก ✔\n- สงสัยทางเดินหายใจอุดกั้น หรือการลามลึก\n- โรคร่วม (เบาหวาน ภูมิคุ้มกันบกพร่อง), เด็กเล็ก\n- ระบายหนองไม่สำเร็จ หรือไม่สามารถติดตามผลได้\n*(ผู้ป่วยที่ระบายหนองได้ดี ดื่มน้ำได้ ไม่มีโรคร่วม อาจรักษาแบบผู้ป่วยนอกและนัดดูใน 24–48 ชม.)*"
+    },
+    {
+     "q": "5. จงบอกภาวะแทรกซ้อนที่สำคัญของ peritonsillar abscess และอาการเตือน (red flags) ที่ต้องเฝ้าระวังระหว่างนอนโรงพยาบาล",
+     "a": "| ภาวะแทรกซ้อน | กลไก / อาการเตือน |\n|---|---|\n| **ทางเดินหายใจอุดกั้น** | บวมลามไปเพดานอ่อน/ supraglottis — **stridor, หายใจลำบาก, นอนราบไม่ได้, SpO2 ลด** |\n| **หนองแตกเอง → สำลัก** | **aspiration pneumonia/ lung abscess** — ไอ มีไข้ใหม่ เหนื่อย |\n| **ลามเข้า parapharyngeal space** | ผ่าน superior constrictor — **บวมที่มุมขากรรไกร, trismus มากขึ้น, torticollis** |\n| **ลามเข้า carotid sheath** | **IJV septic thrombophlebitis (Lemierre syndrome)** — ไข้หนาวสั่น คอบวมเจ็บตามแนว SCM, septic emboli ไปปอด; **carotid artery erosion/ pseudoaneurysm** — **\"sentinel bleed\" (เลือดออกจากปาก/หูเล็กน้อยนำมาก่อน)**, Horner syndrome, CN IX–XII palsy |\n| **Retropharyngeal → danger space → mediastinum** | **Descending necrotising mediastinitis** — **เจ็บหน้าอก หายใจลำบาก ไข้ไม่ลง**, CXR mediastinum กว้าง (อัตราตายสูง) |\n| **Necrotising fasciitis ของคอ** | ผิวหนังแดงคล้ำ crepitus ปวดมากเกินสัดส่วน |\n| **Sepsis/ septic shock**, ภาวะขาดน้ำ, PTA กลับเป็นซ้ำ (~10–15%, สูงขึ้นถ้ามีประวัติทอนซิลอักเสบซ้ำ) | |\n\n**สิ่งที่ต้องติดตาม**: V/S + SpO2, ระดับการอ้าปาก, ความสามารถในการกลืน, อาการบวมที่คอ, การเคลื่อนไหวคอ, เจ็บหน้าอก และเลือดออก — ถ้าพบ red flag ใด → **CT neck/ chest with contrast และปรึกษาศัลยแพทย์ด่วน**"
+    },
+    {
+     "q": "6. หลังรักษาหาย ผู้ป่วยถามว่า \"ต้องผ่าตัดต่อมทอนซิลไหม\" จงอธิบายข้อบ่งชี้ของการผ่าตัดทอนซิลและให้คำแนะนำแก่ผู้ป่วยรายนี้",
+     "a": "**ข้อบ่งชี้ของ tonsillectomy ที่สำคัญ**\n\n**1. Recurrent throat infection — Paradise criteria** (ใช้ใน AAO-HNS guideline)\n- **≥ 7 ครั้งใน 1 ปี**, หรือ **≥ 5 ครั้ง/ปี ติดต่อกัน 2 ปี**, หรือ **≥ 3 ครั้ง/ปี ติดต่อกัน 3 ปี**\n- แต่ละครั้งต้อง **มีบันทึกในเวชระเบียน** ร่วมกับอย่างน้อย 1 ข้อ: **ไข้ ≥ 38.3 °C, cervical lymphadenopathy (กดเจ็บหรือ > 2 cm), tonsillar exudate, หรือตรวจพบ GAS**\n- ถ้าไม่ถึงเกณฑ์ ให้ watchful waiting ยกเว้นมี **modifying factors**: แพ้/ ทนยาปฏิชีวนะหลายชนิด, **PFAPA**, **มีประวัติ peritonsillar abscess**\n\n**2. Peritonsillar abscess**\n- **PTA ครั้งที่ 2 (recurrent PTA)** หรือ **PTA ครั้งแรกในผู้ที่มีประวัติทอนซิลอักเสบซ้ำ** → แนะนำผ่าตัด (โอกาสเป็นซ้ำสูง)\n\n**3. Obstructive sleep-disordered breathing/ OSA** ร่วมกับทอนซิลโต (โดยเฉพาะเด็ก)\n\n**4. สงสัยมะเร็ง** — ทอนซิลโตข้างเดียวไม่สมมาตร เรื้อรัง (excisional biopsy)\n\n**5. อื่นๆ**: ทอนซิลโตจนกลืนลำบาก, tonsillolith/ halitosis เรื้อรังที่รักษาไม่ได้ผล, ทอนซิลอักเสบเรื้อรังที่ทำให้เกิด febrile seizure หรือ valvular heart disease ซ้ำ (พิจารณาเป็นรายๆ)\n\n**คำแนะนำสำหรับผู้ป่วยรายนี้**\n- ผู้ป่วย **ถึงเกณฑ์ Paradise** (ทอนซิลอักเสบ **5–6 ครั้ง/ปี ติดต่อกัน 2 ปี** มีไข้และหนอง และมีบันทึกการรักษา) **และเพิ่งเป็น PTA** → **แนะนำ tonsillectomy**\n- เวลาที่เหมาะสม: **interval tonsillectomy ประมาณ 4–12 สัปดาห์หลังการอักเสบสงบ** (หรือ quinsy/ \"hot\" tonsillectomy ในช่วงเดียวกับการระบายหนอง ถ้าอยู่ในห้องผ่าตัดด้วยเหตุผลอื่น เช่น ระบายหนองไม่ได้)\n- อธิบาย **ประโยชน์**: ลดจำนวนครั้งของการเจ็บคอ ป้องกัน PTA ซ้ำ ลดการขาดงาน\n- อธิบาย **ความเสี่ยง**: **ปวดคอมากโดยเฉพาะ 7–10 วันแรก**, **เลือดออกหลังผ่าตัด** (primary < 24 ชม., secondary พีควันที่ 5–10 — ถ้ามีเลือดออกต้องมาโรงพยาบาลทันที), ความเสี่ยงจากการดมยา, เสียงเปลี่ยนเล็กน้อยชั่วคราว\n- แนะนำ **เลิกบุหรี่** และส่งตรวจ **ชิ้นเนื้อทอนซิลทางพยาธิวิทยา** ตามแนวทางของสถาบัน (ในผู้ใหญ่สูบบุหรี่)\n- ถ้าผู้ป่วยไม่ประสงค์ผ่าตัด: ให้ข้อมูลว่าโอกาส PTA ซ้ำสูงกว่า และถ้ามีอาการเจ็บคอข้างเดียว อ้าปากไม่ได้ ให้มาพบแพทย์ทันที **ไม่ซื้อยากินเองและต้องกินยาให้ครบ**"
+    }
+   ],
+   "ref": [
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)",
+    "AAO-HNS Clinical Practice Guideline: Tonsillectomy in Children (Update) (2019)",
+    "Scott-Brown's Otorhinolaryngology Head and Neck Surgery 8th ed. (2018)",
+    "IDSA Clinical Practice Guideline for the Diagnosis and Management of Group A Streptococcal Pharyngitis (2012 Update)"
+   ],
+   "nl": [
+    "2.3.10-3(6)",
+    "2.1.28",
+    "2.3.17-3(1)"
+   ]
+  },
+  {
+   "id": "THR-OSCE-01",
+   "part": "OSCE/SAQ",
+   "lec": "E10",
+   "lecture": "เสียงแหบและโรคกล่องเสียง (Hoarseness, laryngeal disease)",
+   "topic": "OSCE – History taking for chronic hoarseness + indirect (mirror) laryngoscopy",
+   "station": "OSCE 5 นาที: ซักประวัติผู้ป่วยจำลอง 3 นาที + อธิบายขั้นตอนและสิ่งที่ประเมินจาก indirect laryngoscopy แก่ผู้คุมสอบ 2 นาที",
+   "instruction": "ผู้ป่วยชายไทยอายุ 60 ปี อาชีพขายของในตลาด มาด้วยอาการเสียงแหบ 2 เดือน\n1) จงซักประวัติเพื่อหาสาเหตุของเสียงแหบและอาการเตือน (red flags) ที่บ่งชี้โรคร้ายแรง\n2) เมื่อหมดเวลาซักประวัติ จงอธิบายให้ผู้คุมสอบฟังถึงขั้นตอนการตรวจ indirect (mirror) laryngoscopy โครงสร้างที่ต้องประเมิน และบอกว่าผู้ป่วยรายนี้ควรได้รับการส่องกล้องกล่องเสียงเมื่อใด",
+   "answer": "**ส่วนที่ 1: การซักประวัติ (คะแนนตามหัวข้อ)**\n\n**1. เปิดการสนทนา**: แนะนำตัว ขออนุญาต ยืนยันชื่อ-อายุ ถามอาชีพ (ลักษณะการใช้เสียง)\n\n**2. วิเคราะห์อาการเสียงแหบ**\n- **ระยะเวลา** (2 เดือน = **เกิน 4 สัปดาห์**), **เริ่มทันทีหรือค่อยเป็น** (ทันทีหลังตะโกน → vocal fold haemorrhage; หลังผ่าตัด/ใส่ท่อ → RLN injury/ arytenoid dislocation)\n- **ลักษณะการดำเนินโรค**: **แย่ลงเรื่อยๆ ต่อเนื่อง** (นึกถึงมะเร็ง) vs **เป็นๆ หายๆ แย่ช่วงเย็น** (phonotrauma, LPR)\n- **ลักษณะเสียง**: แหบหยาบ (รอยโรคบนสายเสียง), **เสียงมีลม/ เบา** (สายเสียงปิดไม่สนิท — อัมพาต), เสียงสั่น/ ขาดๆ (spasmodic dysphonia, tremor), เสียงอู้อี้ (supraglottic lesion)\n- ปัจจัยกระตุ้น/ บรรเทา, เคยเป็นมาก่อนหรือไม่, เคยรักษาอะไรมาแล้ว\n\n**3. อาการร่วม — red flags (AAO-HNS 2018)**\n- **กลืนลำบาก, กลืนเจ็บ (dysphagia/ odynophagia)**\n- **ปวดร้าวไปหู (referred otalgia)** → มะเร็งกล่องเสียง/ คอหอย\n- **ไอเป็นเลือด (haemoptysis)**\n- **หายใจลำบาก/ เสียงหายใจดัง (stridor)**\n- **ก้อนที่คอ**\n- **น้ำหนักลด เบื่ออาหาร**\n- **สำลักน้ำ/ ไอขณะกิน** (vocal fold paralysis, neurological)\n- อาการทางระบบประสาท: พูดไม่ชัด กลืนลำบาก แขนขาอ่อนแรง สั่น เห็นภาพซ้อน หนังตาตก (stroke, Parkinson, myasthenia gravis, ALS)\n\n**4. อาการที่ชี้สาเหตุอื่น**\n- **กระแอมบ่อย, globus, แสบร้อนกลางอก, เปรี้ยวในคอ** → LPR/ GERD\n- หวัด ไอ ก่อนหน้า → acute laryngitis (ควรหายใน 2–3 สัปดาห์)\n- ขี้หนาว น้ำหนักขึ้น ท้องผูก → hypothyroidism\n- ข้ออักเสบ → rheumatoid (cricoarytenoid joint)\n\n**5. ประวัติอดีตและปัจจัยเสี่ยง**\n- **สูบบุหรี่ (pack-year) และดื่มสุรา** — ปัจจัยเสี่ยงหลักของมะเร็งกล่องเสียงและมีผลร่วมกัน (synergistic)\n- **การใช้เสียง**: ตะโกนขายของ ร้องเพลง ทำงานในที่เสียงดัง\n- **ประวัติผ่าตัดคอ/ไทรอยด์/ หัวใจ/ ช่องอก, ใส่ท่อช่วยหายใจ**, ฉายแสงบริเวณคอ\n- **ยา**: **inhaled corticosteroid** (candida laryngitis), **anticoagulant** (vocal fold haemorrhage), ACE inhibitor (ไอเรื้อรัง)\n- โรคประจำตัว: มะเร็งปอด, วัณโรค, โรคทางระบบประสาท\n- ประวัติมะเร็งศีรษะ-คอในครอบครัว, สัมผัสสารเคมี/ ฝุ่น (แร่ใยหิน)\n\n**6. ปิดการซักประวัติ**: สรุปทวน ถามข้อสงสัย บอกแผนการตรวจขั้นต่อไป\n\n---\n\n**ส่วนที่ 2: Indirect (mirror) laryngoscopy**\n\n**การเตรียม**\n- อธิบายขั้นตอนและขอความยินยอม; อาจพ่น **10% lidocaine** ลด gag reflex\n- ผู้ป่วย **นั่งตัวตรง โน้มตัวมาข้างหน้าเล็กน้อย คางยื่น (sniffing position)** ผู้ตรวจนั่งตรงข้าม ใช้ **head mirror/ headlight** ส่องแสงเข้าปาก\n- **อุ่นกระจก** (ป้องกันฝ้า) และ **ทดสอบความร้อนที่หลังมือผู้ตรวจ** ก่อนใส่\n\n**ขั้นตอน**\n1. ให้ผู้ป่วยแลบลิ้น ผู้ตรวจ **จับลิ้นด้วยผ้าก๊อซ** (นิ้วโป้งด้านบน นิ้วกลางด้านล่าง นิ้วชี้ดันริมฝีปากบน) ดึงออกมาเบาๆ\n2. ให้ผู้ป่วย **หายใจทางปาก** สอดกระจกเข้าไปตามเพดาน **ไม่แตะโคนลิ้นหรือผนังคอหอย** (กระตุ้น gag) ใช้หลังกระจก **ดันลิ้นไก่และเพดานอ่อนขึ้นไปด้านหลัง** ทำมุมกระจก ~45°\n3. ให้ผู้ป่วย **ออกเสียง \"อี——\"** → สายเสียง **adduct** (ดูการปิด) และ epiglottis ยกขึ้นเห็นกล่องเสียงชัด แล้วให้ **หายใจเข้าลึก** → สายเสียง **abduct** (ดูการเปิดและ subglottis บางส่วน)\n\n**การแปลภาพในกระจก**\n- **Anterior–posterior กลับกัน**: **anterior commissure/ epiglottis อยู่ด้านบนของภาพ**, arytenoids อยู่ด้านล่าง\n- **ซ้าย–ขวาเหมือนมองหน้าผู้ป่วยตรงๆ** (สายเสียงขวาของผู้ป่วยอยู่ทางซ้ายมือผู้ตรวจ)\n\n**โครงสร้างที่ต้องประเมิน (ไล่จากบนลงล่าง)**\n- **โคนลิ้น, vallecula** (ก้อน, cyst)\n- **Epiglottis** (lingual และ laryngeal surface), **aryepiglottic folds, arytenoids** (บวม แดง ก้อน)\n- **False vocal folds, true vocal folds**: **สี** (ขาวมุก = ปกติ; แดง/ ฝ้าขาว = leukoplakia/ มะเร็ง), **ก้อน/ แผล/ nodules/ polyp**, ขอบเรียบหรือไม่, **การเคลื่อนไหวทั้งสองข้าง (ขยับเท่ากันหรือไม่ ค้างที่ตำแหน่งใด)**, การปิดสนิทของ glottis\n- **Anterior commissure, posterior commissure** (LPR → posterior commissure hypertrophy)\n- **Pyriform sinuses**: **น้ำลายขัง (pooling)** บ่งชี้การอุดกั้นหรือปัญหาทางระบบประสาท; ก้อนในบริเวณนี้ (hypopharyngeal cancer)\n- **Subglottis/ ทางเดินหายใจ** เท่าที่เห็นได้\n\n**ข้อจำกัด**: ผู้ป่วย gag มาก, epiglottis ห่อ (omega), เด็ก → ใช้ **flexible fibreoptic/ video laryngoscopy** แทน (และไม่เห็น mucosal wave — ต้อง **stroboscopy**)\n\n**ผู้ป่วยรายนี้ควรได้รับการส่องกล้องเมื่อใด**\n- **ควรส่องกล้องกล่องเสียง (laryngoscopy) ทันทีในครั้งนี้หรือส่งต่อ ENT โดยเร็ว** เพราะ **เสียงแหบเกิน 4 สัปดาห์** และ **อายุมาก ± สูบบุหรี่/ดื่มสุรา (ถ้ามี) หรือมี red flag ใดๆ** — AAO-HNS 2018: ส่องกล้องเมื่อเสียงแหบ **ไม่หายใน 4 สัปดาห์ หรือทันทีโดยไม่ต้องรอถ้าสงสัยโรคร้ายแรง**\n- **ไม่ควรให้ยาปฏิชีวนะ, steroid หรือ PPI แบบ empirical ก่อนได้เห็นกล่องเสียง** และ **ไม่ส่ง CT ก่อนส่องกล้อง** (ยกเว้นหลังพบ vocal fold paralysis หรือก้อน → CT neck/ chest; ก้อน → direct laryngoscopy + biopsy)",
+   "ref": [
+    "AAO-HNS Clinical Practice Guideline: Hoarseness (Dysphonia) (Update) (2018)",
+    "Cummings Otolaryngology – Head and Neck Surgery 7th ed. (2021)",
+    "Scott-Brown's Otorhinolaryngology Head and Neck Surgery 8th ed. (2018)"
+   ],
+   "nl": [
+    "2.1.31",
+    "2.3.2-3(1)",
+    "B6.1.1"
+   ]
+  }
+ ]
+}
