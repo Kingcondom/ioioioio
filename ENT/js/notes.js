@@ -69,6 +69,8 @@ function hasNote(id){return !!((NST.hl[id]&&NST.hl[id].length)||NST.tn[id]);}
 
 /* ---------- เนื้อหาการ์ด (ข้อความคงที่ทุกครั้ง ไฮไลท์จึงตรงตำแหน่งเดิม) ---------- */
 var L5="ABCDE";
+function figH(it,inl){if(!it.img||!it.img.length)return "";
+  return it.img.map(function(f){return "<figure class='ntv-fig'><img src='"+String(f.src).replace(/'/g,"")+"' alt='ภาพประกอบโจทย์' loading='lazy'>"+(f.cap?"<figcaption>"+inl(f.cap)+"</figcaption>":"")+"</figure>";}).join("");}
 function proseHTML(id){
   var e=IDX[id];if(!e)return null;var it=e.it,md=C.md,inl=C.inline,esc=C.esc,h="";
   if(it.choices&&it.stem){
@@ -77,7 +79,7 @@ function proseHTML(id){
     h+="<h3>กลไกและการตัดช้อยส์</h3>"+md(it.explain||"");
     if(it.pearl)h+="<h3>High-yield pearl</h3>"+md(it.pearl);
   }else if(it.choices&&it.q){
-    h+="<h3>โจทย์</h3><p>"+inl(it.q)+"</p><ol class='ntv-ch'>"+it.choices.map(function(c,i){
+    h+="<h3>โจทย์</h3><p>"+inl(it.q)+"</p>"+figH(it,inl)+"<ol class='ntv-ch'>"+it.choices.map(function(c,i){
       return "<li"+(i===it.answer?" class='ok'":"")+"><b>"+L5[i]+"</b> "+inl(c)+(i===it.answer?" <span class='ntv-key'>✓ เฉลย</span>":"")+"</li>";}).join("")+"</ol>";
     if(it.note)h+="<h3>คำอธิบาย</h3>"+md(it.note);
   }else if(it.questions){

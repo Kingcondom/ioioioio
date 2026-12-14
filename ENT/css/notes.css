@@ -85,3 +85,5 @@ html.ntv-on .nb-fab{bottom:calc(140px + env(safe-area-inset-bottom,0px))}
   html.ntv-on .nb-sheet{width:min(440px,calc(100vw - 32px))}
 }
 @media print{.ntv-btn{display:none}}
+
+.ntv-fig{margin:12px 0}.ntv-fig img{display:block;max-width:100%;max-height:420px;border-radius:12px}.ntv-fig figcaption{font-size:13px;color:var(--ink-3);margin-top:4px}
