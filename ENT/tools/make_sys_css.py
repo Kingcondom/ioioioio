@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
-"""สร้าง sys_colors.css — สีประจำหมวด ENT 5 หมวด (ENT Drill 8 ธ.ค. 2569)
+"""สร้าง sys_colors.css — สีประจำหมวด ENT 6 หมวด (รวม อื่นๆ) (ENT Drill 8 ธ.ค. 2569)
 ธีม Teaching Round ใช้ตัวแปร --lime/--lime-2/--lime-3/--on-lime/--pen ทั้งหน้า
 ไฟล์นี้แค่สลับค่าชุดนั้นตามระบบ: ทั้งหน้า (html[data-set]) และของที่เป็นของระบบนั้นเอง (.sys-<key>)"""
 import os
 # key: (hue, ตัวคูณความอิ่มสี)
 SYS = {'ear': (36, 1), 'nose': (196, 1), 'throat': (340, 1), 'hn': (266, 1),
-       'emerg': (8, 1)}
+       'emerg': (8, 1), 'misc': (150, .55)}
 LIGHT = dict(lime=(70, 89), lime2=(62, 62), lime3=(55, 47), onl=(60, 16), pen=(65, 30), ona=(50, 10))
 DARK = dict(lime=(32, 20), lime2=(55, 60), lime3=(60, 70), onl=(70, 90), pen=(70, 74), ona=(50, 10))
 def block(h, k, P):

@@ -6,7 +6,7 @@ var BANK = D.bank;
 var LEC = D.lec;
 var SETS = D.sets;
 var NL = D.nl;
-var MODES=[{k:"new",label:"ข้อสอบใหม่"},{k:"old",label:"คลังข้อสอบเก่า"},{k:"hot",label:"ออกบ่อย"},{k:"quiz",label:"สุ่มทำข้อสอบ"}];
+var MODES=[{k:"new",label:"ข้อสอบใหม่"},{k:"old",label:"คลังข้อสอบเก่า"},{k:"hot",label:"ออกบ่อย"},{k:"pic",label:"ข้อสอบรูป"},{k:"quiz",label:"สุ่มทำข้อสอบ"}];
 var HOT_MIN=2;  /* ออกบ่อย = ref ระบุว่าเคยออกตั้งแต่กี่รุ่นขึ้นไป */
 var PARTS=[{k:"MCQ",label:"MCQ"},{k:"MEQ",label:"MEQ"},{k:"OSCE/SAQ",label:"OSCE / SAQ"}];
 
@@ -264,7 +264,8 @@ var PIC_SCOPE="all";
 function hasPic(it){return !!(it&&it.img&&it.img.length);}
 function picItems(scope){scope=scope||PIC_SCOPE;var out=[];
   SETS.forEach(function(s){if(scope!=="all"&&s.k!==state.set)return;
-    newItems(s.k).forEach(function(it){if(hasPic(it))out.push({set:s.k,it:it});});});
+    newItems(s.k).forEach(function(it){if(hasPic(it))out.push({set:s.k,it:it});});
+    BANK[s.k].old.forEach(function(g){g.items.forEach(function(it){if(hasPic(it))out.push({set:s.k,it:it,g:g,old:1});});});});
   return out;}
 function figs(it){
   if(!hasPic(it))return "";
@@ -279,20 +280,20 @@ function buildPicRail(){
     .forEach(function(o){var b=document.createElement("button");b.type="button";b.className="chip";
       b.setAttribute("aria-pressed",String(PIC_SCOPE===o.k));b.textContent=o.label+" · "+o.n;
       b.addEventListener("click",function(){PIC_SCOPE=o.k;render();});el.appendChild(b);});
-  document.getElementById("picinfo").innerHTML="ภาพจากโพยข้อสอบจริง (EKG, CXR, KUB, PBS, Gram / KOH / India ink, ผื่น) · แตะภาพเพื่อเปิดขนาดเต็ม · ข้อเหล่านี้อยู่ในแท็บ <b>ข้อสอบใหม่</b> ของแต่ละหมวดด้วย";
+  document.getElementById("picinfo").innerHTML="ภาพจากโพย ENT MED29–MED34 (otoscopy, endoscopy, film/CT, audiogram, ภาพผู้ป่วย) · แตะภาพเพื่อเปิดขนาดเต็ม · ข้อเหล่านี้อยู่ในแท็บ <b>คลังข้อสอบเก่า</b> / <b>ข้อสอบใหม่</b> ของแต่ละหมวดด้วย";
 }
 function renderPic(stream){
   var list=picItems();
   if(!list.length){stream.innerHTML="<p class='empty'>หมวดนี้ยังไม่มีข้อสอบที่เป็นรูป — เลือก “ทุกหมวด” ที่แถบด้านข้าง</p>";return;}
   var head=document.createElement("div");head.className="part-head";
-  head.innerHTML="<h2>ข้อสอบที่เป็นรูป · โพย MED35</h2><span class='meta'>"+list.length+" ข้อ</span>";
+  head.innerHTML="<h2>ข้อสอบที่เป็นรูป · โพย MED29–MED34</h2><span class='meta'>"+list.length+" ข้อ</span>";
   stream.appendChild(head);
   var cur="";
   list.forEach(function(e){
     if(e.set!==cur){cur=e.set;var h=document.createElement("div");h.className="part-head";
       h.innerHTML="<h2 style='font-size:16px'>"+esc(setLabel(e.set))+"</h2><span class='meta'>"+
         list.filter(function(x){return x.set===e.set;}).length+" ข้อ</span>";stream.appendChild(h);}
-    stream.appendChild(partOf(e.it)==="MCQ"?renderMCQ(e.it,0):renderLong(e.it));
+    stream.appendChild(e.old?(e.it.choices?renderOldChoice(e.it,e.g):renderOldPlain(e.it)):(partOf(e.it)==="MCQ"?renderMCQ(e.it,0):renderLong(e.it)));
   });
 }
 
@@ -585,7 +586,7 @@ function renderOldChoice(it,g,store){store=store||state.answers;
   var h="<div class='ihead'><span class='qno'>"+esc(it.id)+"</span>"+pinTag(it.id)+
     "<span class='tag old'>ข้อสอบเก่า</span>"+
     "<span class='tag'>Lec "+esc(it.lec||g.lec)+" · "+esc(meta.d||"")+"</span></div>";
-  h+="<p class='stem'>"+inline(it.q)+"</p>";
+  h+="<p class='stem'>"+inline(it.q)+"</p>"+figs(it);
   sec.innerHTML=h;
   var wrap=document.createElement("div");wrap.className="choices";
   it.choices.forEach(function(c,ci){
@@ -619,6 +620,11 @@ function renderOldChoice(it,g,store){store=store||state.answers;
   }
   return sec;
 }
+function renderOldPlain(it){
+  var d=document.createElement("div");d.className="olditem";
+  d.innerHTML="<span class='pt'>"+esc(it.part)+"</span><div><p class='q'>"+inline(it.q)+"</p>"+figs(it)+
+    "<p class='a'>"+inline(it.a)+"</p><p class='src'>"+inline(it.src)+"</p></div>";
+  return d;}
 function renderOld(stream){
   var groups=BANK[state.set].old.filter(function(g){return state.lec==="all"||g.lec===state.lec;});
   var head=document.createElement("div");head.className="part-head";
@@ -639,10 +645,7 @@ function renderOld(stream){
       (g.count_note?"<p class='oldnote'>"+esc(g.count_note)+"</p>":"");
     g.items.forEach(function(it){
       if(it.choices){ sec.appendChild(renderOldChoice(it,g)); return; }
-      var d=document.createElement("div");d.className="olditem";
-      d.innerHTML="<span class='pt'>"+esc(it.part)+"</span><div><p class='q'>"+inline(it.q)+"</p>"+
-        "<p class='a'>"+inline(it.a)+"</p><p class='src'>"+inline(it.src)+"</p></div>";
-      sec.appendChild(d);
+      sec.appendChild(renderOldPlain(it));
     });
     stream.appendChild(sec);
   });
@@ -651,7 +654,8 @@ function renderOld(stream){
 /* ---------- main render ---------- */
 function render(){
   document.documentElement.setAttribute("data-set",state.set);
-  var counts={};SETS.forEach(function(s){counts[s.k]=newItems(s.k).length;});
+  var counts={};SETS.forEach(function(s){counts[s.k]=newItems(s.k).length||BANK[s.k].old.reduce(function(a,g){return a+g.items.length;},0);});
+  if(state.mode==="new"&&!newItems(state.set).length&&BANK[state.set].old.length)state.mode="old";
   buildStrip(document.getElementById("setbar"),SETS,state.set,function(k){
     if(k===state.set&&state.mode!=="review"&&state.mode!=="yearall")return;if(state.mode==="review"||state.mode==="yearall")state.mode="new";state.set=k;state.lec="all";save();render();
   },counts);
