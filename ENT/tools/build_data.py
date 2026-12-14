@@ -52,5 +52,10 @@ used = set(c for b in bank.values() for it in b['mcq'] + b['meq'] for c in it['n
 out = {'meta': {'title': 'ENT Drill', 'exam': '', 'examLabel': '', 'names': {k: n for k, _, n in SETS}},
        'sets': [{'k': k, 'label': l} for k, l, _ in SETS if k in bank],
        'lec': dict(sorted(lec.items())), 'nl': {c: NL[c] for c in sorted(used)}, 'bank': bank}
+_cur = os.path.join(D, 'ent.json')
+if os.path.exists(_cur) and '--force' not in sys.argv:
+    _c = json.load(open(_cur, encoding='utf-8'))
+    if any(b.get('old') for b in _c.get('bank', {}).values()):
+        sys.exit('หยุด: data/ent.json ปัจจุบันมีคลังข้อสอบเก่าและการจัดคาบที่แก้ในอาร์ติแฟกต์ — build ทับจะทำให้หาย (ใช้ --force ถ้าตั้งใจ)')
 json.dump(out, open(os.path.join(D, 'ent.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 print('ok', {k: (len(b['mcq']), len(b['meq'])) for k, b in bank.items()}, 'NL', len(used), 'ไบต์', os.path.getsize(os.path.join(D, 'ent.json')))

@@ -6,7 +6,7 @@ var BANK = D.bank;
 var LEC = D.lec;
 var SETS = D.sets;
 var NL = D.nl;
-var MODES=[{k:"new",label:"ข้อสอบ"},{k:"quiz",label:"สุ่มทำข้อสอบ"}];
+var MODES=[{k:"new",label:"ข้อสอบใหม่"},{k:"old",label:"คลังข้อสอบเก่า"},{k:"hot",label:"ออกบ่อย"},{k:"quiz",label:"สุ่มทำข้อสอบ"}];
 var HOT_MIN=2;  /* ออกบ่อย = ref ระบุว่าเคยออกตั้งแต่กี่รุ่นขึ้นไป */
 var PARTS=[{k:"MCQ",label:"MCQ"},{k:"MEQ",label:"MEQ"},{k:"OSCE/SAQ",label:"OSCE / SAQ"}];
 
@@ -408,7 +408,7 @@ function updateScore(){
   var osceN=BANK[state.set].meq.filter(function(x){return x.part!=="MEQ";}).length;
   var oldN=BANK[state.set].old.reduce(function(a,g){return a+g.items.length;},0);
   var bits=["<b>ชุดนี้</b> MCQ "+mcqN+" ข้อ"+(meqN?" · MEQ "+meqN+" ชุด":"")+(osceN?" · OSCE/SAQ "+osceN+" สถานี":"")];
-  if(oldN)bits.push("<b>ข้อสอบเก่าที่ใช้อ้างอิง</b> "+oldN+" ข้อ จาก MED28–MED35");
+  if(oldN)bits.push("<b>ข้อสอบเก่าที่ใช้อ้างอิง</b> "+oldN+" ข้อ จาก MED28–MED34");
   bits.push("กด <b>1–5</b> เพื่อตอบข้อที่เห็นอยู่บนจอ · ความคืบหน้าบันทึกในบัญชีของคุณ (ถ้ายังไม่ได้เชื่อมบัญชีจะเก็บในเบราว์เซอร์นี้)");
   document.getElementById("railnote").innerHTML=bits.join("<br>");
 }
@@ -624,7 +624,7 @@ function renderOld(stream){
   var head=document.createElement("div");head.className="part-head";
   var total=groups.reduce(function(a,g){return a+g.items.length;},0);
   var hasChoices=groups.some(function(g){return g.items.length&&g.items[0].choices;});
-  head.innerHTML="<h2>ข้อสอบเก่าที่สกัดได้ (MED28–MED35)</h2><span class='meta'>"+total+" ข้อ</span>";
+  head.innerHTML="<h2>ข้อสอบเก่าที่สกัดได้ (MED28–MED34)</h2><span class='meta'>"+total+" ข้อ</span>";
   stream.appendChild(head);
   if(hasChoices){
     var n=document.createElement("p");n.className="oldnote wide";
@@ -1477,9 +1477,10 @@ var TR=(function(){
     if(state.mode==="review"||state.mode==="yearall"||state.mode==="pic")state.mode="new";
     state.set=k;state.lec="all";save();
     if(!stay)V.view=V.view==="home"?"home":"drill";keepUI();render();if(V.view!=="home")top0();}
-  function goLec(k,lec){state.set=k;state.part="all";state.lec=lec;
-    var hasNew=newItems(k).some(function(it){return it.lec===lec;});
-    if(state.mode==="old"&&BANK[k].old.some(function(g){return g.lec===lec;}))state.mode="old";
+  function goLec(k,lec,want){state.set=k;state.part="all";state.lec=lec;
+    var hasNew=newItems(k).some(function(it){return it.lec===lec;}),hasOld=BANK[k].old.some(function(g){return g.lec===lec;});
+    if(want==="old"&&hasOld)state.mode="old";else if(want==="new"&&hasNew)state.mode="new";
+    else if(state.mode==="old"&&hasOld)state.mode="old";
     else state.mode=hasNew?"new":"old";
     save();go("drill");}
   function scrollToItem(id){var n=document.getElementById("it-"+id);if(!n)return;
@@ -1560,9 +1561,13 @@ var TR=(function(){
     sheetHead(esc(setLbl(k))+" · ทำแล้ว "+x.d+"/"+x.t+" ข้อ"+(x.d?" · แม่น "+Math.round(x.r*100/x.d)+"%":""),esc(NAME[k]||setLbl(k)));sh.classList.add("sys-"+k);
     var body=el("div","tr-sh-body"),ol=el("ol","tr-sh-list");
     L.forEach(function(l){var li=el("li"),b=el("button","press "+(l.t&&l.d>=l.t?"ok":l.d?"part":"")+(k===state.set&&state.lec===l.lec?" cur":""));b.type="button";
-      b.innerHTML="<span class='num' aria-hidden='true'>"+esc(l.lec)+"</span><span class='tt'>"+esc(shortName(l.name)||("Lec "+l.lec))+"</span><span class='qq'>"+(l.n?"ใหม่ "+l.n:"")+(l.n&&l.o?"<br>":"")+(l.o?"เก่า "+l.o:"")+"</span>";
+      b.innerHTML="<span class='num' aria-hidden='true'>"+esc(l.lec)+"</span><span class='tt'>"+esc(shortName(l.name)||("Lec "+l.lec))+"</span><span class='qq'>"+(l.n?"ใหม่ "+l.n:"เก่า "+l.o)+"</span>";
       b.setAttribute("aria-label","Lec "+l.lec+" "+shortName(l.name)+" ทำแล้ว "+l.d+" จาก "+l.t);
-      b.addEventListener("click",function(){closeSheet(function(){goLec(k,l.lec);});});li.appendChild(b);ol.appendChild(li);});
+      b.addEventListener("click",function(){closeSheet(function(){goLec(k,l.lec,l.n?"new":"old");});});li.appendChild(b);
+      if(l.n&&l.o){li.className="has-old";var ob=el("button","press tr-sh-old");ob.type="button";ob.innerHTML="<b>เก่า</b><span>"+l.o+" ข้อ</span>";
+        ob.setAttribute("aria-label","ข้อสอบเก่า Lec "+l.lec+" "+l.o+" ข้อ");
+        ob.addEventListener("click",function(){closeSheet(function(){goLec(k,l.lec,"old");});});li.appendChild(ob);}
+      ol.appendChild(li);});
     body.appendChild(ol);sh.appendChild(body);
     var ft=el("div","tr-sh-foot"),p=el("button","tr-btn primary press","ทำข้อสอบใหม่ทั้งหมวด · "+newItems(k).length+" ข้อ");p.type="button";
     p.addEventListener("click",function(){closeSheet(function(){state.set=k;state.lec="all";state.part="all";state.mode="new";save();go("drill");});});ft.appendChild(p);
